@@ -1,47 +1,56 @@
 {
-  "scannedAt": "2026-11-17T22:29:35.963912",
+  "scannedAt": "2026-11-24T04:51:48.377653",
   "results": [
     {
-      "topic": "mcc neet pg counselling 2026",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "pension",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "neet-ug-2026-cutoff-rank-counselling-guide",
-      "is_spike": true,
+      "guide_exists": "rj-widow-pension",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "sthree sakthi kerala lottery results",
-      "category": "Realtime RSS (IN-TN)",
+      "topic": "rakesh bedi",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "kerala-karunya-lottery-treatment-fund",
-      "is_spike": true,
+      "guide_exists": null,
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "nvidia results",
-      "category": "Realtime RSS (IN-TG)",
+      "topic": "ugc net",
+      "category": "Realtime RSS (IN-OR)",
+      "rising_value": 100,
+      "guide_exists": "ugc-net-exam-guide",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "osstet result 2026",
+      "category": "Realtime RSS (IN-OR)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "epfo passbook",
-      "category": "Realtime RSS (IN-OR)",
-      "rising_value": 100,
-      "guide_exists": "epf-passbook-balance-check-online",
-      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "opportunities": [
     {
-      "topic": "nvidia results",
-      "category": "Realtime RSS (IN-TG)",
+      "topic": "rakesh bedi",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "osstet result 2026",
+      "category": "Realtime RSS (IN-OR)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -51,28 +60,19 @@
   ],
   "covered": [
     {
-      "topic": "mcc neet pg counselling 2026",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "pension",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "neet-ug-2026-cutoff-rank-counselling-guide",
-      "is_spike": true,
+      "guide_exists": "rj-widow-pension",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "sthree sakthi kerala lottery results",
-      "category": "Realtime RSS (IN-TN)",
-      "rising_value": 100,
-      "guide_exists": "kerala-karunya-lottery-treatment-fund",
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "epfo passbook",
+      "topic": "ugc net",
       "category": "Realtime RSS (IN-OR)",
       "rising_value": 100,
-      "guide_exists": "epf-passbook-balance-check-online",
+      "guide_exists": "ugc-net-exam-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
@@ -80,8 +80,8 @@
   ],
   "spike_candidates": [
     {
-      "topic": "nvidia results",
-      "category": "Realtime RSS (IN-TG)",
+      "topic": "osstet result 2026",
+      "category": "Realtime RSS (IN-OR)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
