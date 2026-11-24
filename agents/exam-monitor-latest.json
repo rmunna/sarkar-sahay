@@ -1,108 +1,935 @@
 {
-  "scanTime": "2026-08-25T07:00:47.500Z",
-  "elapsedSeconds": 184.5,
-  "changesDetected": 13,
+  "scanTime": "2026-11-24T09:26:52.830Z",
+  "elapsedSeconds": 127,
+  "changesDetected": 120,
   "noiseDetected": 0,
   "changes": [
     {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Information regarding the city of examination and Admission\r\nCertificate for the candidates of Combined Higher Secondary (10+2) Level\r\nExamination, 2026 (Computer Based Examination) (Tier-I)",
+      "date": "2026-11-23T17:27:12.964Z",
+      "id": "9celr6829nkfg1aviocx0",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
+      "date": "2026-11-19T12:47:25.161Z",
+      "id": "o426fheoi6b23wairdt3k",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative answer key of JE_2026_P_1_19112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Information regarding the city of examination and\r\nadmission certificate for the candidates of Sub-Inspector in\r\nDelhi Police and Central Armed Police Forces Examination, 2025\r\n(Paper-II)",
+      "date": "2026-11-18T12:57:13.219Z",
+      "id": "a943569wwhss5h8uedrgu",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Important Notice - Rescheduling of PET/PST dates of some candidates of SSC Constable (GD) Examination, 2026, in case of clash with SI in DP and CAPFs Exam, 2026 (Paper-I) and SI in DP and CAPFs Exam, 2025 (Paper-II)",
+      "date": "2026-11-17T13:33:30.239Z",
+      "id": "srarwll27q5aoyfd1j42z",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Advisory for Candidates regarding Aadhaar Data Updates and \r\nBiometric Authentication.",
+      "date": "2026-11-17T12:22:14.320Z",
+      "id": "wen5ivv4mlzz9eqwmzo0h",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/DFA_notice_17112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": " Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+      "date": "2026-11-17T11:30:22.772Z",
+      "id": "i1rgugscddwe9f1o5e2oi",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II): Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of candidates",
+      "date": "2026-11-17T01:39:17.434Z",
+      "id": "7vsqx2sb6kurcbydk0841",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on 29.10.2026",
+      "date": "2026-11-16T08:42:16.168Z",
+      "id": "6v986pkyn88b6tz1cjjyn",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026 (Paper-I).",
+      "date": "2026-11-13T13:18:24.025Z",
+      "id": "1e2qp6zc587qlac0nezbe",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City live CPO Exam notice_13112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Identity Verification (IV) for the candidates shortlisted in FRTA of\r\nCombined Hindi Translators Examination, 2025 - reg.",
+      "date": "2026-11-07T15:35:11.515Z",
+      "id": "1997jbnok58mxwixyntdm",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT 2025 FRTA notice 07112026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Applications for Common Management Admission Test(CMAT)-2027-reg.&nbsp;",
+      "date": "2026-11-23",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261123210726.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Subject-wise Schedule of Joint CSIR-UGC NET December 2026&nbsp;",
+      "date": "2026-11-20",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261120161527.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Advance City Intimation Slip for the Candidates of Study Webs of Active Learning for Young Aspiring Minds(SWAYAM) July 2026 Semester Exams-reg.&nbsp;",
+      "date": "2026-11-20",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261120160752.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Publication of Vacancy Notification for Various Posts in the NTA&nbsp;",
+      "date": "2026-11-20",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261120110558.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg.&nbsp;",
+      "date": "2026-11-19",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261119125453.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026&nbsp;",
+      "date": "2026-11-17",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261117205801.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Applications for SHRESHTA (NETS) – 2027&nbsp;",
+      "date": "2026-11-14",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261114192445.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027&nbsp;",
+      "date": "2026-11-14",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Correction in the particulars of the online Application Form of Joint CSIR-UGC NET December 2026&nbsp;",
+      "date": "2026-11-10",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261110115638.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg&nbsp;",
+      "date": "2026-11-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261107190901.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "n for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg&nbsp;",
+      "date": "2026-11-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261107190824.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Acceptance of Applications for Empanelment of Translation Reviewers on a Continuous Basis&nbsp;",
+      "date": "2026-11-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261107140555.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Acceptance of Applications for Empanelment of Subject Matter Experts (SMEs) on a  Continuous Basis&nbsp;",
+      "date": "2026-11-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261107140457.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg.&nbsp;",
+      "date": "2026-11-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261107122142.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027&nbsp;",
+      "date": "2026-11-06",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "ion in the particulars of the Online Application Form of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exam&nbsp;",
+      "date": "2026-11-06",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261106103320.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026&nbsp;",
+      "date": "2026-11-05",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261105175642.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg.&nbsp;",
+      "date": "2026-11-03",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261103151121.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Corrigendum to Office Memorandum F.No. NTA/OM/D/88/2026-ED-II dated 17.09.2026 regarding the procedure for issuance of Duplicate Scorecard&nbsp;",
+      "date": "2026-11-03",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261103113641.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026&nbsp;",
+      "date": "2026-11-02",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261102150155.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg.&nbsp;",
+      "date": "2026-11-01",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Extension of Registration Dates of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exam reg.&nbsp;",
+      "date": "2026-10-31",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261031153254.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Clarification regarding submission of a fresh Online Application Form for  JEE (Main) – 2027 (Session 1)&nbsp;",
+      "date": "2026-10-30",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Advisory and Instructions regarding registration process for Joint  Entrance Examination (Main) – 2027 (Session 1) &nbsp;",
+      "date": "2026-10-28",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Extension of Last Date for Submission of Online Application Form for UGC-NET  December 2026 Examination – Reg.&nbsp;",
+      "date": "2026-10-27",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Correction in Particulars of the Online Application Form of Rashtriya Military School Common Entrance Test (RMS CET) 2026 -Reg.&nbsp;",
+      "date": "2026-10-27",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261027133408.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Revised Examination Calender-Reg&nbsp;",
+      "date": "2026-10-26",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261026114247.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg.&nbsp;",
+      "date": "2026-10-24",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 for Admissions to UG, PG, NLEA, Artisans and Ph.D. Programmes-reg. &nbsp;",
+      "date": "2026-10-16",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261016183525.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Application Form for Study Webs of Active Learning for Young Aspiring Minds [SWAYAM-2026 (July Semester)] -reg.&nbsp;",
+      "date": "2026-10-09",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261009123259.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg&nbsp;",
+      "date": "2026-10-08",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261008212430.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Application for Joint CSIR UGC-NET December 2026&nbsp;",
+      "date": "2026-10-08",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261008083141.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Vacancy Notification for Librarian - Administration&nbsp;",
+      "date": "2026-10-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261007204855.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Correction in Particulars of the Online Application Form of Rashtriya Indian Military College Entrance Examination (RIMCEE) &nbsp;",
+      "date": "2026-10-07",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261007203421.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Declaration of the results of the National Initiative for Technical Teachers Training (NITTT) Examination held in July - August 2026-reg&nbsp;",
+      "date": "2026-10-05",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261005203634.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Issuance of Certificates for Joint CSIR-UGC NET June 2026, Examination.&nbsp;",
+      "date": "2026-09-25",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260925215817.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Public Notice regarding Issuance of e-Certificates for UGC-NET June 2026 Examination&nbsp;",
+      "date": "2026-09-24",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260924172919.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Application Form for Rashtriya Military School Common Entrance Test (RMS CET) - 2026&nbsp;",
+      "date": "2026-09-24",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260924163325.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": ", on 16th September in the matter relating to W.P. no.  651/2026 published in compliance with the Hon’ble Supreme Court’s Order dated 18.09.2026&nbsp;",
+      "date": "2026-09-21",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260921194816.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Declaration of Results NTA Scores of All India Ayush Post Graduate Entrance Test (AIAPGET) –2026 – reg.&nbsp;",
+      "date": "2026-09-18",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260918193820.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Display of Final Answer Keys of All India Ayush Post Graduate&nbsp;",
+      "date": "2026-09-18",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260918174205.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Declaration of results of UGC-NET June 2026 Exam conducted on 09th and 10th September 2026 for English, Commerce and Sociology-reg.&nbsp;",
+      "date": "2026-09-18",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260918000302.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "UGC-NET Exam June-2026, (3) Subjects Category Wise Cut off Marks&nbsp;",
+      "date": "2026-09-17",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260917235839.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Display of Final Answer Keys of UGC-NET June 2026 Exam conducted on   09th and 10th September 2026 for English, Commerce and Sociology – reg.&nbsp;",
+      "date": "2026-09-17",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260917231934.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Procedure for Issuance of Duplicate Score Card-reg.&nbsp;",
+      "date": "2026-09-17",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260917191931.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Announcement of Date(s) for Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) (July 2026 Semester) Exam-reg.&nbsp;",
+      "date": "2026-09-17",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260917165604.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "NOTICE INVITING QUOTATION (NIQ) FOR EMPANELMENT OF HOTELS IN THE VICINITY OF MINTO ROAD, NEW DELHI&nbsp;",
+      "date": "2026-09-17",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260917131651.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Publication of the Examination Calendar of the National Testing Agency (NTA) up to March 2027 - reg.&nbsp;",
+      "date": "2026-09-16",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "EoI for Translation Reviewers and Corrigendum&nbsp;",
+      "date": "2026-09-15",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260915213027.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "EoI for Subject Matter Expert and Corrigendum&nbsp;",
+      "date": "2026-09-15",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260915212856.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Relocation of NTA Office&nbsp;",
+      "date": "2026-09-15",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260915113220.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Declaration of Result and Rank of the Joint CSIR-UGC NET June 2026 Examination&nbsp;",
+      "date": "2026-09-11",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260911000627.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Challenge of Provisional Answer Keys for UGC-NET June 2026 Re-Exam-reg.&nbsp;",
+      "date": "2026-09-10",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260910210851.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Extension of last date for inviting application for various posts in National Testing agency (NTA) on deputation basis-Reg&nbsp;",
+      "date": "2026-09-09",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260909172041.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Public Notice regarding Advisory to candidates appearing for UGC-NET Re-Examination at Centre in Delhi&nbsp;",
+      "date": "2026-09-08",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260908120656.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Release of Admit Card for the UGC-NET June 2026 re-examination on 9th and 10th September 2026 -reg&nbsp;",
+      "date": "2026-09-04",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260904214736.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "er Keys and Question Papers with Recorded Responses for Inviting Challenges for All India Ayush Post Graduate Entrance Test (AIAPGET)-2026 -reg.&nbsp;",
+      "date": "2026-09-03",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260903212505.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Vacancy notification for Bilingual typist and operation assistant&nbsp;",
+      "date": "2026-09-02",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260902173831.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Inviting Online Application Form for Rashtriya Indian Military College Entrance Examination (RIMCEE) - 2026 &nbsp;",
+      "date": "2026-09-01",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260901232135.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Advance Intimation for Allotment of Re-Examination City to the Applicants of UGC-NET June 2026-reg&nbsp;",
+      "date": "2026-09-01",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260901173447.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "ration of results of the Indian Council of Agricultural Research (ICAR) - AIEEA PG and AICE-JRF/SRF (PhD) programs for the academic year 2026-27&nbsp;",
+      "date": "2026-08-29",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260829230847.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "esearch (ICAR) All India Entrance Examination for Admission [AIEEA]-PG and All India Competitive Examination (AICE)-JRF/SRF (Ph.D.) – 2026 - reg&nbsp;",
+      "date": "2026-08-29",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260829222626.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Declaration of Scores of the Joint CSIR-UGC NET June 2026 Examination&nbsp;",
+      "date": "2026-08-29",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260829181317.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Display of Final Answer Keys of Joint CSIR-UGC NET June 2026 - reg.&nbsp;",
+      "date": "2026-08-29",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260829145958.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Release of Admit Cards for Re-Examination of 49 affected candidates of AIAPGET-2026 at Jaipur - reg.&nbsp;",
+      "date": "2026-08-29",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260829141952.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "UGC-NET Exam JUNE 2026 (84) Subjects Category Wise Cut off Marks&nbsp;",
+      "date": "2026-08-28",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260828231726.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Declaration of results of UGC-NET June 2026 -reg&nbsp;",
+      "date": "2026-08-28",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260828231601.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Display of Final Answer Keys of UGC-NET June 2026 - reg.&nbsp;",
+      "date": "2026-08-28",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20260828195109.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
       "site": "IBPS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/wp-content/uploads/RFP-for-High-End-Workstation-Purchase-24.08.2026.pdf",
+      "noticeUrl": "https://ibpsreg.ibps.in/crppoxvijun26/fresta_nov26/login.php?appid=faa539a0e8fbd226743a6f2df8768c59",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-08-25T06:58:34.231Z"
+      "detectedAt": "2026-11-24T09:24:55.621Z"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-11-24T09:24:55.621Z"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-11-24T09:24:55.621Z"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-11-24T09:24:55.621Z"
     },
     {
       "site": "SBI Careers",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-08-25T06:58:36.640Z"
+      "detectedAt": "2026-11-24T09:24:56.705Z"
     },
     {
       "site": "RBI Careers",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://opportunities.rbi.org.in/downloads/Class_I_(Officers)_Annual_Recruitment_Calendar_2027.pdf",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-08-25T06:58:33.720Z"
+      "detectedAt": "2026-11-24T09:24:54.840Z"
     },
     {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/Draft%20QRs%20of%20Pneumatic%20Telescopic%20Mast%20Hindi-1-715.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-08-25T06:58:58.443Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/Draft%20QRs%20of%20Radio%20Relay%20Equipment%20in%20Hindi-3-807.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-08-25T06:58:58.443Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT003-512.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-08-25T06:58:58.443Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NITT013-857.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-08-25T06:58:58.443Z"
-    },
-    {
-      "site": "IGNOU",
+      "site": "ICAI (CA)",
       "type": "TEXT_NOTICE",
-      "url": "https://ignou.ac.in/",
-      "detectedAt": "2026-08-25T06:59:24.403Z"
+      "url": "https://www.icai.org/",
+      "detectedAt": "2026-11-24T09:24:55.154Z"
     },
     {
-      "site": "MPPSC",
+      "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_Assistant_Professor_Geography_Exam_2025_Dated_24_08_2026.pdf",
-      "url": "https://mppsc.mp.gov.in/",
-      "detectedAt": "2026-08-25T06:59:22.104Z"
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/1_871_2_323062023.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-11-24T09:25:29.070Z"
     },
     {
-      "site": "MPPSC",
+      "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_English_Exam_2024_Dated_24_08_2026.pdf",
-      "url": "https://mppsc.mp.gov.in/",
-      "detectedAt": "2026-08-25T06:59:22.105Z"
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Distinguished%20Service%20(PSM)2026-423.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-11-24T09:25:29.070Z"
     },
     {
-      "site": "MPPSC",
+      "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Political_Science_Exam_2024_Dated_24_08_2026.pdf",
-      "url": "https://mppsc.mp.gov.in/",
-      "detectedAt": "2026-08-25T06:59:22.105Z"
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/PSM_&amp;_MSM_Independence_Day_2026_302082026-166.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-11-24T09:25:29.070Z"
     },
     {
-      "site": "MPPSC",
+      "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_Assistant_Professor_Geography_Exam_2025_Dated_24_08_2026.pdf",
-      "url": "https://mppsc.mp.gov.in/",
-      "detectedAt": "2026-08-25T06:59:22.105Z"
+      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT033-358.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-11-24T09:25:29.070Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/crpf_stqc_certificate.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-11-24T09:25:29.070Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/3376_dg_schlrshp.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-11-24T09:25:29.618Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/pms_2026_eng_noti.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-11-24T09:25:29.618Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/07/3683_pmss.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-11-24T09:25:29.618Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/08/1475_nepa.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-11-24T09:25:29.618Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/08/2571_flag_code_india.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-11-24T09:25:29.618Z"
+    },
+    {
+      "site": "CBSE",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.cbse.gov.in/",
+      "detectedAt": "2026-11-24T09:25:26.019Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/09/2026091093.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-11-24T09:25:30.345Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/09/2026091099.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-11-24T09:25:30.345Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111219.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-11-24T09:25:30.345Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111641.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-11-24T09:25:30.345Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111813.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-11-24T09:25:30.345Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-11-24T09:25:43.512Z"
+    },
+    {
+      "site": "UPPSC",
+      "type": "TEXT_NOTICE",
+      "url": "https://uppsc.up.nic.in/",
+      "detectedAt": "2026-11-24T09:25:43.616Z"
+    },
+    {
+      "site": "TNPSC",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.tnpsc.gov.in/static_pdf/MVI_G3_03_2018/03_2018_MVI.pdf",
+      "url": "https://www.tnpsc.gov.in/",
+      "detectedAt": "2026-11-24T09:25:43.938Z"
+    },
+    {
+      "site": "TNPSC",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.tnpsc.gov.in/static_pdf/MVI_G3_03_2018/MVI_Judgment-13171_2024-15-06-2026.pdf",
+      "url": "https://www.tnpsc.gov.in/",
+      "detectedAt": "2026-11-24T09:25:43.938Z"
+    },
+    {
+      "site": "JPSC",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.jpsc.gov.in/",
+      "detectedAt": "2026-11-24T09:26:02.225Z"
+    },
+    {
+      "site": "CTET",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/08/20260825641447501.pdf",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-11-24T09:26:24.741Z"
+    },
+    {
+      "site": "CTET",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260907461266783.pdf",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-11-24T09:26:24.741Z"
+    },
+    {
+      "site": "CTET",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-11-24T09:26:24.741Z"
+    },
+    {
+      "site": "CTET",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://ctet.nic.in/ctet-sep-2026-login-2/",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-11-24T09:26:24.741Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdn.digialm.com//EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-11-24T09:26:23.000Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-11-24T09:26:23.000Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/corrigendum-corrigendum-regarding-revision-vacancies-post-junior-laboratory-assistant-post-0",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-11-24T09:26:23.000Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/corrigendum-partial-modification-advertisement-no-032026-dated-29052026-respect-post-0",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-11-24T09:26:23.000Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-conduct-skill-test-post-code-5924-junior-assistant-urdu-academy-and-post-code-3325-0",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-11-24T09:26:23.000Z"
     },
     {
       "site": "UP Board",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/1788955695177.pdf",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-08-25T07:00:13.045Z"
+      "detectedAt": "2026-11-24T09:26:23.783Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/1788958561346.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-11-24T09:26:23.783Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Census_2017_up.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-11-24T09:26:23.783Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Geo_Vigyapti.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-11-24T09:26:23.783Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/NAMAWALI_CORR_VIGYAPTI.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-11-24T09:26:23.783Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 34,
+  "errors": 26,
   "errorDetails": [
-    {
-      "site": "SSC",
-      "error": "Timeout"
-    },
-    {
-      "site": "UPSC",
-      "error": "Timeout"
-    },
     {
       "site": "NABARD",
       "url": "https://www.nabard.org/career-notices.aspx",
@@ -111,7 +938,7 @@
     {
       "site": "RRB (Railway)",
       "url": "https://www.rrbcdg.gov.in/",
-      "error": "connect ECONNREFUSED 203.176.113.43:443"
+      "error": "Timeout"
     },
     {
       "site": "Indian Army",
@@ -129,14 +956,9 @@
       "error": "Timeout"
     },
     {
-      "site": "CISF",
-      "url": "https://cisf.gov.in/recruitment",
-      "error": "Timeout"
-    },
-    {
       "site": "BSF",
       "url": "https://rectt.bsf.gov.in/",
-      "error": "Timeout"
+      "error": "HTTP 403"
     },
     {
       "site": "ITBP",
@@ -144,28 +966,18 @@
       "error": "Timeout"
     },
     {
-      "site": "CBSE",
-      "url": "https://www.cbse.gov.in/",
-      "error": "Timeout"
-    },
-    {
-      "site": "KVS",
-      "url": "https://kvsangathan.nic.in/",
-      "error": "Timeout"
-    },
-    {
       "site": "NVS (Navodaya)",
       "url": "https://navodaya.gov.in/",
-      "error": "Timeout"
+      "error": ""
+    },
+    {
+      "site": "IGNOU",
+      "url": "https://ignou.ac.in/",
+      "error": "read ECONNRESET"
     },
     {
       "site": "UGC NET",
       "url": "https://ugcnet.ntaonline.in/",
-      "error": "Timeout"
-    },
-    {
-      "site": "CUET",
-      "url": "https://cuet.nta.nic.in/",
       "error": "Timeout"
     },
     {
@@ -174,19 +986,14 @@
       "error": "Timeout"
     },
     {
-      "site": "UPPSC",
-      "url": "https://uppsc.up.nic.in/",
+      "site": "MPPSC",
+      "url": "https://mppsc.mp.gov.in/",
       "error": "Timeout"
     },
     {
       "site": "RPSC",
       "url": "https://rpsc.rajasthan.gov.in/",
       "error": ""
-    },
-    {
-      "site": "TNPSC",
-      "url": "https://www.tnpsc.gov.in/",
-      "error": "Timeout"
     },
     {
       "site": "KPSC/KEA",
@@ -219,18 +1026,8 @@
       "error": "Timeout"
     },
     {
-      "site": "JPSC",
-      "url": "https://www.jpsc.gov.in/",
-      "error": "Timeout"
-    },
-    {
       "site": "CGPSC",
       "url": "https://psc.cg.gov.in/",
-      "error": "Timeout"
-    },
-    {
-      "site": "DSSSB",
-      "url": "https://dsssb.delhi.gov.in/",
       "error": "Timeout"
     },
     {
@@ -256,7 +1053,7 @@
     {
       "site": "Bihar Board",
       "url": "https://biharboardonline.bihar.gov.in/",
-      "error": "Timeout"
+      "error": "read ECONNRESET"
     },
     {
       "site": "MP Board",
