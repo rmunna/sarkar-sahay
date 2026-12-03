@@ -57,8 +57,9 @@
       "lastChanged": "2026-03-01T02:46:19.512Z"
     },
     "ssc:notices": {
-      "lastChecked": "2026-12-02T01:51:43.329Z",
+      "lastChecked": "2026-12-03T06:47:30.672Z",
       "noticeIds": [
+        "i7px8qppgfnhih0zf4jdq",
         "xb5t52wyekmgvo9uwwtzk",
         "ka1og84ljrqco2e7kvwm0",
         "y89fpqyet8skzs4i1y96a",
@@ -67,10 +68,9 @@
         "a943569wwhss5h8uedrgu",
         "srarwll27q5aoyfd1j42z",
         "wen5ivv4mlzz9eqwmzo0h",
-        "i1rgugscddwe9f1o5e2oi",
-        "7vsqx2sb6kurcbydk0841"
+        "i1rgugscddwe9f1o5e2oi"
       ],
-      "latest": "Important Notice-Re-Exam of SI in DP and CAPFs Examination, 2026 (Paper-1)"
+      "latest": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi)\r\n(80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March-2027-reg"
     },
     "ssc:lastUpdate": {
       "timestamp": "2026-02-27T14:22:16.641Z",
@@ -82,8 +82,11 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-02T01:51:47.400Z",
+      "lastChecked": "2026-12-03T06:47:34.750Z",
       "noticeIds": [
+        "20261202191413",
+        "20261202190130",
+        "20261202151527",
         "20261201202246",
         "20261201132332",
         "20261130212307",
@@ -948,28 +951,21 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-02T01:51:49.956Z",
+      "lastChecked": "2026-12-03T06:47:36.825Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-11-24T09:24:55.621Z",
-      "contentHash": "88da0a0e86c50c2fa2423af75ad42334",
-      "noticeHash": "45bf12e337866a1a4091fbb1a58dc50f",
-      "pdfHash": "c4ed9cfc83da65ae0645d4fa1b5554da",
+      "lastChecked": "2026-12-03T06:47:39.285Z",
+      "contentHash": "fbafd255fe98b3721317334228b4fd33",
+      "noticeHash": "2766f5a5f9a79bc786adae45b35ec7e7",
+      "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
-        "https://ibpsreg.ibps.in/crppoxvijun26/fresta_nov26/login.php?appid=faa539a0e8fbd226743a6f2df8768c59",
+        "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
         "https://www.ibps.in/index.php/recruitment",
-        "https://www.ibps.in/index.php/recruitment/",
-        "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
-        "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-        "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf"
+        "https://www.ibps.in/index.php/recruitment/"
       ],
-      "pdfs": [
-        "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
-        "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-        "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf"
-      ]
+      "pdfs": []
     },
     "sbi:hash": {
       "lastChecked": "2026-11-24T09:24:56.705Z",
@@ -980,8 +976,8 @@
       "pdfs": []
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-02T01:52:43.595Z",
-      "contentHash": "b3f401b96dc5e11cfe035fcb04a536bf",
+      "lastChecked": "2026-12-03T06:48:27.985Z",
+      "contentHash": "6556faa7283b0923d4240af7266df3a1",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -992,7 +988,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-02T01:51:51.652Z",
+      "lastChecked": "2026-12-03T06:47:38.794Z",
       "contentHash": "1541cd160c10a89a1da28536b8e0fbd0",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1031,8 +1027,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-02T01:51:51.445Z",
-      "contentHash": "83139ea19c493af96e61d66ca3ce033d",
+      "lastChecked": "2026-12-03T06:47:38.429Z",
+      "contentHash": "ce3f9b4de094dbb4fb8afed4447209f7",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1089,7 +1085,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-02T01:52:24.072Z",
+      "lastChecked": "2026-12-03T06:48:10.031Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1151,10 +1147,10 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-02T01:52:28.329Z",
-      "contentHash": "0c8f0f2ea7c210eafb5412b47ea0a8ac",
-      "noticeHash": "39c560895da136f95f2e114727c1b8bb",
-      "pdfHash": "9622d78659e8a6eae27791437a893091",
+      "lastChecked": "2026-12-03T06:48:13.839Z",
+      "contentHash": "262fbf05e09cae1956a5d28affdfeb4a",
+      "noticeHash": "65e29c57c4306257729f9053f55450ca",
+      "pdfHash": "2c050cc006b60e7d7ef28c0a92ae07fa",
       "noticeUrls": [
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/3376_dg_schlrshp.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/pms_2026_eng_noti.pdf",
@@ -1178,6 +1174,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/diwali_hindi_2026.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/hindi_pvt_%20sec_final.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/rtc_t_corrigendum_new.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_rules.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_id_hindi.pdf",
@@ -1185,6 +1182,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_nym_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/new_org_chart.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/recruitment.php",
+        "https://cisf.gov.in/recruitment#dbim-about-extra",
         "https://cisf.gov.in/recruitment#dbim-social-end",
         "https://cisf.gov.in/recruitment#dbim-top",
         "https://cisf.gov.in/recruitment#main-content"
@@ -1212,6 +1210,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/diwali_hindi_2026.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/hindi_pvt_%20sec_final.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/rtc_t_corrigendum_new.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_rules.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_id_hindi.pdf",
@@ -1229,8 +1228,8 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-02T01:52:27.739Z",
-      "contentHash": "068f8c5914de259cefd944548ee403c2",
+      "lastChecked": "2026-12-03T06:48:13.110Z",
+      "contentHash": "0bd6f388452ef8f88aaae6edaea09221",
       "noticeHash": "900d05a74656e0b0bcaefb4fa8d8349a",
       "pdfHash": "40ab3668e3984cbd9b7058b6062a1b38",
       "noticeUrls": [
@@ -1292,8 +1291,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-02T01:52:28.507Z",
-      "contentHash": "cc80f3e90f83f5f5b3df12c6bc5ef6a5",
+      "lastChecked": "2026-12-03T06:48:15.047Z",
+      "contentHash": "dda885905f636cdd1332664819c5711c",
       "noticeHash": "5ea8e073489d80cbe5db2d727a2b7252",
       "pdfHash": "ff3aefb56d8a38b4c3980252ea608b04",
       "noticeUrls": [
@@ -1522,8 +1521,8 @@
       ]
     },
     "tnpsc:hash": {
-      "lastChecked": "2026-12-02T01:52:44.171Z",
-      "contentHash": "fdd42ace2445d38722899f82d315feb3",
+      "lastChecked": "2026-12-03T06:48:28.166Z",
+      "contentHash": "06a9eec53e7ce06b70ccf13856a2f3c0",
       "noticeHash": "65d9c4771dd6d17ad3380b95eb115e81",
       "pdfHash": "3d20270dfa05e34cae07b5b211f18dbb",
       "noticeUrls": [
@@ -1580,7 +1579,7 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-02T01:52:43.836Z",
+      "lastChecked": "2026-12-03T06:48:27.908Z",
       "contentHash": "1add884628fc9f028121811137f313e4",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
@@ -2242,7 +2241,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-02T01:53:01.959Z",
+      "lastChecked": "2026-12-03T06:48:45.203Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2700,7 +2699,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-02T01:53:25.697Z",
+      "lastChecked": "2026-12-03T06:48:58.453Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2708,8 +2707,8 @@
       "pdfs": []
     },
     "up-board:hash": {
-      "lastChecked": "2026-12-02T01:53:28.367Z",
-      "contentHash": "e5a679a5a53bec6f3ad6a284159528de",
+      "lastChecked": "2026-12-03T06:49:01.683Z",
+      "contentHash": "9399b9bd353c67eb8e1cc0e75cdd05fd",
       "noticeHash": "384899c1f7ee05ee180c2701bf481534",
       "pdfHash": "02af27b99ca06c023509e6fbdaa1b528",
       "noticeUrls": [
@@ -2857,7 +2856,7 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-02T01:53:28.349Z",
+      "lastChecked": "2026-12-03T06:49:01.283Z",
       "contentHash": "f014e6da575788275543f820c0025920",
       "noticeHash": "141f22ea2cc014b2640e654e2c53fdb7",
       "pdfHash": "b1e94604f2418378c43ac132dbc4adab",
@@ -2894,9 +2893,9 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-02T01:53:27.878Z",
-      "contentHash": "410a80ee2672c82f3cd5c914362a5544",
-      "noticeHash": "433e8687afacbc1a9c821c0631ab7413",
+      "lastChecked": "2026-12-03T06:49:00.891Z",
+      "contentHash": "e7007198fc9f75f6d610d0cdf7f9a5c6",
+      "noticeHash": "63fd89a3fef6f0e739fd71d254261b5b",
       "pdfHash": "f13c0c937c3b15778e23fadd6e751821",
       "noticeUrls": [
         "https://cdn.digialm.com//EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
@@ -2906,13 +2905,14 @@
         "https://dsssb.delhi.gov.in/dsssb-vacancies",
         "https://dsssb.delhi.gov.in/dsssb/archived-vacancies",
         "https://dsssb.delhi.gov.in/dsssb/corrigendum-corrigendum-regarding-revision-vacancies-post-junior-laboratory-assistant-post-0",
-        "https://dsssb.delhi.gov.in/dsssb/corrigendum-partial-modification-advertisement-no-032026-dated-29052026-respect-post-0",
         "https://dsssb.delhi.gov.in/dsssb/corrigendum-partial-modification-advertisement-no-042026-dated-30092026-respect-various-0",
         "https://dsssb.delhi.gov.in/dsssb/notice-conduct-skill-test-post-code-5924-junior-assistant-urdu-academy-and-post-code-3325-0",
-        "https://dsssb.delhi.gov.in/dsssb/notice-conducting-physical-endurance-test-pet-post-assistant-superintendent-post-code-3225-0",
         "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-2",
         "https://dsssb.delhi.gov.in/dsssb/notice-display-final-answer-keys-online-computer-based-examination-various-examinations-0",
         "https://dsssb.delhi.gov.in/dsssb/notice-display-final-answer-keys-online-computer-based-examination-various-examinations-1",
+        "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc",
+        "https://dsssb.delhi.gov.in/dsssb/notice-no-1679-release-tier-ii-marks-and-calling-e-dossiers-post-assistant-section-officer",
+        "https://dsssb.delhi.gov.in/dsssb/notice-no-393-notice-release-marks-and-shortlisting-candidates-trade-skill-test-post-cook",
         "https://dsssb.delhi.gov.in/dsssb/notification-online-examination-post-code-4122-physical-education-teacher-dirctorate-0",
         "https://dsssb.delhi.gov.in/dsssb/notification-online-examination-various-post-codes-various-departments-scheduled-15122026-0",
         "https://dsssb.delhi.gov.in/dsssb/notification-online-examination-various-post-codes-various-departments-scheduled-27-october-0",
@@ -4221,5 +4221,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-02T01:53:57.681Z"
+  "lastScan": "2026-12-03T06:49:30.349Z"
 }

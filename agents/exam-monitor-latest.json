@@ -1,302 +1,124 @@
 {
-  "scanTime": "2026-12-02T01:53:57.686Z",
-  "elapsedSeconds": 136,
-  "changesDetected": 38,
+  "scanTime": "2026-12-03T06:49:30.353Z",
+  "elapsedSeconds": 121.1,
+  "changesDetected": 16,
   "noiseDetected": 0,
   "changes": [
     {
       "site": "SSC",
       "type": "NEW_NOTICE",
-      "headline": "Important Notice-Re-Exam of SI in DP and CAPFs Examination, 2026 (Paper-1)",
-      "date": "2026-11-27T14:36:35.863Z",
-      "id": "xb5t52wyekmgvo9uwwtzk",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC and CBN) Examination 2025",
-      "date": "2026-11-27T06:01:36.142Z",
-      "id": "ka1og84ljrqco2e7kvwm0",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Important Notice - Change in PET/PST Centre of candidates in Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026",
-      "date": "2026-11-25T12:13:36.519Z",
-      "id": "y89fpqyet8skzs4i1y96a",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice GD Constable 2026_25112026.pdf",
+      "headline": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi)\r\n(80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March-2027-reg",
+      "date": "2026-12-02T06:36:56.777Z",
+      "id": "i7px8qppgfnhih0zf4jdq",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf",
       "url": "https://ssc.gov.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg.&nbsp;",
-      "date": "2026-12-01",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
+      "headline": "Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg.&nbsp;",
+      "date": "2026-12-02",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Opening of Portal for Submission of Scribe details by Eligible PwD/PwBD candidates for UGC-NET December 2026-reg.&nbsp;",
-      "date": "2026-12-01",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf",
+      "headline": "Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg.&nbsp;",
+      "date": "2026-12-02",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg&nbsp;",
-      "date": "2026-11-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
+      "headline": "Correction in the particulars of the online Application Form of SHRESHTA (NETS)-2027&nbsp;",
+      "date": "2026-12-02",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf",
       "url": "https://nta.ac.in"
     },
     {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "e Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.&nbsp;",
-      "date": "2026-11-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "lications for Empanelment of Invigilators for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.&nbsp;",
-      "date": "2026-11-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "ions for Empanelment of City Coordinators for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.&nbsp;",
-      "date": "2026-11-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261130194535.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg.&nbsp;",
-      "date": "2026-11-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Correction in the Particulars of the Online Application Form for NIFTEE-2027 reg.&nbsp;",
-      "date": "2026-11-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261130122913.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "candidates allotted an Examination City outside their four preferences to select another Examination City-Joint CSIR-UGC NET December 2026-reg.&nbsp;",
-      "date": "2026-11-28",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261128230042.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination&nbsp;",
-      "date": "2026-11-27",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261127225543.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg.&nbsp;",
-      "date": "2026-11-27",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "ity for candidates allotted an Examination City outside their four preferences to select another Examination City – UGC-NET December 2026 – reg.&nbsp;",
-      "date": "2026-11-26",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261126205025.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg.&nbsp;",
-      "date": "2026-11-26",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261126182327.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Advance Intimation of Examination City for UGC-NET December 2026 – reg.&nbsp;",
-      "date": "2026-11-25",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261125231704.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Engagement of Office Assistant (OA) at NTA on contractual basis&nbsp;",
-      "date": "2026-11-25",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261125203042.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Regarding Examination Schedule, Reporting Time, Lunch Break and Other Instructions for RIMC Entrance Examination Scheduled on 06 December 2026.&nbsp;",
-      "date": "2026-11-25",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261125175249.pdf",
-      "url": "https://nta.ac.in"
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-03T06:47:39.285Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-02T01:51:51.445Z"
+      "detectedAt": "2026-12-03T06:47:38.429Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Document/SAKSHAM-3-499.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-02T01:52:27.739Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-02T01:52:27.739Z"
+      "detectedAt": "2026-12-03T06:48:13.110Z"
     },
     {
       "site": "CISF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/1549_accntnt_hindi.pdf",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-02T01:52:28.329Z"
+      "detectedAt": "2026-12-03T06:48:13.839Z"
     },
     {
-      "site": "CBSE",
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/recruitment#dbim-about-extra",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-12-03T06:48:13.839Z"
+    },
+    {
+      "site": "KVS",
       "type": "TEXT_NOTICE",
-      "url": "https://www.cbse.gov.in/",
-      "detectedAt": "2026-12-02T01:52:24.072Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112510.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-02T01:52:28.507Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112560.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-02T01:52:28.507Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112567.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-02T01:52:28.507Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112633.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-02T01:52:28.507Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112766.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-02T01:52:28.507Z"
+      "detectedAt": "2026-12-03T06:48:15.047Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-02T01:52:43.595Z"
+      "detectedAt": "2026-12-03T06:48:27.984Z"
     },
     {
       "site": "TNPSC",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.tnpsc.gov.in/english/notification.aspx",
-      "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-02T01:52:44.171Z"
-    },
-    {
-      "site": "CTET",
       "type": "TEXT_NOTICE",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-02T01:53:28.349Z"
+      "url": "https://www.tnpsc.gov.in/",
+      "detectedAt": "2026-12-03T06:48:28.166Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/corrigendum-partial-modification-advertisement-no-042026-dated-30092026-respect-various-0",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-02T01:53:27.878Z"
+      "detectedAt": "2026-12-03T06:49:00.891Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notification-online-examination-post-code-4122-physical-education-teacher-dirctorate-0",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-no-1679-release-tier-ii-marks-and-calling-e-dossiers-post-assistant-section-officer",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-02T01:53:27.878Z"
+      "detectedAt": "2026-12-03T06:49:00.891Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/rejection-notice-no-1676-pgt-english-female-under-post-code-0625-doe",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-no-393-notice-release-marks-and-shortlisting-candidates-trade-skill-test-post-cook",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-02T01:53:27.878Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/result-notice-no-1677-pgt-english-female-under-post-code-0625-doe",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-02T01:53:27.878Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1673_0001.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-02T01:53:27.878Z"
+      "detectedAt": "2026-12-03T06:49:00.891Z"
     },
     {
       "site": "UP Board",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://upmsp.edu.in/Downloads/Notification_Centre_26112026.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-02T01:53:28.367Z"
+      "detectedAt": "2026-12-03T06:49:01.683Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 28,
+  "errors": 27,
   "errorDetails": [
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
-      "error": "write EPROTO 00CD3775E37D0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
-    },
     {
       "site": "SBI Careers",
       "url": "https://bank.sbi/web/careers/current-openings",
@@ -325,7 +147,7 @@
     {
       "site": "Air Force",
       "url": "https://afcat.cdac.in/AFCAT/",
-      "error": "Timeout"
+      "error": "getaddrinfo ENOTFOUND afcat.cdac.in"
     },
     {
       "site": "BSF",
