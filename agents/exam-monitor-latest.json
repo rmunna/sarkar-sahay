@@ -1,129 +1,118 @@
 {
-  "scanTime": "2026-12-03T06:49:30.353Z",
-  "elapsedSeconds": 121.1,
-  "changesDetected": 16,
-  "noiseDetected": 0,
+  "scanTime": "2026-12-04T20:37:49.830Z",
+  "elapsedSeconds": 120.1,
+  "changesDetected": 14,
+  "noiseDetected": 1,
   "changes": [
     {
       "site": "SSC",
       "type": "NEW_NOTICE",
-      "headline": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi)\r\n(80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March-2027-reg",
-      "date": "2026-12-02T06:36:56.777Z",
-      "id": "i7px8qppgfnhih0zf4jdq",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf",
+      "headline": "Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+      "date": "2026-12-04T11:59:34.503Z",
+      "id": "3y05f9ekri4734l7ll64m",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
       "url": "https://ssc.gov.in"
     },
     {
-      "site": "NTA",
+      "site": "SSC",
       "type": "NEW_NOTICE",
-      "headline": "Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg.&nbsp;",
-      "date": "2026-12-02",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf",
-      "url": "https://nta.ac.in"
+      "headline": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+      "date": "2026-12-04T11:54:24.357Z",
+      "id": "xnxhrivdagiofzwictihz",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+      "url": "https://ssc.gov.in"
     },
     {
-      "site": "NTA",
+      "site": "SSC",
       "type": "NEW_NOTICE",
-      "headline": "Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg.&nbsp;",
-      "date": "2026-12-02",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Correction in the particulars of the online Application Form of SHRESHTA (NETS)-2027&nbsp;",
-      "date": "2026-12-02",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf",
-      "url": "https://nta.ac.in"
+      "headline": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+      "date": "2026-12-03T11:46:27.548Z",
+      "id": "oq7h0jzdnhomfj32ifbb4",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf",
+      "url": "https://ssc.gov.in"
     },
     {
       "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "type": "TEXT_NOTICE",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-03T06:47:39.285Z"
+      "detectedAt": "2026-12-04T20:35:59.107Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-03T06:47:38.429Z"
+      "detectedAt": "2026-12-04T20:35:58.513Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-03T06:48:13.110Z"
+      "detectedAt": "2026-12-04T20:36:33.439Z"
     },
     {
       "site": "CISF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/ac_ldce_27.pdf",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-03T06:48:13.839Z"
+      "detectedAt": "2026-12-04T20:36:34.131Z"
     },
     {
       "site": "CISF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/recruitment#dbim-about-extra",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/gem_bid_it_infra.pdf",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-03T06:48:13.839Z"
+      "detectedAt": "2026-12-04T20:36:34.131Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120414.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-03T06:48:15.047Z"
+      "detectedAt": "2026-12-04T20:36:34.308Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120491.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-04T20:36:34.308Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-03T06:48:27.984Z"
+      "detectedAt": "2026-12-04T20:36:48.758Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-03T06:48:28.166Z"
+      "detectedAt": "2026-12-04T20:36:47.994Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-conduct-driving-skill-test-post-code-81324-driver-staff-car-driver-ordinary-grade-0",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-03T06:49:00.891Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-no-1679-release-tier-ii-marks-and-calling-e-dossiers-post-assistant-section-officer",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-03T06:49:00.891Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-no-393-notice-release-marks-and-shortlisting-candidates-trade-skill-test-post-cook",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-03T06:49:00.891Z"
+      "detectedAt": "2026-12-04T20:37:20.332Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-03T06:49:01.683Z"
+      "detectedAt": "2026-12-04T20:37:20.819Z"
     }
   ],
-  "noiseChanges": [],
-  "errors": 27,
-  "errorDetails": [
+  "noiseChanges": [
     {
       "site": "SBI Careers",
+      "type": "CONTENT_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "error": ""
-    },
+      "detectedAt": "2026-12-04T20:35:59.623Z"
+    }
+  ],
+  "errors": 27,
+  "errorDetails": [
     {
       "site": "NABARD",
       "url": "https://www.nabard.org/career-notices.aspx",
@@ -217,6 +206,11 @@
     {
       "site": "HPSC",
       "url": "https://www.hpsc.gov.in/",
+      "error": "Timeout"
+    },
+    {
+      "site": "JPSC",
+      "url": "https://www.jpsc.gov.in/",
       "error": "Timeout"
     },
     {
