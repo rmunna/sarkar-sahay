@@ -1,118 +1,79 @@
 {
-  "scanTime": "2026-12-04T20:37:49.830Z",
-  "elapsedSeconds": 120.1,
-  "changesDetected": 14,
-  "noiseDetected": 1,
+  "scanTime": "2026-12-05T07:07:31.598Z",
+  "elapsedSeconds": 123.5,
+  "changesDetected": 9,
+  "noiseDetected": 0,
   "changes": [
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
-      "date": "2026-12-04T11:59:34.503Z",
-      "id": "3y05f9ekri4734l7ll64m",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
-      "date": "2026-12-04T11:54:24.357Z",
-      "id": "xnxhrivdagiofzwictihz",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
-      "date": "2026-12-03T11:46:27.548Z",
-      "id": "oq7h0jzdnhomfj32ifbb4",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "IBPS",
-      "type": "TEXT_NOTICE",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-04T20:35:59.107Z"
-    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-04T20:35:58.513Z"
+      "detectedAt": "2026-12-05T07:05:37.042Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-04T20:36:33.439Z"
+      "detectedAt": "2026-12-05T07:06:11.216Z"
     },
     {
       "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/ac_ldce_27.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-04T20:36:34.131Z"
-    },
-    {
-      "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/gem_bid_it_infra.pdf",
-      "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-04T20:36:34.131Z"
+      "detectedAt": "2026-12-05T07:06:11.852Z"
     },
     {
       "site": "KVS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120414.pdf",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-04T20:36:34.308Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120491.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-04T20:36:34.308Z"
+      "detectedAt": "2026-12-05T07:06:12.413Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-04T20:36:48.758Z"
+      "detectedAt": "2026-12-05T07:06:27.409Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-04T20:36:47.994Z"
+      "detectedAt": "2026-12-05T07:06:26.173Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-05T07:07:00.837Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-conduct-driving-skill-test-post-code-81324-driver-staff-car-driver-ordinary-grade-0",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/speaking_order_2.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-04T20:37:20.332Z"
+      "detectedAt": "2026-12-05T07:07:00.271Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-04T20:37:20.819Z"
+      "detectedAt": "2026-12-05T07:07:02.630Z"
     }
   ],
-  "noiseChanges": [
+  "noiseChanges": [],
+  "errors": 28,
+  "errorDetails": [
+    {
+      "site": "IBPS",
+      "url": "https://www.ibps.in/",
+      "error": "write EPROTO 000DB4F55F710000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
+    },
     {
       "site": "SBI Careers",
-      "type": "CONTENT_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-04T20:35:59.623Z"
-    }
-  ],
-  "errors": 27,
-  "errorDetails": [
+      "error": ""
+    },
     {
       "site": "NABARD",
       "url": "https://www.nabard.org/career-notices.aspx",
@@ -186,7 +147,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
@@ -206,11 +167,6 @@
     {
       "site": "HPSC",
       "url": "https://www.hpsc.gov.in/",
-      "error": "Timeout"
-    },
-    {
-      "site": "JPSC",
-      "url": "https://www.jpsc.gov.in/",
       "error": "Timeout"
     },
     {
