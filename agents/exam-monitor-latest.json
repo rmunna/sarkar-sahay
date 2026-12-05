@@ -1,74 +1,77 @@
 {
-  "scanTime": "2026-12-05T07:07:31.598Z",
-  "elapsedSeconds": 123.5,
-  "changesDetected": 9,
+  "scanTime": "2026-12-05T20:14:53.144Z",
+  "elapsedSeconds": 130.6,
+  "changesDetected": 10,
   "noiseDetected": 0,
   "changes": [
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg&nbsp;",
+      "date": "2026-12-05",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Re-opening of the Online Application Portal for SHRESHTA (NETS)-2027.reg.&nbsp;",
+      "date": "2026-12-05",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf",
+      "url": "https://nta.ac.in"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-05T07:05:37.042Z"
+      "detectedAt": "2026-12-05T20:12:52.249Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-05T07:06:11.216Z"
+      "detectedAt": "2026-12-05T20:13:27.056Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-05T07:06:11.852Z"
+      "detectedAt": "2026-12-05T20:13:27.247Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-05T07:06:12.413Z"
+      "detectedAt": "2026-12-05T20:13:28.009Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-05T07:06:27.409Z"
+      "detectedAt": "2026-12-05T20:13:41.443Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-05T07:06:26.173Z"
-    },
-    {
-      "site": "CTET",
-      "type": "TEXT_NOTICE",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-05T07:07:00.837Z"
+      "detectedAt": "2026-12-05T20:13:41.957Z"
     },
     {
       "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/speaking_order_2.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-05T07:07:00.271Z"
+      "detectedAt": "2026-12-05T20:14:23.559Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-05T07:07:02.630Z"
+      "detectedAt": "2026-12-05T20:14:23.977Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 28,
+  "errors": 27,
   "errorDetails": [
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
-      "error": "write EPROTO 000DB4F55F710000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
-    },
     {
       "site": "SBI Careers",
       "url": "https://bank.sbi/web/careers/current-openings",
@@ -147,7 +150,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
