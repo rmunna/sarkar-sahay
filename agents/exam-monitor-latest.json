@@ -1,82 +1,115 @@
 {
-  "scanTime": "2026-12-05T20:14:53.144Z",
-  "elapsedSeconds": 130.6,
-  "changesDetected": 10,
+  "scanTime": "2026-12-06T20:15:06.933Z",
+  "elapsedSeconds": 122.6,
+  "changesDetected": 16,
   "noiseDetected": 0,
   "changes": [
     {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg&nbsp;",
-      "date": "2026-12-05",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
-      "url": "https://nta.ac.in"
+      "site": "IBPS",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-06T20:13:14.385Z"
     },
     {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Re-opening of the Online Application Portal for SHRESHTA (NETS)-2027.reg.&nbsp;",
-      "date": "2026-12-05",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf",
-      "url": "https://nta.ac.in"
+      "site": "SBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://bank.sbi/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-06T20:13:16.641Z"
+    },
+    {
+      "site": "SBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://bank.sbi/documents/77530/0/corrigendum.pdf/98dc9b0d-9edb-7756-11ef-cd945e8bef42?t=1756993788841",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-06T20:13:16.641Z"
+    },
+    {
+      "site": "SBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://bank.sbi/documents/77530/43947057/020824-How+to+Apply.pdf/5dba09bb-47b2-1212-5f31-53c02fec6001?t=1722603063162",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-06T20:13:16.641Z"
+    },
+    {
+      "site": "SBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://bank.sbi/documents/77530/43947057/111124-NOTICE+FOR+ONLINE+WRITTEN+TEST.pdf/2f87602f-cd33-8057-4509-7f9dd779b4bf?t=1731329752491",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-06T20:13:16.641Z"
+    },
+    {
+      "site": "SBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://bank.sbi/documents/77530/43947057/180724-CTC+Negotiation+Form.pdf",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-06T20:13:16.641Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-05T20:12:52.249Z"
+      "detectedAt": "2026-12-06T20:13:13.706Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-05T20:13:27.056Z"
+      "detectedAt": "2026-12-06T20:13:47.597Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-05T20:13:27.247Z"
+      "detectedAt": "2026-12-06T20:13:48.369Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-05T20:13:28.009Z"
+      "detectedAt": "2026-12-06T20:13:49.296Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-06T20:14:02.691Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-05T20:13:41.443Z"
+      "detectedAt": "2026-12-06T20:14:02.712Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-05T20:13:41.957Z"
+      "detectedAt": "2026-12-06T20:14:02.695Z"
+    },
+    {
+      "site": "CTET",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-06T20:14:37.831Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-05T20:14:23.559Z"
+      "detectedAt": "2026-12-06T20:14:37.514Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-05T20:14:23.977Z"
+      "detectedAt": "2026-12-06T20:14:38.056Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 27,
+  "errors": 26,
   "errorDetails": [
-    {
-      "site": "SBI Careers",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "error": ""
-    },
     {
       "site": "NABARD",
       "url": "https://www.nabard.org/career-notices.aspx",
@@ -150,7 +183,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",

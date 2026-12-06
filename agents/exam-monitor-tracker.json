@@ -57,7 +57,7 @@
       "lastChanged": "2026-03-01T02:46:19.512Z"
     },
     "ssc:notices": {
-      "lastChecked": "2026-12-05T20:12:43.872Z",
+      "lastChecked": "2026-12-06T20:13:05.704Z",
       "noticeIds": [
         "3y05f9ekri4734l7ll64m",
         "xnxhrivdagiofzwictihz",
@@ -82,7 +82,7 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-05T20:12:47.872Z",
+      "lastChecked": "2026-12-06T20:13:09.389Z",
       "noticeIds": [
         "20261205140749",
         "20261205124428",
@@ -953,13 +953,13 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-05T20:12:50.763Z",
+      "lastChecked": "2026-12-06T20:13:12.136Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-05T20:12:53.173Z",
-      "contentHash": "762334b1865024379d19e1130b433b87",
+      "lastChecked": "2026-12-06T20:13:14.385Z",
+      "contentHash": "568853d0e1e593432a543efc750fc689",
       "noticeHash": "2766f5a5f9a79bc786adae45b35ec7e7",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -970,16 +970,165 @@
       "pdfs": []
     },
     "sbi:hash": {
-      "lastChecked": "2026-12-04T20:35:59.623Z",
-      "contentHash": "4667f5fd75109ad0bcb639a7e6039ef6",
-      "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
-      "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
-      "noticeUrls": [],
-      "pdfs": []
+      "lastChecked": "2026-12-06T20:13:16.641Z",
+      "contentHash": "430627c3aa0103077f30ce2db4944f06",
+      "noticeHash": "45864213456e5356b378e86bb60c28fb",
+      "pdfHash": "95534998bfd42162948a4e8e517d46bd",
+      "noticeUrls": [
+        "https://bank.sbi/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf",
+        "https://bank.sbi/documents/77530/0/corrigendum.pdf/98dc9b0d-9edb-7756-11ef-cd945e8bef42?t=1756993788841",
+        "https://bank.sbi/documents/77530/43947057/020824-How+to+Apply.pdf/5dba09bb-47b2-1212-5f31-53c02fec6001?t=1722603063162",
+        "https://bank.sbi/documents/77530/43947057/111124-NOTICE+FOR+ONLINE+WRITTEN+TEST.pdf/2f87602f-cd33-8057-4509-7f9dd779b4bf?t=1731329752491",
+        "https://bank.sbi/documents/77530/43947057/180724-CTC+Negotiation+Form.pdf",
+        "https://bank.sbi/documents/77530/43947057/310724-FORMAT_EXPERIENCE+CERT.pdf",
+        "https://bank.sbi/documents/77530/43947057/CORRIGENDUM+COS.pdf/12024fc4-08f1-2249-dda0-b6f398a88147?t=1740466788969",
+        "https://bank.sbi/documents/77530/43947057/CORRIGENDUM+FLC+COUNSELLOR.pdf/f11f6714-8c5c-681e-edc9-bfb7c1485b9e?t=1740828149000",
+        "https://bank.sbi/documents/77530/43947057/CORRIGENDUM+I+SCO+16.pdf/586e2227-76e8-05ec-16c8-9c243efdf02e?t=1728026894065",
+        "https://bank.sbi/documents/77530/43947057/SBIPO-RESULT-2024-25-15-COL-FORMAT.pdf/d9e10a8d-278a-901e-fc64-e357f8a43b8d?t=1749791449007",
+        "https://bank.sbi/documents/77530/43947057/notice+for+PE+Dates.pdf/eae033a2-aef6-720f-9cbd-e857caf053ab?t=1739859960425",
+        "https://bank.sbi/documents/77530/52947104/05022026_Junior+Associates-WL-2-2024-RESULT-15+FORMAT.pdf/b82f59d3-4c96-87ec-46b6-74156aeb7f07?t=1770294554772",
+        "https://bank.sbi/documents/77530/52947104/19122025-SBIPO-RESULT-2025-25-15-COL-FORMAT+%281%29.pdf/676b6ad1-999c-cc50-00e3-7e83ea16c5d6?t=1766141040106",
+        "https://bank.sbi/documents/77530/52947104/27022026_Junior+Associates-mains-2025-RESULT-15+FORMAT.pdf/e4e8f7b3-d429-a855-3000-142dfdb5295b?t=1772180230964",
+        "https://bank.sbi/documents/77530/52947104/CORRIGENDUM+NEW.pdf/146a0ebf-0f51-498e-c7f5-203a63e75ea8?t=1757916686750",
+        "https://bank.sbi/documents/77530/52947104/Junior+Associates-SPLDRIVE-2024-25-RESULT-15+FORMAT.pdf/a11c4ca7-f15c-0941-6a70-26d1acf1d717?t=1748419884479",
+        "https://bank.sbi/documents/77530/52947104/Junior+Associates-WL-1-2024-RESULT-15+FORMAT.pdf/80582550-b822-4507-3552-4d958f12dcf0?t=1755065695627",
+        "https://bank.sbi/documents/77530/52947104/Junior+Associates-WL-2-2024-RESULT-15+FORMAT.pdf/99e2a7c3-28bc-f2e9-f48d-51549c9e4f3b?t=1761305630451",
+        "https://bank.sbi/documents/77530/52947104/Junior+Associates-mains-2024-RESULT-15+FORMAT.pdf/2be30817-a971-8bca-74ff-3f1274a37079?t=1749637240610",
+        "https://bank.sbi/documents/77530/52947104/corrigendum.pdf/da5f16dd-2234-2eb3-5401-ff40b28aa0e6?t=1767267842772",
+        "https://bank.sbi/documents/77530/57941334/SCO_02_AM-RESULT-5+FORMAT.pdf/5373b748-f632-5496-a222-b555fb48c77b?t=1795613150591",
+        "https://bank.sbi/documents/77530/57941334/SCO_02_DM-RESULT-5+FORMAT.pdf/b5b3191f-7370-5341-3c17-c11a81868a7d?t=1795613169183",
+        "https://bank.sbi/documents/77530/59067274/02092026SBIPOMainsEnglish.pdf",
+        "https://bank.sbi/documents/77530/59067274/02092026SBIPOMainsHindi.pdf",
+        "https://bank.sbi/web/careers/crpd/2024/clk-pre-phase-1-result",
+        "https://bank.sbi/web/careers/po-pre-result-2025",
+        "https://bank.sbi/web/careers/recruitment-results",
+        "https://bank.sbi/web/careers/recruitment-results-archive",
+        "https://bank.sbi/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_Eng.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/Important_Notice_for_Psychometric_Test.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/Notice.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_02_DM_RESULT_10_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_03_BMO_RESULT_10_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_12_Select_list.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Biodata_Form_for_PO.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Junior_Associates-WL-2-2025-RESULT-15_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Notice_for_Psychometric_Test.pdf",
+        "https://ibpsonline.ibps.in/sbicboapr25/intcla_oct25/login.php?appid=cfc16012f79ceb914a4dd8d1d21b9af6",
+        "https://ibpsonline.ibps.in/sbicboapr25/oecla_jul25/login.php?appid=68bb30f758f8b0ef4f04597322a7d364",
+        "https://ibpsonline.ibps.in/sbijanov24/opecla_apr25/login.php?appid=0cbb97904c4614e925df6f14cadd0bf2",
+        "https://ibpsonline.ibps.in/sbipomay25/geintcla_nov25/login.php?appid=3bead2eb3cd3950d4ce7d3d2fcabf27a",
+        "https://ibpsonline.ibps.in/sbiponov24/geicla_may25/login.php?appid=0aee23492d29ea2cdc5d5972d1aec491",
+        "https://ibpsonline.ibps.in/sbiponov24/oecla_feb25/login.php?appid=a901c7d3c7dc842a3240b24b6873442d",
+        "https://ibpsonline.ibps.in/sbiponov24/oeclb_apr25/login.php?appid=b4d9209386abe07c255bb9c1bf0a7451",
+        "https://ibpsonline.ibps.in/sbiponov24/ptcla_may25/login.php?appid=194870a40a97ec7688fdc8855f9e92ac",
+        "https://ibpsonline.ibps.in/sbisco2aug24/intcla_jan25/login.php?appid=d783f28f252b616f38ceb187e1404654",
+        "https://ibpsonline.ibps.in/sbiscoaug24/oecla_dece24/login.php?appid=a4da1418c994b1cd272e76c8ebbbd3d5",
+        "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
+        "https://ibpsreg.ibps.in/sbijajul26/oecla_sep26/login.php?appid=24c6ba07c29762dbe2586e1f533198ec",
+        "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_oct26/login.php?appid=04e9489a07d6ad26422f6cd271a26ea2",
+        "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_sep26/login.php?appid=59aa359ce90f3aa7138427a0a18efaa7",
+        "https://ibpsreg.ibps.in/sbipojun26/geicla_novm26/login.php?appid=c13394dc2fab18c4ca2c73aa0e903f65",
+        "https://ibpsreg.ibps.in/sbipojun26/optcla_oct26/login.php?appid=0ccc916d16abf7276a74ae4a24e0074b",
+        "https://ibpsreg.ibps.in/sbiscojun26/oecla_aug26/login.php?appid=97bf52be7c16b2339a4baf81fc2afe08",
+        "https://ibpsreg.ibps.in/sbiscoljun26/intclg_oct26/login.php?appid=e625fb5f5b0c906616020b61d08dc3ac",
+        "https://recruitment.bank.sbi/crpd-rs-2024-25-08/apply",
+        "https://recruitment.bank.sbi/crpd-rs-2024-25-34/apply",
+        "https://recruitment.bank.sbi/crpd-rs-2025-26-01/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-06/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-09/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-1/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-10/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-11/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-13/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-14/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-16/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-2/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-21/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-26/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-27/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-28/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-29/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-3/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-30/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-31/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-32/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-35/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-4/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2024-25-5/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2025-26-02/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2025-26-05/apply",
+        "https://recruitment.bank.sbi/crpd-sco-2025-26-09/apply",
+        "https://recruitment.bank.sbi/crpdrs33/apply",
+        "https://recruitment.sbi.bank.in/crpd-rs-2025-26-28/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-07/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-08/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-10/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-12/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-14/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-16/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-17/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-19/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-20/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-22/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-24/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-25/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2025-26-27/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-01/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-13/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-15/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-20/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-21/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-22/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-24/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-25/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-26/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-27/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-30/apply",
+        "https://recruitment.sbi.bank.in/crpd-sco-2026-27-36/apply",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Eng_2026_27_17.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Hindi_2026_27_17.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/SCRIBE_GUIDELINE_2026_27_17.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/19102026_SBI_JA_BKLG_2026-27_Scribe_Guidelines.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/19102026_SBI_Junior_Associates_Mains_IH_Eng_29.10.206.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/19102026_SBI_Junior_Associates_Mains_IH_Hindi_29.10.206.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/Apprentices-2026-RESULT-15-FORMAT.pdf"
+      ],
+      "pdfs": [
+        "https://bank.sbi/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf",
+        "https://bank.sbi/documents/77530/43947057/180724-CTC+Negotiation+Form.pdf",
+        "https://bank.sbi/documents/77530/43947057/310724-FORMAT_EXPERIENCE+CERT.pdf",
+        "https://bank.sbi/documents/77530/59067274/02092026SBIPOMainsEnglish.pdf",
+        "https://bank.sbi/documents/77530/59067274/02092026SBIPOMainsHindi.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_Eng.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/Important_Notice_for_Psychometric_Test.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/Notice.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_02_DM_RESULT_10_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_03_BMO_RESULT_10_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/10/SCO_12_Select_list.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Biodata_Form_for_PO.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Junior_Associates-WL-2-2025-RESULT-15_FORMAT.pdf",
+        "https://bank.sbi/webfiles/uploads/files_2627/11/Notice_for_Psychometric_Test.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Eng_2026_27_17.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Hindi_2026_27_17.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/SCRIBE_GUIDELINE_2026_27_17.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/19102026_SBI_JA_BKLG_2026-27_Scribe_Guidelines.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/19102026_SBI_Junior_Associates_Mains_IH_Eng_29.10.206.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/19102026_SBI_Junior_Associates_Mains_IH_Hindi_29.10.206.pdf",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/Apprentices-2026-RESULT-15-FORMAT.pdf"
+      ]
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-05T20:13:41.443Z",
-      "contentHash": "a4274b5f9d66093564cc79f8af29f45d",
+      "lastChecked": "2026-12-06T20:14:02.712Z",
+      "contentHash": "01f5d28bb1a2993b08ad15b93d006475",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -990,7 +1139,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-05T20:12:52.609Z",
+      "lastChecked": "2026-12-06T20:13:14.090Z",
       "contentHash": "1541cd160c10a89a1da28536b8e0fbd0",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1029,8 +1178,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-05T20:12:52.249Z",
-      "contentHash": "6e36ee16bab3ad93af1692100e3e10bf",
+      "lastChecked": "2026-12-06T20:13:13.706Z",
+      "contentHash": "0ea28a1c13bdb1cfb378e8caa4048680",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1087,7 +1236,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-05T20:13:23.661Z",
+      "lastChecked": "2026-12-06T20:13:45.419Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1149,8 +1298,8 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-05T20:13:27.247Z",
-      "contentHash": "eae44a53201ad16ce810f9d8adaff70a",
+      "lastChecked": "2026-12-06T20:13:48.369Z",
+      "contentHash": "97cb75804402f19ebbd168c173247eb5",
       "noticeHash": "14ee146aa06077c82e631a20534ebb08",
       "pdfHash": "b9eccacd09088d9faee8826e5f7b999a",
       "noticeUrls": [
@@ -1234,8 +1383,8 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-05T20:13:27.056Z",
-      "contentHash": "874a5a1aaa1c81030e7c273c1d12a530",
+      "lastChecked": "2026-12-06T20:13:47.597Z",
+      "contentHash": "bc9e3d9a2ea15041d8ca5df76f5e2839",
       "noticeHash": "900d05a74656e0b0bcaefb4fa8d8349a",
       "pdfHash": "40ab3668e3984cbd9b7058b6062a1b38",
       "noticeUrls": [
@@ -1297,8 +1446,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-05T20:13:28.009Z",
-      "contentHash": "e6b471d549561c1e0ba28bf5929e5327",
+      "lastChecked": "2026-12-06T20:13:49.296Z",
+      "contentHash": "7bbfe64830dcdb206a9d55a07d10aaa1",
       "noticeHash": "3afe4b2e82de0407e14355828801faa5",
       "pdfHash": "fb692ef6b0af933ee50070e45ff3b0b2",
       "noticeUrls": [
@@ -1527,8 +1676,8 @@
       ]
     },
     "tnpsc:hash": {
-      "lastChecked": "2026-12-05T20:13:41.957Z",
-      "contentHash": "9d1845d5c04a10b3a2cd2047f22aa577",
+      "lastChecked": "2026-12-06T20:14:02.695Z",
+      "contentHash": "769beefc73276cdd354e3da14a9bfe2f",
       "noticeHash": "65d9c4771dd6d17ad3380b95eb115e81",
       "pdfHash": "3d20270dfa05e34cae07b5b211f18dbb",
       "noticeUrls": [
@@ -1585,8 +1734,8 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-05T20:13:41.388Z",
-      "contentHash": "1add884628fc9f028121811137f313e4",
+      "lastChecked": "2026-12-06T20:14:02.691Z",
+      "contentHash": "9e1a949c1ea8a3b9f29ddc59d82e06ab",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
       "noticeUrls": [
@@ -2247,7 +2396,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-05T20:13:59.986Z",
+      "lastChecked": "2026-12-06T20:14:20.407Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2705,7 +2854,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-05T20:14:21.157Z",
+      "lastChecked": "2026-12-06T20:14:35.196Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2713,8 +2862,8 @@
       "pdfs": []
     },
     "up-board:hash": {
-      "lastChecked": "2026-12-05T20:14:23.977Z",
-      "contentHash": "74bdd74e32e02e5d2269d4394ccd18f4",
+      "lastChecked": "2026-12-06T20:14:38.056Z",
+      "contentHash": "478634eaaa69d90232d05944a605e0b2",
       "noticeHash": "384899c1f7ee05ee180c2701bf481534",
       "pdfHash": "02af27b99ca06c023509e6fbdaa1b528",
       "noticeUrls": [
@@ -2862,15 +3011,14 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-05T20:14:24.438Z",
-      "contentHash": "a513b3d2e7be773ce9610e2e600a0fdf",
-      "noticeHash": "141f22ea2cc014b2640e654e2c53fdb7",
-      "pdfHash": "b1e94604f2418378c43ac132dbc4adab",
+      "lastChecked": "2026-12-06T20:14:37.831Z",
+      "contentHash": "8df0d27a6af582bb5d34504ae5b25cf6",
+      "noticeHash": "df2972bb5a3b54af5953f6ba09af85ab",
+      "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032515.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032562.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/04/2022042551.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/02/202602251588838774.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603121086699841.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603311458590440.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/202604011187448306.pdf",
@@ -2880,13 +3028,13 @@
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/08/20260825641447501.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260907461266783.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf",
         "https://ctet.nic.in/ctet-sep-2026-login-2/"
       ],
       "pdfs": [
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032515.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032562.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/04/2022042551.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/02/202602251588838774.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603121086699841.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603311458590440.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/202604011187448306.pdf",
@@ -2895,12 +3043,13 @@
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/06/202606151389616278.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/08/20260825641447501.pdf",
         "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260907461266783.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf"
+        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf"
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-05T20:14:23.559Z",
-      "contentHash": "04fa240fafef8d93203afcbab6add57d",
+      "lastChecked": "2026-12-06T20:14:37.514Z",
+      "contentHash": "1d5e1fdf9f2f0fba31d71e6f66f17bc7",
       "noticeHash": "25887e2024429fb01b8c99618886473c",
       "pdfHash": "5a11c3608d1c53f3c9c779afd5c54bbf",
       "noticeUrls": [
@@ -4227,5 +4376,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-05T20:14:53.139Z"
+  "lastScan": "2026-12-06T20:15:06.930Z"
 }
