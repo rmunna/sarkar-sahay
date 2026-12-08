@@ -1,115 +1,84 @@
 {
-  "scanTime": "2026-12-06T20:15:06.933Z",
-  "elapsedSeconds": 122.6,
-  "changesDetected": 16,
+  "scanTime": "2026-12-08T01:45:03.856Z",
+  "elapsedSeconds": 130.1,
+  "changesDetected": 10,
   "noiseDetected": 0,
   "changes": [
     {
       "site": "IBPS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/recruitment/",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-06T20:13:14.385Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://bank.sbi/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-06T20:13:16.641Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://bank.sbi/documents/77530/0/corrigendum.pdf/98dc9b0d-9edb-7756-11ef-cd945e8bef42?t=1756993788841",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-06T20:13:16.641Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://bank.sbi/documents/77530/43947057/020824-How+to+Apply.pdf/5dba09bb-47b2-1212-5f31-53c02fec6001?t=1722603063162",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-06T20:13:16.641Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://bank.sbi/documents/77530/43947057/111124-NOTICE+FOR+ONLINE+WRITTEN+TEST.pdf/2f87602f-cd33-8057-4509-7f9dd779b4bf?t=1731329752491",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-06T20:13:16.641Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://bank.sbi/documents/77530/43947057/180724-CTC+Negotiation+Form.pdf",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-06T20:13:16.641Z"
+      "detectedAt": "2026-12-08T01:43:03.199Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-06T20:13:13.706Z"
+      "detectedAt": "2026-12-08T01:43:03.170Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Distinguished%20Service%20(PSM)2026-423.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-06T20:13:47.597Z"
+      "detectedAt": "2026-12-08T01:43:38.467Z"
     },
     {
       "site": "CISF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/3953_declaration_base_points.pdf",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-06T20:13:48.369Z"
+      "detectedAt": "2026-12-08T01:43:38.794Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-06T20:13:49.296Z"
+      "detectedAt": "2026-12-08T01:43:42.189Z"
     },
     {
-      "site": "CUET",
-      "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-06T20:14:02.691Z"
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-08T01:43:42.189Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-06T20:14:02.712Z"
+      "detectedAt": "2026-12-08T01:43:52.941Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-06T20:14:02.695Z"
-    },
-    {
-      "site": "CTET",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-06T20:14:37.831Z"
+      "detectedAt": "2026-12-08T01:43:53.968Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1073.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-06T20:14:37.514Z"
+      "detectedAt": "2026-12-08T01:44:34.145Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-06T20:14:38.056Z"
+      "detectedAt": "2026-12-08T01:44:34.398Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 26,
+  "errors": 28,
   "errorDetails": [
+    {
+      "site": "SBI Careers",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "error": ""
+    },
     {
       "site": "NABARD",
       "url": "https://www.nabard.org/career-notices.aspx",
@@ -183,7 +152,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
@@ -203,6 +172,11 @@
     {
       "site": "HPSC",
       "url": "https://www.hpsc.gov.in/",
+      "error": "Timeout"
+    },
+    {
+      "site": "JPSC",
+      "url": "https://www.jpsc.gov.in/",
       "error": "Timeout"
     },
     {
