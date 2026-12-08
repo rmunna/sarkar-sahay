@@ -1,56 +1,38 @@
 {
-  "scannedAt": "2026-11-24T04:51:48.377653",
+  "scannedAt": "2026-12-08T05:11:18.645057",
   "results": [
     {
-      "topic": "pension",
-      "category": "Realtime RSS (IN)",
-      "rising_value": 100,
-      "guide_exists": "rj-widow-pension",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "rakesh bedi",
-      "category": "Realtime RSS (IN)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ugc net",
-      "category": "Realtime RSS (IN-OR)",
-      "rising_value": 100,
-      "guide_exists": "ugc-net-exam-guide",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "osstet result 2026",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "anm result 2026",
+      "category": "Realtime RSS (IN-UP)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "pm awas yojana",
+      "category": "Realtime RSS (IN-BR)",
+      "rising_value": 100,
+      "guide_exists": "pm-suraksha-bima-yojana-pmsby-accident",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "vedanta share price",
+      "category": "Realtime RSS (IN-MH)",
+      "rising_value": 100,
+      "guide_exists": "pm-aasha-msp-price-support-farmers",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "opportunities": [
     {
-      "topic": "rakesh bedi",
-      "category": "Realtime RSS (IN)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "osstet result 2026",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "anm result 2026",
+      "category": "Realtime RSS (IN-UP)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -60,19 +42,19 @@
   ],
   "covered": [
     {
-      "topic": "pension",
-      "category": "Realtime RSS (IN)",
+      "topic": "pm awas yojana",
+      "category": "Realtime RSS (IN-BR)",
       "rising_value": 100,
-      "guide_exists": "rj-widow-pension",
+      "guide_exists": "pm-suraksha-bima-yojana-pmsby-accident",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "ugc net",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "vedanta share price",
+      "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
-      "guide_exists": "ugc-net-exam-guide",
+      "guide_exists": "pm-aasha-msp-price-support-farmers",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
@@ -80,8 +62,8 @@
   ],
   "spike_candidates": [
     {
-      "topic": "osstet result 2026",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "anm result 2026",
+      "category": "Realtime RSS (IN-UP)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
