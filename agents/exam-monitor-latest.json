@@ -1,125 +1,153 @@
 {
-  "scanTime": "2026-12-09T03:38:02.720Z",
-  "elapsedSeconds": 129.4,
-  "changesDetected": 17,
+  "scanTime": "2026-12-09T20:26:25.915Z",
+  "elapsedSeconds": 119.2,
+  "changesDetected": 21,
   "noiseDetected": 0,
   "changes": [
     {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)",
+      "date": "2026-12-09T12:35:45.713Z",
+      "id": "lwakzde8cc3my8uoounkp",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer key_09122026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Correction in Particulars of the Online Application Form of Common Entrance Examination for Army Cadet College-January 2027-reg.&nbsp;",
-      "date": "2026-12-08",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
+      "headline": "Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations.&nbsp;",
+      "date": "2026-12-09",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Release of Admit Cards for Rashtriya Military Schools Common Entrance Test(RMSs CET)-2026-Reg&nbsp;",
-      "date": "2026-12-08",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Release of Admit Card for UGC-NET December 2026-reg.&nbsp;",
-      "date": "2026-12-08",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
+      "headline": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.&nbsp;",
+      "date": "2026-12-09",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "type": "TEXT_NOTICE",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-09T03:36:07.113Z"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-09T03:36:07.113Z"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/index.php/recruitment",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-09T03:36:07.113Z"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/index.php/recruitment/",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-09T03:36:07.113Z"
+      "detectedAt": "2026-12-09T20:24:37.114Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-09T03:36:10.465Z"
+      "detectedAt": "2026-12-09T20:24:36.658Z"
+    },
+    {
+      "site": "ICAI (CA)",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.icai.org/",
+      "detectedAt": "2026-12-09T20:24:36.823Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-09T03:36:45.142Z"
+      "detectedAt": "2026-12-09T20:25:11.897Z"
     },
     {
       "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2559_depu_npa.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-09T03:36:46.038Z"
+      "detectedAt": "2026-12-09T20:25:12.457Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-09T03:36:46.073Z"
+      "detectedAt": "2026-12-09T20:25:12.683Z"
     },
     {
       "site": "CUET",
       "type": "TEXT_NOTICE",
       "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-09T03:36:57.913Z"
+      "detectedAt": "2026-12-09T20:25:25.489Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-09T03:36:57.841Z"
+      "detectedAt": "2026-12-09T20:25:25.505Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-09T03:36:58.142Z"
+      "detectedAt": "2026-12-09T20:25:26.089Z"
     },
     {
       "site": "CTET",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-09T03:37:33.395Z"
+      "detectedAt": "2026-12-09T20:25:59.464Z"
+    },
+    {
+      "site": "CTET",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-09T20:25:59.464Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/395.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-09T03:37:32.412Z"
+      "detectedAt": "2026-12-09T20:25:59.324Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_394.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-09T20:25:59.324Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-09T03:37:33.599Z"
+      "detectedAt": "2026-12-09T20:25:59.816Z"
+    },
+    {
+      "site": "MP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://mpbse.nic.in/Bse_2456_2457.PDF",
+      "url": "https://mpbse.nic.in/",
+      "detectedAt": "2026-12-09T20:26:14.651Z"
+    },
+    {
+      "site": "MP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://mpbse.nic.in/Bse_465_466.PDF",
+      "url": "https://mpbse.nic.in/",
+      "detectedAt": "2026-12-09T20:26:14.651Z"
+    },
+    {
+      "site": "MP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://mpbse.nic.in/Bse_4735-4736.PDF",
+      "url": "https://mpbse.nic.in/",
+      "detectedAt": "2026-12-09T20:26:14.651Z"
+    },
+    {
+      "site": "MP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://mpbse.nic.in/Bse_4777-4778_D.EL.ED2ndchancetimetable.PDF",
+      "url": "https://mpbse.nic.in/",
+      "detectedAt": "2026-12-09T20:26:14.651Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 27,
+  "errors": 26,
   "errorDetails": [
     {
       "site": "SBI Careers",
@@ -174,7 +202,7 @@
     {
       "site": "UGC NET",
       "url": "https://ugcnet.ntaonline.in/",
-      "error": "Timeout"
+      "error": "HTTP 403"
     },
     {
       "site": "BPSC",
@@ -250,11 +278,6 @@
       "site": "Bihar Board",
       "url": "https://biharboardonline.bihar.gov.in/",
       "error": "read ECONNRESET"
-    },
-    {
-      "site": "MP Board",
-      "url": "https://mpbse.nic.in/",
-      "error": "Timeout"
     }
   ]
 }
