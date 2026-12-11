@@ -57,7 +57,7 @@
       "lastChanged": "2026-03-01T02:46:19.512Z"
     },
     "ssc:notices": {
-      "lastChecked": "2026-12-10T13:59:48.174Z",
+      "lastChecked": "2026-12-11T09:03:54.724Z",
       "noticeIds": [
         "lwakzde8cc3my8uoounkp",
         "3y05f9ekri4734l7ll64m",
@@ -82,7 +82,7 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-10T13:59:52.189Z",
+      "lastChecked": "2026-12-11T09:03:59.914Z",
       "noticeIds": [
         "20261210140310",
         "20261209155656",
@@ -959,13 +959,13 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-10T13:59:55.556Z",
+      "lastChecked": "2026-12-11T09:04:01.757Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-10T13:59:57.932Z",
-      "contentHash": "e47885da41cc39e19fbc290c5500affc",
+      "lastChecked": "2026-12-11T09:04:04.490Z",
+      "contentHash": "25fddef192424308ad422dcfe3315055",
       "noticeHash": "f27b4eb3bc4c9b98cc099a6b1c9219f3",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1134,8 +1134,8 @@
       ]
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-10T14:00:46.989Z",
-      "contentHash": "131c68e30634a2483d07308bad44c520",
+      "lastChecked": "2026-12-11T09:04:52.475Z",
+      "contentHash": "721e767f5b501cca6035833e03477d8d",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1146,7 +1146,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-10T13:59:57.485Z",
+      "lastChecked": "2026-12-11T09:04:03.438Z",
       "contentHash": "56dc6bb3177b8a1847de2bcb375f122f",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1185,8 +1185,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-10T13:59:57.206Z",
-      "contentHash": "e4f18f3d616327b4b8ad89d9365a1308",
+      "lastChecked": "2026-12-11T09:04:03.821Z",
+      "contentHash": "1b82aa59c92e44d209f2f407a877f7ba",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1243,7 +1243,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-10T14:00:29.456Z",
+      "lastChecked": "2026-12-11T09:04:34.897Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1305,8 +1305,8 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-10T14:00:34.793Z",
-      "contentHash": "00f91a72b5173b4e83469bbda53eec62",
+      "lastChecked": "2026-12-11T09:04:37.958Z",
+      "contentHash": "e8cf494929411d6b203aa6131aceaae2",
       "noticeHash": "eb73dcff36bb016c0b9c242c12f0bfb8",
       "pdfHash": "992cffe04fa8a5a22069f264c683aecc",
       "noticeUrls": [
@@ -1394,8 +1394,8 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-10T14:00:33.985Z",
-      "contentHash": "ceebb5e48dfcfb356b5b8ce126b0c499",
+      "lastChecked": "2026-12-11T09:04:37.891Z",
+      "contentHash": "3b2f8771afd1b12159a6a150abfca54d",
       "noticeHash": "f9698e5e5ad3581344194c140dbff8f2",
       "pdfHash": "8af81a2920dee210887e42c7ccc67ca4",
       "noticeUrls": [
@@ -1463,8 +1463,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-10T14:00:34.802Z",
-      "contentHash": "d644fe3bdbd53998891c163617c2c102",
+      "lastChecked": "2026-12-11T09:04:39.199Z",
+      "contentHash": "5d9e1b6dd20cd9eaf20d543c84f42593",
       "noticeHash": "40216987bdf855ebd0221d8b1c15eca2",
       "pdfHash": "f6838ae7591f0477aaa4c4bee59f505c",
       "noticeUrls": [
@@ -1693,8 +1693,8 @@
       ]
     },
     "tnpsc:hash": {
-      "lastChecked": "2026-12-10T14:00:47.558Z",
-      "contentHash": "19113767bd90f286e32cf500011505dd",
+      "lastChecked": "2026-12-11T09:04:52.748Z",
+      "contentHash": "91254986da25893fe5335369501069d7",
       "noticeHash": "65d9c4771dd6d17ad3380b95eb115e81",
       "pdfHash": "3d20270dfa05e34cae07b5b211f18dbb",
       "noticeUrls": [
@@ -1751,8 +1751,8 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-10T14:00:46.508Z",
-      "contentHash": "1add884628fc9f028121811137f313e4",
+      "lastChecked": "2026-12-11T09:04:51.987Z",
+      "contentHash": "af8f5ab0748b2b8d5ec51faecfc93c41",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
       "noticeUrls": [
@@ -2413,7 +2413,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-10T14:01:04.521Z",
+      "lastChecked": "2026-12-11T09:05:08.664Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2871,7 +2871,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-10T14:01:22.624Z",
+      "lastChecked": "2026-12-11T09:05:22.987Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -3028,8 +3028,8 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-10T14:01:25.053Z",
-      "contentHash": "10713e753ee65ec9b2d34b56577d26fd",
+      "lastChecked": "2026-12-11T09:05:25.356Z",
+      "contentHash": "07d1cc246501b5253beab428205b561f",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
@@ -3067,13 +3067,14 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-10T14:01:24.956Z",
-      "contentHash": "35ce5150d5ec92a4c5f4e067dd3b6c87",
-      "noticeHash": "513eca52ba8de7c288684b1812d65f0a",
-      "pdfHash": "bbcef8dbf6136c8cb1470f3f7a43f6db",
+      "lastChecked": "2026-12-11T09:05:25.398Z",
+      "contentHash": "d4ac174d64c2f0db549caddb953c2b04",
+      "noticeHash": "5fc5daf0e7d2a61657d5625ea8d17ea8",
+      "pdfHash": "668518eeb080f3c2d0a201ee7d77e30f",
       "noticeUrls": [
         "https://cdn.digialm.com//EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
         "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
+        "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
         "https://dsssb.delhi.gov.in/doit/dsssb/latest-result",
         "https://dsssb.delhi.gov.in/doit/tab-content/old-result",
         "https://dsssb.delhi.gov.in/dsssb-vacancies",
@@ -3104,10 +3105,10 @@
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1675_0001.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/395.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66_24.pdf",
-        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/declaration_marks_42_25.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/declaration_marks_44_25.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice-332_58-24.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_213.pdf",
+        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_390.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_394.pdf",
         "https://dsssb.delhi.gov.in/tender/notice-cancellation-e-tender-id-no-2024dsssb2602571-videographyphotography-services",
         "https://dsssb.delhi.gov.in/tender/notice-cancellation-e-tender-id-no-2024dsssb2663121-hiring-photofinish-camera",
@@ -3130,15 +3131,15 @@
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1675_0001.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/395.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66_24.pdf",
-        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/declaration_marks_42_25.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/declaration_marks_44_25.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice-332_58-24.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_213.pdf",
+        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_390.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_394.pdf"
       ]
     },
     "mp-board:hash": {
-      "lastChecked": "2026-12-10T14:01:41.125Z",
+      "lastChecked": "2026-12-11T09:05:41.475Z",
       "contentHash": "7fea59ed475bf770c7b5f79b44a23790",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -4331,5 +4332,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-10T14:01:52.798Z"
+  "lastScan": "2026-12-11T09:05:53.250Z"
 }

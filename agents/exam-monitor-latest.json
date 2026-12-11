@@ -1,103 +1,80 @@
 {
-  "scanTime": "2026-12-10T14:01:52.806Z",
-  "elapsedSeconds": 125.9,
-  "changesDetected": 14,
+  "scanTime": "2026-12-11T09:05:53.254Z",
+  "elapsedSeconds": 119.6,
+  "changesDetected": 11,
   "noiseDetected": 0,
   "changes": [
     {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027&nbsp;",
-      "date": "2026-12-10",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
-      "url": "https://nta.ac.in"
+      "site": "IBPS",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-11T09:04:04.490Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-10T13:59:57.206Z"
+      "detectedAt": "2026-12-11T09:04:03.821Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT024-342.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-10T14:00:33.984Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT029Sd-819.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-10T14:00:33.985Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/Tendernotice%20TOO1-936.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-10T14:00:33.985Z"
+      "detectedAt": "2026-12-11T09:04:37.891Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-10T14:00:34.793Z"
+      "detectedAt": "2026-12-11T09:04:37.958Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121037.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-10T14:00:34.802Z"
+      "detectedAt": "2026-12-11T09:04:39.199Z"
     },
     {
       "site": "CUET",
       "type": "TEXT_NOTICE",
       "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-10T14:00:46.508Z"
+      "detectedAt": "2026-12-11T09:04:51.987Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-10T14:00:46.989Z"
+      "detectedAt": "2026-12-11T09:04:52.475Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-10T14:00:47.558Z"
+      "detectedAt": "2026-12-11T09:04:52.748Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-10T14:01:25.053Z"
+      "detectedAt": "2026-12-11T09:05:25.356Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_213.pdf",
+      "noticeUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-10T14:01:24.956Z"
+      "detectedAt": "2026-12-11T09:05:25.398Z"
     },
     {
-      "site": "UP Board",
-      "type": "TEXT_NOTICE",
-      "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-10T14:01:25.432Z"
-    },
-    {
-      "site": "MP Board",
+      "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "url": "https://mpbse.nic.in/",
-      "detectedAt": "2026-12-10T14:01:41.125Z"
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_390.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-11T09:05:25.398Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 26,
+  "errors": 27,
   "errorDetails": [
     {
       "site": "SBI Careers",
@@ -222,6 +199,11 @@
     {
       "site": "MSBTE",
       "url": "https://www.msbte.org.in/",
+      "error": "Timeout"
+    },
+    {
+      "site": "UP Board",
+      "url": "https://upmsp.edu.in/",
       "error": "Timeout"
     },
     {
