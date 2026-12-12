@@ -1,108 +1,64 @@
 {
-  "scanTime": "2026-12-12T05:39:56.848Z",
-  "elapsedSeconds": 119.7,
-  "changesDetected": 15,
+  "scanTime": "2026-12-12T21:56:16.454Z",
+  "elapsedSeconds": 118.8,
+  "changesDetected": 9,
   "noiseDetected": 0,
   "changes": [
     {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination &nbsp;",
-      "date": "2026-12-11",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
       "site": "IBPS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "noticeUrl": "https://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-12T05:38:08.003Z"
+      "detectedAt": "2026-12-12T21:54:28.185Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-12T05:38:07.112Z"
+      "detectedAt": "2026-12-12T21:54:27.139Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-12T05:38:41.857Z"
+      "detectedAt": "2026-12-12T21:55:00.066Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-12T05:38:42.408Z"
+      "detectedAt": "2026-12-12T21:55:00.063Z"
     },
     {
       "site": "KVS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121130.pdf",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121220.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-12T05:38:42.982Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121136.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-12T05:38:42.982Z"
+      "detectedAt": "2026-12-12T21:55:01.043Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-12T05:38:56.436Z"
+      "detectedAt": "2026-12-12T21:55:15.250Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-12T05:38:56.888Z"
+      "detectedAt": "2026-12-12T21:55:15.217Z"
     },
     {
       "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/public-notice-wrt-transgender-persons-are-eligible-apply-posts-advertised-vide-advertisement",
+      "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-12T05:39:29.262Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/05_24.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-12T05:39:29.262Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_17.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-12T05:39:29.262Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_21_0.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-12T05:39:29.262Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-12T05:39:29.262Z"
+      "detectedAt": "2026-12-12T21:55:49.035Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-12T05:39:29.947Z"
+      "detectedAt": "2026-12-12T21:55:49.336Z"
     }
   ],
   "noiseChanges": [],
@@ -186,7 +142,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo ENOTFOUND psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
