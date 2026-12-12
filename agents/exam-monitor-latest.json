@@ -1,80 +1,112 @@
 {
-  "scanTime": "2026-12-11T09:05:53.254Z",
-  "elapsedSeconds": 119.6,
-  "changesDetected": 11,
+  "scanTime": "2026-12-12T05:39:56.848Z",
+  "elapsedSeconds": 119.7,
+  "changesDetected": 15,
   "noiseDetected": 0,
   "changes": [
     {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination &nbsp;",
+      "date": "2026-12-11",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
       "site": "IBPS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-11T09:04:04.490Z"
+      "detectedAt": "2026-12-12T05:38:08.003Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-11T09:04:03.821Z"
+      "detectedAt": "2026-12-12T05:38:07.112Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-11T09:04:37.891Z"
+      "detectedAt": "2026-12-12T05:38:41.857Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-11T09:04:37.958Z"
+      "detectedAt": "2026-12-12T05:38:42.408Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121130.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-11T09:04:39.199Z"
+      "detectedAt": "2026-12-12T05:38:42.982Z"
     },
     {
-      "site": "CUET",
-      "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-11T09:04:51.987Z"
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121136.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-12T05:38:42.982Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-11T09:04:52.475Z"
+      "detectedAt": "2026-12-12T05:38:56.436Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-11T09:04:52.748Z"
+      "detectedAt": "2026-12-12T05:38:56.888Z"
     },
     {
-      "site": "CTET",
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/public-notice-wrt-transgender-persons-are-eligible-apply-posts-advertised-vide-advertisement",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-12T05:39:29.262Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/05_24.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-12T05:39:29.262Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_17.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-12T05:39:29.262Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_21_0.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-12T05:39:29.262Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-12T05:39:29.262Z"
+    },
+    {
+      "site": "UP Board",
       "type": "TEXT_NOTICE",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-11T09:05:25.356Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-11T09:05:25.398Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_390.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-11T09:05:25.398Z"
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-12-12T05:39:29.947Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 27,
+  "errors": 26,
   "errorDetails": [
     {
       "site": "SBI Careers",
@@ -94,7 +126,7 @@
     {
       "site": "Indian Army",
       "url": "https://joinindianarmy.nic.in/",
-      "error": "Timeout"
+      "error": "read ECONNRESET"
     },
     {
       "site": "Indian Navy",
@@ -199,11 +231,6 @@
     {
       "site": "MSBTE",
       "url": "https://www.msbte.org.in/",
-      "error": "Timeout"
-    },
-    {
-      "site": "UP Board",
-      "url": "https://upmsp.edu.in/",
       "error": "Timeout"
     },
     {
