@@ -1,69 +1,72 @@
 {
-  "scanTime": "2026-12-12T21:56:16.454Z",
-  "elapsedSeconds": 118.8,
+  "scanTime": "2026-12-13T12:54:05.873Z",
+  "elapsedSeconds": 118.6,
   "changesDetected": 9,
   "noiseDetected": 0,
   "changes": [
     {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-12T21:54:28.185Z"
-    },
-    {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-12T21:54:27.139Z"
+      "detectedAt": "2026-12-13T12:52:15.850Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-12T21:55:00.066Z"
+      "detectedAt": "2026-12-13T12:52:51.389Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-12T21:55:00.063Z"
+      "detectedAt": "2026-12-13T12:52:51.572Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121220.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-12T21:55:01.043Z"
+      "detectedAt": "2026-12-13T12:52:51.745Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-13T12:53:04.357Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-12T21:55:15.250Z"
+      "detectedAt": "2026-12-13T12:53:04.675Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-12T21:55:15.217Z"
+      "detectedAt": "2026-12-13T12:53:05.233Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-12T21:55:49.035Z"
+      "detectedAt": "2026-12-13T12:53:39.225Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-12T21:55:49.336Z"
+      "detectedAt": "2026-12-13T12:53:39.306Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 26,
+  "errors": 27,
   "errorDetails": [
+    {
+      "site": "IBPS",
+      "url": "https://www.ibps.in/",
+      "error": "read ECONNRESET"
+    },
     {
       "site": "SBI Careers",
       "url": "https://bank.sbi/web/careers/current-openings",
@@ -142,7 +145,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo ENOTFOUND psc.ap.gov.in"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
