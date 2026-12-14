@@ -1,9 +1,45 @@
 {
-  "scannedAt": "2026-12-08T05:11:18.645057",
+  "scannedAt": "2026-12-14T14:31:14.564067",
   "results": [
     {
-      "topic": "anm result 2026",
+      "topic": "gate 2027",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "lpg deposit scheme 10 kg",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": "assam-cm-women-welfare-scheme-2026",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "clat",
       "category": "Realtime RSS (IN-UP)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "rrb ntpc",
+      "category": "Realtime RSS (IN-WB)",
+      "rising_value": 100,
+      "guide_exists": "rrb-ntpc-exam-guide",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "clat 2027 result",
+      "category": "Realtime RSS (IN-KA)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -11,28 +47,55 @@
       "source": "realtime-rss"
     },
     {
-      "topic": "pm awas yojana",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "clat result 2027",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
-      "guide_exists": "pm-suraksha-bima-yojana-pmsby-accident",
-      "is_spike": false,
+      "guide_exists": null,
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "vedanta share price",
+      "topic": "cwc admit card 2026",
       "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
-      "guide_exists": "pm-aasha-msp-price-support-farmers",
-      "is_spike": false,
+      "guide_exists": "admit-card-download-online-guide",
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "opportunities": [
     {
-      "topic": "anm result 2026",
+      "topic": "gate 2027",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "clat",
       "category": "Realtime RSS (IN-UP)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "clat 2027 result",
+      "category": "Realtime RSS (IN-KA)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "clat result 2027",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -42,28 +105,46 @@
   ],
   "covered": [
     {
-      "topic": "pm awas yojana",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "lpg deposit scheme 10 kg",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "pm-suraksha-bima-yojana-pmsby-accident",
+      "guide_exists": "assam-cm-women-welfare-scheme-2026",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "vedanta share price",
+      "topic": "rrb ntpc",
+      "category": "Realtime RSS (IN-WB)",
+      "rising_value": 100,
+      "guide_exists": "rrb-ntpc-exam-guide",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "cwc admit card 2026",
       "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
-      "guide_exists": "pm-aasha-msp-price-support-farmers",
-      "is_spike": false,
+      "guide_exists": "admit-card-download-online-guide",
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "spike_candidates": [
     {
-      "topic": "anm result 2026",
-      "category": "Realtime RSS (IN-UP)",
+      "topic": "clat 2027 result",
+      "category": "Realtime RSS (IN-KA)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "clat result 2027",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
