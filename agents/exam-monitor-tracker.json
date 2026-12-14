@@ -57,7 +57,7 @@
       "lastChanged": "2026-03-01T02:46:19.512Z"
     },
     "ssc:notices": {
-      "lastChecked": "2026-12-13T12:52:08.546Z",
+      "lastChecked": "2026-12-14T07:35:01.727Z",
       "noticeIds": [
         "lwakzde8cc3my8uoounkp",
         "3y05f9ekri4734l7ll64m",
@@ -82,7 +82,7 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-13T12:52:12.213Z",
+      "lastChecked": "2026-12-14T07:35:05.968Z",
       "noticeIds": [
         "20261211184016",
         "20261210140310",
@@ -960,7 +960,7 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-13T12:52:14.095Z",
+      "lastChecked": "2026-12-14T07:35:09.097Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
@@ -1136,8 +1136,8 @@
       ]
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-13T12:53:04.675Z",
-      "contentHash": "f6b750e0569867d5f6118d94f8cbabd3",
+      "lastChecked": "2026-12-14T07:35:59.846Z",
+      "contentHash": "3fcfd0137a63a814dd58fbb76df1f0ec",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1148,7 +1148,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-13T12:52:16.076Z",
+      "lastChecked": "2026-12-14T07:35:10.938Z",
       "contentHash": "56dc6bb3177b8a1847de2bcb375f122f",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1187,8 +1187,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-13T12:52:15.850Z",
-      "contentHash": "a9ef29b2bcecc4816fba5233d1134bbf",
+      "lastChecked": "2026-12-14T07:35:10.771Z",
+      "contentHash": "8b34a4e47aa97b76d8a0c8df5bdb5d26",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1245,7 +1245,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-13T12:52:47.480Z",
+      "lastChecked": "2026-12-14T07:35:42.650Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1307,10 +1307,10 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-13T12:52:51.572Z",
-      "contentHash": "e230b70ada83b13a65a2c047635c26b5",
-      "noticeHash": "eb73dcff36bb016c0b9c242c12f0bfb8",
-      "pdfHash": "992cffe04fa8a5a22069f264c683aecc",
+      "lastChecked": "2026-12-14T07:35:45.884Z",
+      "contentHash": "5c532faed6507dc6b65fabba64bb536e",
+      "noticeHash": "e09b94c8345006367b38430d72538705",
+      "pdfHash": "801a34364f2c4019cc8d1b3c687a9c97",
       "noticeUrls": [
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/3376_dg_schlrshp.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/pms_2026_eng_noti.pdf",
@@ -1335,10 +1335,13 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/hindi_pvt_%20sec_final.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/rtc_t_corrigendum_new.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2559_depu_npa.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2609_unsaat.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/3953_declaration_base_points.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/ac_ldce_27.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/gem_bid_it_infra.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attach_p4.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_rules.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_id_hindi.pdf",
@@ -1375,10 +1378,13 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/hindi_pvt_%20sec_final.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/rtc_t_corrigendum_new.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2559_depu_npa.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2609_unsaat.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/3953_declaration_base_points.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/ac_ldce_27.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/gem_bid_it_infra.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attach_p4.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_rules.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_id_hindi.pdf",
@@ -1396,10 +1402,10 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-13T12:52:51.389Z",
-      "contentHash": "86e705b8bb3bee02d5fea447773519db",
-      "noticeHash": "f9698e5e5ad3581344194c140dbff8f2",
-      "pdfHash": "8af81a2920dee210887e42c7ccc67ca4",
+      "lastChecked": "2026-12-14T07:35:45.349Z",
+      "contentHash": "8e8d2e9866376b28d5859d181f35c719",
+      "noticeHash": "96e47989bb35fc960a49425c2018b484",
+      "pdfHash": "2d31a113d93ac1dda4516f597f7ad372",
       "noticeUrls": [
         "https://crpf.gov.in/Upload/Document/1_809_1_293062022.pdf",
         "https://crpf.gov.in/Upload/Document/Distinguished%20Service%20(PSM)2026-423.pdf",
@@ -1408,6 +1414,7 @@
         "https://crpf.gov.in/Upload/Document/SAKSHAM-3-499.pdf",
         "https://crpf.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT024-342.pdf",
+        "https://crpf.gov.in/Upload/Tender/NIT025-880.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT029Sd-819.pdf",
         "https://crpf.gov.in/Upload/Tender/Tendernotice%20TOO1-936.pdf",
         "https://crpf.gov.in/crpf_stqc_certificate.pdf",
@@ -1421,6 +1428,7 @@
         "https://crpf.gov.in/Upload/Document/SAKSHAM-3-499.pdf",
         "https://crpf.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT024-342.pdf",
+        "https://crpf.gov.in/Upload/Tender/NIT025-880.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT029Sd-819.pdf",
         "https://crpf.gov.in/Upload/Tender/Tendernotice%20TOO1-936.pdf",
         "https://crpf.gov.in/crpf_stqc_certificate.pdf"
@@ -1465,8 +1473,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-13T12:52:51.745Z",
-      "contentHash": "520e8c67a50be562eb792952ccfcd85d",
+      "lastChecked": "2026-12-14T07:35:45.983Z",
+      "contentHash": "29ef35dea34ac0fc521e37b7ddfa9722",
       "noticeHash": "b50fb978fe5df84dda2305afc1c2bf69",
       "pdfHash": "f6ab80d7a0213eb684eb2ced56892973",
       "noticeUrls": [
@@ -1695,8 +1703,8 @@
       ]
     },
     "tnpsc:hash": {
-      "lastChecked": "2026-12-13T12:53:05.233Z",
-      "contentHash": "00faadbd6a0361e1545934dda84c7699",
+      "lastChecked": "2026-12-14T07:36:12.581Z",
+      "contentHash": "6dae32ed4d4d4add7931d356e0988f14",
       "noticeHash": "65d9c4771dd6d17ad3380b95eb115e81",
       "pdfHash": "3d20270dfa05e34cae07b5b211f18dbb",
       "noticeUrls": [
@@ -1753,7 +1761,7 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-13T12:53:04.357Z",
+      "lastChecked": "2026-12-14T07:35:59.719Z",
       "contentHash": "1add884628fc9f028121811137f313e4",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
@@ -2415,7 +2423,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-13T12:53:22.766Z",
+      "lastChecked": "2026-12-14T07:36:18.305Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2873,7 +2881,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-13T12:53:37.015Z",
+      "lastChecked": "2026-12-14T07:36:35.426Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2881,10 +2889,10 @@
       "pdfs": []
     },
     "up-board:hash": {
-      "lastChecked": "2026-12-13T12:53:39.306Z",
-      "contentHash": "190cb97ba4915b2406f22e379837eba5",
-      "noticeHash": "384899c1f7ee05ee180c2701bf481534",
-      "pdfHash": "02af27b99ca06c023509e6fbdaa1b528",
+      "lastChecked": "2026-12-14T07:36:37.420Z",
+      "contentHash": "472f91d0f8a794afb52c03b4c227eaca",
+      "noticeHash": "36ec9d4a9afd3d0f664b71d897e8e23d",
+      "pdfHash": "7be3769cc78cd0bfc99c104bc9b46a88",
       "noticeUrls": [
         "https://dse.upmsp.edu.in/Login.aspx",
         "https://upmsp.edu.in/Download.aspx",
@@ -2894,7 +2902,6 @@
         "https://upmsp.edu.in/Downloads/Art_Final.pdf",
         "https://upmsp.edu.in/Downloads/Bareilly_HS_ScrutinyResult2026.pdf",
         "https://upmsp.edu.in/Downloads/Bareilly_INT_ScrutinyResult2026.pdf",
-        "https://upmsp.edu.in/Downloads/Census_2017_up.pdf",
         "https://upmsp.edu.in/Downloads/Circular_2_04-04-2026.pdf",
         "https://upmsp.edu.in/Downloads/Commerce_Final.pdf",
         "https://upmsp.edu.in/Downloads/Compartment_2026_Vigyapti.pdf",
@@ -2911,7 +2918,6 @@
         "https://upmsp.edu.in/Downloads/NCERT_and_Non_NCERT_Books_price_list.pdf",
         "https://upmsp.edu.in/Downloads/NIRDESH_PUSTIKA_2026_PDF.pdf",
         "https://upmsp.edu.in/Downloads/NotificationAutoRecognitionTermination2026.pdf",
-        "https://upmsp.edu.in/Downloads/Notification_Centre_26112026.pdf",
         "https://upmsp.edu.in/Downloads/Notification_CompartmentExam.pdf",
         "https://upmsp.edu.in/Downloads/Notification_CompartmentPractical.pdf",
         "https://upmsp.edu.in/Downloads/Notification_for_APAAR_ID.pdf",
@@ -2939,10 +2945,7 @@
         "https://upmsp.edu.in/Downloads/Vigyapti_Class_09th_11th_Registration_2026-27_10092026.pdf",
         "https://upmsp.edu.in/Downloads/Vigyapti_Class_10th_12th_Avedan_2026-27.pdf",
         "https://upmsp.edu.in/Downloads/Vigyapti_Class_10th_12th_Avedan_2026-27_10092026.pdf",
-        "https://upmsp.edu.in/Downloads/Vigyapti_Correction.pdf",
-        "https://upmsp.edu.in/Downloads/Vigyapti_Correction_Class_09th_11th.pdf",
         "https://upmsp.edu.in/Downloads/Vigyapti_Cyber_Crime.pdf",
-        "https://upmsp.edu.in/Downloads/Vigyapti_Practical_Exams_2027.pdf",
         "https://upmsp.edu.in/Downloads/annual_calender_2026-27.pdf",
         "https://upmsp.edu.in/Downloads/exam_result_2026.pdf",
         "https://upmsp.edu.in/Downloads/rectification_of_errors.pdf",
@@ -2962,7 +2965,6 @@
         "https://upmsp.edu.in/Downloads/Art_Final.pdf",
         "https://upmsp.edu.in/Downloads/Bareilly_HS_ScrutinyResult2026.pdf",
         "https://upmsp.edu.in/Downloads/Bareilly_INT_ScrutinyResult2026.pdf",
-        "https://upmsp.edu.in/Downloads/Census_2017_up.pdf",
         "https://upmsp.edu.in/Downloads/Circular_2_04-04-2026.pdf",
         "https://upmsp.edu.in/Downloads/Commerce_Final.pdf",
         "https://upmsp.edu.in/Downloads/Compartment_2026_Vigyapti.pdf",
@@ -2979,7 +2981,6 @@
         "https://upmsp.edu.in/Downloads/NCERT_and_Non_NCERT_Books_price_list.pdf",
         "https://upmsp.edu.in/Downloads/NIRDESH_PUSTIKA_2026_PDF.pdf",
         "https://upmsp.edu.in/Downloads/NotificationAutoRecognitionTermination2026.pdf",
-        "https://upmsp.edu.in/Downloads/Notification_Centre_26112026.pdf",
         "https://upmsp.edu.in/Downloads/Notification_CompartmentExam.pdf",
         "https://upmsp.edu.in/Downloads/Notification_CompartmentPractical.pdf",
         "https://upmsp.edu.in/Downloads/Notification_for_APAAR_ID.pdf",
@@ -3007,10 +3008,7 @@
         "https://upmsp.edu.in/Downloads/Vigyapti_Class_09th_11th_Registration_2026-27_10092026.pdf",
         "https://upmsp.edu.in/Downloads/Vigyapti_Class_10th_12th_Avedan_2026-27.pdf",
         "https://upmsp.edu.in/Downloads/Vigyapti_Class_10th_12th_Avedan_2026-27_10092026.pdf",
-        "https://upmsp.edu.in/Downloads/Vigyapti_Correction.pdf",
-        "https://upmsp.edu.in/Downloads/Vigyapti_Correction_Class_09th_11th.pdf",
         "https://upmsp.edu.in/Downloads/Vigyapti_Cyber_Crime.pdf",
-        "https://upmsp.edu.in/Downloads/Vigyapti_Practical_Exams_2027.pdf",
         "https://upmsp.edu.in/Downloads/annual_calender_2026-27.pdf",
         "https://upmsp.edu.in/Downloads/exam_result_2026.pdf",
         "https://upmsp.edu.in/Downloads/rectification_of_errors.pdf",
@@ -3030,8 +3028,8 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-13T12:53:39.166Z",
-      "contentHash": "07d1cc246501b5253beab428205b561f",
+      "lastChecked": "2026-12-14T07:36:37.925Z",
+      "contentHash": "e95e97c46162e2456cb475c8ba6fd580",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
@@ -3069,8 +3067,8 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-13T12:53:39.225Z",
-      "contentHash": "0664af03206c67cc93600c4648448d9b",
+      "lastChecked": "2026-12-14T07:36:37.643Z",
+      "contentHash": "468cdd59d2b9906edca179010c841cba",
       "noticeHash": "7fc278ce7e03db51e1a429e2a718d8b3",
       "pdfHash": "35d21a6de2fdde6f21a4148fa779c93d",
       "noticeUrls": [
@@ -3140,7 +3138,7 @@
       ]
     },
     "mp-board:hash": {
-      "lastChecked": "2026-12-13T12:53:54.498Z",
+      "lastChecked": "2026-12-14T07:36:53.017Z",
       "contentHash": "7fea59ed475bf770c7b5f79b44a23790",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -4333,5 +4331,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-13T12:54:05.868Z"
+  "lastScan": "2026-12-14T07:37:04.819Z"
 }

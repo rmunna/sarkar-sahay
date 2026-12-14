@@ -1,62 +1,78 @@
 {
-  "scanTime": "2026-12-13T12:54:05.873Z",
-  "elapsedSeconds": 118.6,
-  "changesDetected": 9,
+  "scanTime": "2026-12-14T07:37:04.824Z",
+  "elapsedSeconds": 124.5,
+  "changesDetected": 11,
   "noiseDetected": 0,
   "changes": [
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-13T12:52:15.850Z"
+      "detectedAt": "2026-12-14T07:35:10.771Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT025-880.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-13T12:52:51.389Z"
+      "detectedAt": "2026-12-14T07:35:45.349Z"
     },
     {
       "site": "CISF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2609_unsaat.pdf",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-13T12:52:51.572Z"
+      "detectedAt": "2026-12-14T07:35:45.884Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attach_p4.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-12-14T07:35:45.884Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-12-14T07:35:45.884Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-13T12:52:51.745Z"
-    },
-    {
-      "site": "CUET",
-      "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-13T12:53:04.357Z"
+      "detectedAt": "2026-12-14T07:35:45.983Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-13T12:53:04.675Z"
+      "detectedAt": "2026-12-14T07:35:59.846Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-13T12:53:05.233Z"
+      "detectedAt": "2026-12-14T07:36:12.581Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-14T07:36:37.925Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-13T12:53:39.225Z"
+      "detectedAt": "2026-12-14T07:36:37.643Z"
     },
     {
       "site": "UP Board",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-13T12:53:39.306Z"
+      "detectedAt": "2026-12-14T07:36:37.420Z"
     }
   ],
   "noiseChanges": [],
@@ -145,7 +161,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
