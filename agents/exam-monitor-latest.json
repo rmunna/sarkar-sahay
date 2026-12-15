@@ -1,78 +1,156 @@
 {
-  "scanTime": "2026-12-14T07:37:04.824Z",
-  "elapsedSeconds": 124.5,
-  "changesDetected": 11,
+  "scanTime": "2026-12-15T09:56:16.260Z",
+  "elapsedSeconds": 122.2,
+  "changesDetected": 21,
   "noiseDetected": 0,
   "changes": [
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Combined Hindi Translators Examination, 2025: Declaration of Final Result",
+      "date": "2026-12-14T13:15:11.320Z",
+      "id": "dev6cen4m7mtzgbbehho9",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final Result_Write-Up_CHTE_2025_14122026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "SSC",
+      "type": "NEW_NOTICE",
+      "headline": "Updated Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC &amp; CBN) Examination 2025 (As on 14.12.2026)",
+      "date": "2026-12-14T13:13:25.320Z",
+      "id": "atpygt50jm0zmzv7r1bm6",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated final vacancy as on 14.12.2026.pdf",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "ns on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.&nbsp;",
+      "date": "2026-12-14",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026.&nbsp;",
+      "date": "2026-12-14",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.&nbsp;",
+      "date": "2026-12-14",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
+      "url": "https://nta.ac.in"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-14T07:35:10.771Z"
+      "detectedAt": "2026-12-15T09:54:25.400Z"
     },
     {
       "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT025-880.pdf",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Draft_RRs_Notification_SI_GD_2026-709.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-14T07:35:45.349Z"
+      "detectedAt": "2026-12-15T09:55:00.178Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_2026-357.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-15T09:55:00.178Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Pension_Adalat_NOTICE-195.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-15T09:55:00.178Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT002-798.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-15T09:55:00.178Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT035-752.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-15T09:55:00.178Z"
     },
     {
       "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2609_unsaat.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-14T07:35:45.884Z"
-    },
-    {
-      "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attach_p4.pdf",
-      "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-14T07:35:45.884Z"
-    },
-    {
-      "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
-      "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-14T07:35:45.884Z"
+      "detectedAt": "2026-12-15T09:55:00.480Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-14T07:35:45.983Z"
+      "detectedAt": "2026-12-15T09:55:02.156Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121468.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-15T09:55:02.156Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121538.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-15T09:55:02.156Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121594.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-15T09:55:02.156Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-14T07:35:59.846Z"
+      "detectedAt": "2026-12-15T09:55:14.716Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-14T07:36:12.581Z"
+      "detectedAt": "2026-12-15T09:55:15.022Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-14T07:36:37.925Z"
+      "detectedAt": "2026-12-15T09:55:49.620Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_12.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-14T07:36:37.643Z"
+      "detectedAt": "2026-12-15T09:55:48.645Z"
     },
     {
       "site": "UP Board",
-      "type": "LINK_CHANGE",
+      "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-14T07:36:37.420Z"
+      "detectedAt": "2026-12-15T09:55:48.821Z"
     }
   ],
   "noiseChanges": [],
@@ -81,7 +159,7 @@
     {
       "site": "IBPS",
       "url": "https://www.ibps.in/",
-      "error": "read ECONNRESET"
+      "error": "Timeout"
     },
     {
       "site": "SBI Careers",
