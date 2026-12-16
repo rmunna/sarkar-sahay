@@ -1,280 +1,167 @@
 {
-  "scanTime": "2026-12-16T05:49:48.311Z",
-  "elapsedSeconds": 121.1,
-  "changesDetected": 33,
+  "scanTime": "2026-12-16T16:59:06.675Z",
+  "elapsedSeconds": 121.3,
+  "changesDetected": 21,
   "noiseDetected": 0,
   "changes": [
     {
       "site": "SSC",
       "type": "NEW_NOTICE",
-      "headline": "Sub Inspector in Delhi Police &amp; CAPFs Examination 2026 (Paper-I): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon.",
-      "date": "2026-12-15T12:43:43.637Z",
-      "id": "r26k433ksrlie6q617zan",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf",
+      "headline": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel &amp; Training]: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination)",
+      "date": "2026-12-16T15:02:12.992Z",
+      "id": "bules9tnmqmqio0sor6k3",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA DoPT LDCE 2025 CBE Writeup.pdf",
       "url": "https://ssc.gov.in"
     },
     {
       "site": "SSC",
       "type": "NEW_NOTICE",
-      "headline": "Annual Departmental Typing (English/Hindi) &amp; Stenographer Skill Test\r\n(English/Hindi) (80/100/120 WPM) Examination, 2026 is to be held in the 1st week of March 2027 - WR Region",
-      "date": "2026-12-15T12:24:14.170Z",
-      "id": "20by1izkyl7u9n58x6a2y",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf",
+      "headline": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination).",
+      "date": "2026-12-16T14:58:57.619Z",
+      "id": "0ahjj3nup3m84cxfpyvpq",
+      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA LDCE 2025 CBE Writeup_16122026.pdf",
       "url": "https://ssc.gov.in"
     },
     {
-      "site": "SSC",
+      "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Information regarding the city of examination and Admission\r\nCertificate for the candidates of Combined Higher Secondary (10+2) Level\r\nExamination, 2026 (Computer Based Examination) (Tier-I)",
-      "date": "2026-11-23T17:27:12.964Z",
-      "id": "9celr6829nkfg1aviocx0",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
-      "date": "2026-11-19T12:47:25.161Z",
-      "id": "o426fheoi6b23wairdt3k",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative answer key of JE_2026_P_1_19112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Information regarding the city of examination and\r\nadmission certificate for the candidates of Sub-Inspector in\r\nDelhi Police and Central Armed Police Forces Examination, 2025\r\n(Paper-II)",
-      "date": "2026-11-18T12:57:13.219Z",
-      "id": "a943569wwhss5h8uedrgu",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Important Notice - Rescheduling of PET/PST dates of some candidates of SSC Constable (GD) Examination, 2026, in case of clash with SI in DP and CAPFs Exam, 2026 (Paper-I) and SI in DP and CAPFs Exam, 2025 (Paper-II)",
-      "date": "2026-11-17T13:33:30.239Z",
-      "id": "srarwll27q5aoyfd1j42z",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Advisory for Candidates regarding Aadhaar Data Updates and \r\nBiometric Authentication.",
-      "date": "2026-11-17T12:22:14.320Z",
-      "id": "wen5ivv4mlzz9eqwmzo0h",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/DFA_notice_17112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": " Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
-      "date": "2026-11-17T11:30:22.772Z",
-      "id": "i1rgugscddwe9f1o5e2oi",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II): Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of candidates",
-      "date": "2026-11-17T01:39:17.434Z",
-      "id": "7vsqx2sb6kurcbydk0841",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on 29.10.2026",
-      "date": "2026-11-16T08:42:16.168Z",
-      "id": "6v986pkyn88b6tz1cjjyn",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026 (Paper-I).",
-      "date": "2026-11-13T13:18:24.025Z",
-      "id": "1e2qp6zc587qlac0nezbe",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City live CPO Exam notice_13112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Identity Verification (IV) for the candidates shortlisted in FRTA of\r\nCombined Hindi Translators Examination, 2025 - reg.",
-      "date": "2026-11-07T15:35:11.515Z",
-      "id": "1997jbnok58mxwixyntdm",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT 2025 FRTA notice 07112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Information regarding city of examination and Admit Card for the candidates of CGEPT-01/27 and 02/27 batches",
-      "date": "2026-11-06T11:26:21.544Z",
-      "id": "46l1ioei1wmu889jygtld",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Englishnotice_06112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Combined Hindi Translators Examination, 2025 - Declaration of First Round of Tentative Allocation (FRTA)",
-      "date": "2026-11-05T09:30:15.085Z",
-      "id": "l5cx3fnox6070s52jhzmz",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_05112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Combined Graduate Level Examination, 2026 (Tier-I):Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
-      "date": "2026-11-04T12:15:37.704Z",
-      "id": "jbr9mitm6dn46ef7h073c",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Engagement of retired Central Government Officer as Consultant in Staff Selection Commission (HQ)",
-      "date": "2026-11-04T12:05:30.550Z",
-      "id": "osicuszlrfzbqpj54m68w",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/circular_04112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026: Uploading of Final Answer Keys along with Question Papers cum Response Sheets and Marks of Computer Based Examination(CBE)",
-      "date": "2026-11-03T11:37:46.120Z",
-      "id": "q5qc0zgw8hg6itzr5jwzv",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Important Notice-Dates of CGEPT, 2027, Annual Skill Test, 2025 and SI in DP and CAPFs, Exam, 2025",
-      "date": "2026-11-02T13:35:03.540Z",
-      "id": "n8tz5b1qsch7uibcchn7u",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025:  Declaration of result of PET/PST to shortlist candidates for appearing in Paper-II.",
-      "date": "2026-10-29T09:24:58.805Z",
-      "id": "5ufxf0ts6671mcxh451qs",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Important Notice - Revised dates for Junior Engineer Examination, 2026 and Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026. ",
-      "date": "2026-10-26T13:07:31.342Z",
-      "id": "5jfpb0tey9le4bsgd207x",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice_revised_dated_26_10_2026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/sbiscojun26/intclea_dece26/login.php?appid=7cf0b1f5e3a4635ac910a7b9a527d739",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-16T05:47:59.390Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-16T05:47:59.390Z"
-    },
-    {
-      "site": "SBI Careers",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-16T05:47:59.390Z"
+      "headline": "ns on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.&nbsp;",
+      "date": "2026-12-16",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+      "url": "https://nta.ac.in"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-16T05:47:56.085Z"
-    },
-    {
-      "site": "ICAI (CA)",
-      "type": "TEXT_NOTICE",
-      "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-16T05:47:56.493Z"
+      "detectedAt": "2026-12-16T16:57:15.265Z"
     },
     {
       "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/Publication_Of_Tender_Notice_361122026_Pistol_9mm_with_Accessories-504.pdf",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-16T05:48:32.763Z"
+      "detectedAt": "2026-12-16T16:57:50.940Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-16T05:48:34.194Z"
+      "detectedAt": "2026-12-16T16:57:51.561Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/20261216100.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-16T05:48:34.224Z"
+      "detectedAt": "2026-12-16T16:57:51.878Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121624.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-16T16:57:51.878Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-16T16:57:51.878Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-16T16:57:51.878Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121650.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-16T16:57:51.878Z"
     },
     {
       "site": "CUET",
       "type": "TEXT_NOTICE",
       "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-16T05:48:46.149Z"
+      "detectedAt": "2026-12-16T16:58:04.247Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-16T05:48:46.156Z"
+      "detectedAt": "2026-12-16T16:58:04.701Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-16T05:48:56.059Z"
+      "detectedAt": "2026-12-16T16:58:04.975Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-16T16:58:40.083Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1673_0001.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-16T05:49:20.548Z"
+      "detectedAt": "2026-12-16T16:58:39.919Z"
     },
     {
       "site": "UP Board",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Census_2017_up.pdf",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-16T05:49:20.696Z"
+      "detectedAt": "2026-12-16T16:58:39.931Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Notification_Centre_26112026.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-12-16T16:58:39.931Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Vigyapti_Correction.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-12-16T16:58:39.931Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Vigyapti_Correction_Class_09th_11th.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-12-16T16:58:39.931Z"
+    },
+    {
+      "site": "UP Board",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://upmsp.edu.in/Downloads/Vigyapti_Practical_Exams_2027.pdf",
+      "url": "https://upmsp.edu.in/",
+      "detectedAt": "2026-12-16T16:58:39.931Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 26,
+  "errors": 27,
   "errorDetails": [
     {
       "site": "IBPS",
       "url": "https://www.ibps.in/",
       "error": "Timeout"
+    },
+    {
+      "site": "SBI Careers",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "error": ""
     },
     {
       "site": "NABARD",
@@ -314,7 +201,7 @@
     {
       "site": "NVS (Navodaya)",
       "url": "https://navodaya.gov.in/",
-      "error": "Timeout"
+      "error": ""
     },
     {
       "site": "IGNOU",
@@ -349,7 +236,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
