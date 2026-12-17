@@ -1,106 +1,70 @@
 {
-  "scanTime": "2026-12-17T12:46:14.577Z",
-  "elapsedSeconds": 135.3,
-  "changesDetected": 15,
+  "scanTime": "2026-12-17T21:58:22.236Z",
+  "elapsedSeconds": 137.5,
+  "changesDetected": 10,
   "noiseDetected": 0,
   "changes": [
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-17T21:56:30.163Z"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-17T21:56:30.163Z"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-17T12:44:21.912Z"
+      "detectedAt": "2026-12-17T21:56:29.251Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-17T12:44:56.575Z"
+      "detectedAt": "2026-12-17T21:57:03.760Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-17T12:44:56.827Z"
+      "detectedAt": "2026-12-17T21:57:04.069Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121728.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-17T12:44:57.456Z"
+      "detectedAt": "2026-12-17T21:57:04.592Z"
     },
     {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121739.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-17T12:44:57.456Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121765.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-17T12:44:57.456Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121766.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-17T12:44:57.456Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121790.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-17T12:44:57.456Z"
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-17T21:57:18.331Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-17T12:45:11.289Z"
+      "detectedAt": "2026-12-17T21:57:18.590Z"
     },
     {
-      "site": "TNPSC",
+      "site": "DSSSB",
       "type": "TEXT_NOTICE",
-      "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-17T12:45:11.709Z"
-    },
-    {
-      "site": "CTET",
-      "type": "TEXT_NOTICE",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-17T12:45:45.464Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/order-representationlegal-notice-dated-12102026-ro-non-nomination-ms-usha-rani-post-auxiliary",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-17T12:45:44.726Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/215_2.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-17T12:45:44.726Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/216.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-17T12:45:44.727Z"
+      "detectedAt": "2026-12-17T21:57:54.848Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-17T12:45:44.865Z"
+      "detectedAt": "2026-12-17T21:57:54.287Z"
     }
   ],
   "noiseChanges": [],
@@ -108,11 +72,6 @@
   "errorDetails": [
     {
       "site": "SSC",
-      "error": "Timeout"
-    },
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
       "error": "Timeout"
     },
     {
@@ -186,6 +145,11 @@
       "error": ""
     },
     {
+      "site": "TNPSC",
+      "url": "https://www.tnpsc.gov.in/",
+      "error": "Timeout"
+    },
+    {
       "site": "KPSC/KEA",
       "url": "https://cetonline.karnataka.gov.in/kea/",
       "error": "Timeout"
@@ -193,7 +157,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
