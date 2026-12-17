@@ -1,167 +1,77 @@
 {
-  "scanTime": "2026-12-16T16:59:06.675Z",
-  "elapsedSeconds": 121.3,
-  "changesDetected": 21,
+  "scanTime": "2026-12-16T23:56:33.994Z",
+  "elapsedSeconds": 117.6,
+  "changesDetected": 10,
   "noiseDetected": 0,
   "changes": [
     {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel &amp; Training]: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination)",
-      "date": "2026-12-16T15:02:12.992Z",
-      "id": "bules9tnmqmqio0sor6k3",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA DoPT LDCE 2025 CBE Writeup.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "SSC",
-      "type": "NEW_NOTICE",
-      "headline": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination).",
-      "date": "2026-12-16T14:58:57.619Z",
-      "id": "0ahjj3nup3m84cxfpyvpq",
-      "pdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA LDCE 2025 CBE Writeup_16122026.pdf",
-      "url": "https://ssc.gov.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "ns on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.&nbsp;",
-      "date": "2026-12-16",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
-      "url": "https://nta.ac.in"
+      "site": "SBI Careers",
+      "type": "LINK_CHANGE",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-16T23:54:47.633Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-16T16:57:15.265Z"
+      "detectedAt": "2026-12-16T23:54:45.158Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-16T16:57:50.940Z"
+      "detectedAt": "2026-12-16T23:55:20.065Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-16T16:57:51.561Z"
+      "detectedAt": "2026-12-16T23:55:20.095Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/20261216100.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-16T16:57:51.878Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121624.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-16T16:57:51.878Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-16T16:57:51.878Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-16T16:57:51.878Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121650.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-16T16:57:51.878Z"
+      "detectedAt": "2026-12-16T23:55:20.777Z"
     },
     {
       "site": "CUET",
       "type": "TEXT_NOTICE",
       "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-16T16:58:04.247Z"
+      "detectedAt": "2026-12-16T23:55:34.508Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-16T16:58:04.701Z"
+      "detectedAt": "2026-12-16T23:55:34.681Z"
     },
     {
       "site": "TNPSC",
       "type": "TEXT_NOTICE",
       "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-16T16:58:04.975Z"
-    },
-    {
-      "site": "CTET",
-      "type": "TEXT_NOTICE",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-16T16:58:40.083Z"
+      "detectedAt": "2026-12-16T23:55:34.660Z"
     },
     {
       "site": "DSSSB",
-      "type": "LINK_CHANGE",
+      "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-16T16:58:39.919Z"
+      "detectedAt": "2026-12-16T23:56:07.534Z"
     },
     {
       "site": "UP Board",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://upmsp.edu.in/Downloads/Census_2017_up.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-16T16:58:39.931Z"
-    },
-    {
-      "site": "UP Board",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://upmsp.edu.in/Downloads/Notification_Centre_26112026.pdf",
-      "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-16T16:58:39.931Z"
-    },
-    {
-      "site": "UP Board",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://upmsp.edu.in/Downloads/Vigyapti_Correction.pdf",
-      "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-16T16:58:39.931Z"
-    },
-    {
-      "site": "UP Board",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://upmsp.edu.in/Downloads/Vigyapti_Correction_Class_09th_11th.pdf",
-      "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-16T16:58:39.931Z"
-    },
-    {
-      "site": "UP Board",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://upmsp.edu.in/Downloads/Vigyapti_Practical_Exams_2027.pdf",
-      "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-16T16:58:39.931Z"
+      "detectedAt": "2026-12-16T23:56:06.948Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 27,
+  "errors": 26,
   "errorDetails": [
     {
       "site": "IBPS",
       "url": "https://www.ibps.in/",
       "error": "Timeout"
-    },
-    {
-      "site": "SBI Careers",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "error": ""
     },
     {
       "site": "NABARD",
@@ -236,7 +146,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
