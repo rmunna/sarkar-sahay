@@ -1,83 +1,91 @@
 {
-  "scanTime": "2026-12-17T21:58:22.236Z",
-  "elapsedSeconds": 137.5,
-  "changesDetected": 10,
-  "noiseDetected": 0,
+  "scanTime": "2026-12-18T12:24:26.880Z",
+  "elapsedSeconds": 132.3,
+  "changesDetected": 11,
+  "noiseDetected": 1,
   "changes": [
     {
       "site": "IBPS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-17T21:56:30.163Z"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-17T21:56:30.163Z"
+      "detectedAt": "2026-12-18T12:22:37.326Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-17T21:56:29.251Z"
+      "detectedAt": "2026-12-18T12:22:36.834Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-17T21:57:03.760Z"
+      "detectedAt": "2026-12-18T12:23:10.954Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-17T21:57:04.069Z"
+      "detectedAt": "2026-12-18T12:23:10.949Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121842.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-17T21:57:04.592Z"
+      "detectedAt": "2026-12-18T12:23:12.299Z"
     },
     {
       "site": "CUET",
       "type": "TEXT_NOTICE",
       "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-17T21:57:18.331Z"
+      "detectedAt": "2026-12-18T12:23:25.434Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-17T21:57:18.590Z"
+      "detectedAt": "2026-12-18T12:23:25.806Z"
+    },
+    {
+      "site": "TNPSC",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.tnpsc.gov.in/",
+      "detectedAt": "2026-12-18T12:23:25.771Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-18T12:24:00.189Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-17T21:57:54.848Z"
+      "detectedAt": "2026-12-18T12:23:59.758Z"
     },
     {
       "site": "UP Board",
       "type": "TEXT_NOTICE",
       "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-17T21:57:54.287Z"
+      "detectedAt": "2026-12-18T12:23:59.830Z"
     }
   ],
-  "noiseChanges": [],
-  "errors": 28,
+  "noiseChanges": [
+    {
+      "site": "SBI Careers",
+      "type": "CONTENT_CHANGE",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-18T12:22:38.761Z"
+    }
+  ],
+  "errors": 26,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
-    },
-    {
-      "site": "SBI Careers",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "error": ""
     },
     {
       "site": "NABARD",
@@ -143,11 +151,6 @@
       "site": "RPSC",
       "url": "https://rpsc.rajasthan.gov.in/",
       "error": ""
-    },
-    {
-      "site": "TNPSC",
-      "url": "https://www.tnpsc.gov.in/",
-      "error": "Timeout"
     },
     {
       "site": "KPSC/KEA",
