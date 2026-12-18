@@ -1,150 +1,105 @@
 {
-  "scannedAt": "2026-12-14T14:31:14.564067",
+  "scannedAt": "2026-12-18T16:22:38.913670",
   "results": [
     {
-      "topic": "gate 2027",
-      "category": "Realtime RSS (IN)",
+      "topic": "clat result 2027",
+      "category": "Realtime RSS (IN-BR)",
       "rising_value": 100,
       "guide_exists": null,
-      "is_spike": false,
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "lpg deposit scheme 10 kg",
-      "category": "Realtime RSS (IN)",
-      "rising_value": 100,
-      "guide_exists": "assam-cm-women-welfare-scheme-2026",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "clat",
-      "category": "Realtime RSS (IN-UP)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "rrb ntpc",
-      "category": "Realtime RSS (IN-WB)",
-      "rising_value": 100,
-      "guide_exists": "rrb-ntpc-exam-guide",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "clat 2027 result",
+      "topic": "om operation mole 2026",
       "category": "Realtime RSS (IN-KA)",
       "rising_value": 100,
       "guide_exists": null,
-      "is_spike": true,
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "clat result 2027",
+      "topic": "chiranjeevi",
+      "category": "Realtime RSS (IN-TG)",
+      "rising_value": 100,
+      "guide_exists": "mukhyamantri-chiranjeevi-swasthya-bima-rajasthan",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "cm kamal yojana up",
       "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
+      "guide_exists": "atal-pension-yojana-exit",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "cwc admit card 2026",
+      "topic": "ibps rrb po prelims",
       "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
-      "guide_exists": "admit-card-download-online-guide",
-      "is_spike": true,
+      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "opportunities": [
     {
-      "topic": "gate 2027",
-      "category": "Realtime RSS (IN)",
+      "topic": "clat result 2027",
+      "category": "Realtime RSS (IN-BR)",
       "rising_value": 100,
       "guide_exists": null,
-      "is_spike": false,
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "clat",
-      "category": "Realtime RSS (IN-UP)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "clat 2027 result",
+      "topic": "om operation mole 2026",
       "category": "Realtime RSS (IN-KA)",
       "rising_value": 100,
       "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "clat result 2027",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "covered": [
     {
-      "topic": "lpg deposit scheme 10 kg",
-      "category": "Realtime RSS (IN)",
+      "topic": "chiranjeevi",
+      "category": "Realtime RSS (IN-TG)",
       "rising_value": 100,
-      "guide_exists": "assam-cm-women-welfare-scheme-2026",
+      "guide_exists": "mukhyamantri-chiranjeevi-swasthya-bima-rajasthan",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "rrb ntpc",
-      "category": "Realtime RSS (IN-WB)",
+      "topic": "cm kamal yojana up",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
-      "guide_exists": "rrb-ntpc-exam-guide",
+      "guide_exists": "atal-pension-yojana-exit",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "cwc admit card 2026",
+      "topic": "ibps rrb po prelims",
       "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
-      "guide_exists": "admit-card-download-online-guide",
-      "is_spike": true,
+      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "spike_candidates": [
     {
-      "topic": "clat 2027 result",
-      "category": "Realtime RSS (IN-KA)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
       "topic": "clat result 2027",
-      "category": "Realtime RSS (IN-RJ)",
+      "category": "Realtime RSS (IN-BR)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
