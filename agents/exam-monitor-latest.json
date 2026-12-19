@@ -1,91 +1,101 @@
 {
-  "scanTime": "2026-12-18T12:24:26.880Z",
-  "elapsedSeconds": 132.3,
-  "changesDetected": 11,
-  "noiseDetected": 1,
+  "scanTime": "2026-12-19T11:48:06.703Z",
+  "elapsedSeconds": 134.5,
+  "changesDetected": 12,
+  "noiseDetected": 0,
   "changes": [
     {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.&nbsp;",
+      "date": "2026-12-19",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
       "site": "IBPS",
-      "type": "LINK_CHANGE",
+      "type": "TEXT_NOTICE",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-18T12:22:37.326Z"
+      "detectedAt": "2026-12-19T11:46:17.162Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-18T12:22:36.834Z"
+      "detectedAt": "2026-12-19T11:46:16.413Z"
     },
     {
       "site": "CRPF",
       "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_SI_GD_for_seeking_comments_of_stakeholder_for%20amendment_revision_of_RRs-170.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-18T12:23:10.954Z"
+      "detectedAt": "2026-12-19T11:46:53.135Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/SAKSHAM-3-499.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-19T11:46:53.135Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-19T11:46:53.135Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-18T12:23:10.949Z"
+      "detectedAt": "2026-12-19T11:46:54.339Z"
     },
     {
       "site": "KVS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121842.pdf",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121857.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-18T12:23:12.299Z"
+      "detectedAt": "2026-12-19T11:46:53.773Z"
     },
     {
-      "site": "CUET",
-      "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-18T12:23:25.434Z"
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121933.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-19T11:46:53.773Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-18T12:23:25.806Z"
-    },
-    {
-      "site": "TNPSC",
-      "type": "TEXT_NOTICE",
-      "url": "https://www.tnpsc.gov.in/",
-      "detectedAt": "2026-12-18T12:23:25.771Z"
+      "detectedAt": "2026-12-19T11:47:06.643Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-18T12:24:00.189Z"
+      "detectedAt": "2026-12-19T11:47:39.783Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-3",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-18T12:23:59.758Z"
-    },
-    {
-      "site": "UP Board",
-      "type": "TEXT_NOTICE",
-      "url": "https://upmsp.edu.in/",
-      "detectedAt": "2026-12-18T12:23:59.830Z"
+      "detectedAt": "2026-12-19T11:47:39.645Z"
     }
   ],
-  "noiseChanges": [
-    {
-      "site": "SBI Careers",
-      "type": "CONTENT_CHANGE",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-18T12:22:38.761Z"
-    }
-  ],
-  "errors": 26,
+  "noiseChanges": [],
+  "errors": 29,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
+    },
+    {
+      "site": "SBI Careers",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "error": ""
     },
     {
       "site": "NABARD",
@@ -153,6 +163,11 @@
       "error": ""
     },
     {
+      "site": "TNPSC",
+      "url": "https://www.tnpsc.gov.in/",
+      "error": "getaddrinfo ENOTFOUND www.tnpsc.gov.in"
+    },
+    {
       "site": "KPSC/KEA",
       "url": "https://cetonline.karnataka.gov.in/kea/",
       "error": "Timeout"
@@ -206,6 +221,11 @@
       "site": "MSBTE",
       "url": "https://www.msbte.org.in/",
       "error": "Timeout"
+    },
+    {
+      "site": "UP Board",
+      "url": "https://upmsp.edu.in/",
+      "error": "HTTP 403"
     },
     {
       "site": "Bihar Board",

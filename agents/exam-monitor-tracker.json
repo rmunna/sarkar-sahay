@@ -82,8 +82,9 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-18T12:22:33.242Z",
+      "lastChecked": "2026-12-19T11:46:11.543Z",
       "noticeIds": [
+        "20261219151550",
         "20261216132607",
         "20261214174712",
         "20261214165053",
@@ -961,13 +962,13 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-18T12:22:35.281Z",
+      "lastChecked": "2026-12-19T11:46:14.775Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-18T12:22:37.326Z",
-      "contentHash": "18526bc025dc2dd35ba1c9b35c16bf04",
+      "lastChecked": "2026-12-19T11:46:17.162Z",
+      "contentHash": "57a299e3ec083bffc2f6a6aea5388909",
       "noticeHash": "e866c95b1924a563a8baf7583f1f42ed",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -986,8 +987,8 @@
       "pdfs": []
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-18T12:23:25.806Z",
-      "contentHash": "e84fb931bab804bece1a6d35ea3edfd9",
+      "lastChecked": "2026-12-19T11:47:06.643Z",
+      "contentHash": "d319b70b01cd9f553396553c129826f3",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -998,7 +999,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-18T12:22:37.071Z",
+      "lastChecked": "2026-12-19T11:46:16.686Z",
       "contentHash": "df6472d8dfd8bd3cdc322fdb84123abe",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1037,8 +1038,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-18T12:22:36.834Z",
-      "contentHash": "1157b9d80b4258ac1b97d3a3006476d9",
+      "lastChecked": "2026-12-19T11:46:16.413Z",
+      "contentHash": "4852ec20a536875540de728d492a2dc1",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1095,7 +1096,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-18T12:23:08.083Z",
+      "lastChecked": "2026-12-19T11:46:49.022Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1157,8 +1158,8 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-18T12:23:10.949Z",
-      "contentHash": "71a71775226b94019a5a22ad1fa6c9b1",
+      "lastChecked": "2026-12-19T11:46:54.339Z",
+      "contentHash": "8aa37c400a12a5067b1646536f82ca42",
       "noticeHash": "e09b94c8345006367b38430d72538705",
       "pdfHash": "801a34364f2c4019cc8d1b3c687a9c97",
       "noticeUrls": [
@@ -1252,14 +1253,17 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-18T12:23:10.954Z",
-      "contentHash": "c1945c3a676a7c9961da76c2c463efcd",
-      "noticeHash": "85979915b09a47621e058131ce5ee9b9",
-      "pdfHash": "cca7199b2167ec3843806859632a0eb2",
+      "lastChecked": "2026-12-19T11:46:53.135Z",
+      "contentHash": "6645d225014b247c0771a1b3adaeafe5",
+      "noticeHash": "c3391a4cc59e40164def4aaff942b773",
+      "pdfHash": "3a2f356b7ceb4ce16e336893217456fc",
       "noticeUrls": [
         "https://crpf.gov.in/Upload/Document/1_809_1_293062022.pdf",
         "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
+        "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_SI_GD_for_seeking_comments_of_stakeholder_for%20amendment_revision_of_RRs-170.pdf",
         "https://crpf.gov.in/Upload/Document/Pension_Adalat_NOTICE-195.pdf",
+        "https://crpf.gov.in/Upload/Document/SAKSHAM-3-499.pdf",
+        "https://crpf.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT002-798.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT035-752.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT036-100.pdf",
@@ -1270,7 +1274,10 @@
       "pdfs": [
         "https://crpf.gov.in/Upload/Document/1_809_1_293062022.pdf",
         "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
+        "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_SI_GD_for_seeking_comments_of_stakeholder_for%20amendment_revision_of_RRs-170.pdf",
         "https://crpf.gov.in/Upload/Document/Pension_Adalat_NOTICE-195.pdf",
+        "https://crpf.gov.in/Upload/Document/SAKSHAM-3-499.pdf",
+        "https://crpf.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT002-798.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT035-752.pdf",
         "https://crpf.gov.in/Upload/Tender/NIT036-100.pdf",
@@ -1317,10 +1324,10 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-18T12:23:12.299Z",
-      "contentHash": "62eed228c53406261927ed40764bc33f",
-      "noticeHash": "980f123957f2307c4562857da484c4b3",
-      "pdfHash": "157c10821816e0a5bb42058a2875d660",
+      "lastChecked": "2026-12-19T11:46:53.773Z",
+      "contentHash": "49084a7cc3809b296ba87e278e338f25",
+      "noticeHash": "d047fa8e01a2660ac8d931353c316f0d",
+      "pdfHash": "df55941366f6fa91aa33d65e536c1abf",
       "noticeUrls": [
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2023/11/2023112463.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2023/12/2023120838.pdf",
@@ -1347,14 +1354,14 @@
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/03/2026031296.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/09/2026091093.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/09/2026091099.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121624.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121691.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121728.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121739.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121765.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121766.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121790.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121842.pdf",
+        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121857.pdf",
+        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121933.pdf",
         "https://kvs.gov.in/notice-category/%e0%a4%a8%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a6%e0%a4%be%e0%a4%8f%e0%a4%82/"
       ],
       "pdfs": [
@@ -1383,14 +1390,14 @@
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/03/2026031296.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/09/2026091093.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/09/2026091099.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121624.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121691.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121728.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121739.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121765.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121766.pdf",
         "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121790.pdf",
-        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121842.pdf"
+        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121842.pdf",
+        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121857.pdf",
+        "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121933.pdf"
       ]
     },
     "nvs:hash": {
@@ -1605,7 +1612,7 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-18T12:23:25.434Z",
+      "lastChecked": "2026-12-19T11:47:06.434Z",
       "contentHash": "e113b32f41919234fb85034d2875f6a6",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
@@ -2267,7 +2274,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-18T12:23:43.924Z",
+      "lastChecked": "2026-12-19T11:47:24.109Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2725,7 +2732,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-18T12:23:57.884Z",
+      "lastChecked": "2026-12-19T11:47:37.178Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2882,8 +2889,8 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-18T12:24:00.189Z",
-      "contentHash": "0b20497f99405bd73c34b4df8b410656",
+      "lastChecked": "2026-12-19T11:47:39.783Z",
+      "contentHash": "fb87e0d3cd7a099fdd138fdf056232fd",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
@@ -2921,9 +2928,9 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-18T12:23:59.758Z",
-      "contentHash": "17ae62839a6c6a6ce14b690e3dcfb9ee",
-      "noticeHash": "eacb32b61bc1c12677f1c7e33b37babe",
+      "lastChecked": "2026-12-19T11:47:39.645Z",
+      "contentHash": "66169d9e502ca9effc33165696696b83",
+      "noticeHash": "8c8ed5a5f79244b35403398e4075133b",
       "pdfHash": "45235033c3ad9f6fd426c52c119f7cac",
       "noticeUrls": [
         "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
@@ -2936,6 +2943,7 @@
         "https://dsssb.delhi.gov.in/dsssb/notice-conduct-driving-skill-test-post-code-81324-driver-staff-car-driver-ordinary-grade-0",
         "https://dsssb.delhi.gov.in/dsssb/notice-conduct-skill-test-post-code-5924-junior-assistant-urdu-academy-and-post-code-3325-0",
         "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-2",
+        "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-3",
         "https://dsssb.delhi.gov.in/dsssb/notice-display-final-answer-keys-online-computer-based-examination-various-examinations-1",
         "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc",
         "https://dsssb.delhi.gov.in/dsssb/notice-no-1679-release-tier-ii-marks-and-calling-e-dossiers-post-assistant-section-officer",
@@ -2991,7 +2999,7 @@
       ]
     },
     "mp-board:hash": {
-      "lastChecked": "2026-12-18T12:24:15.349Z",
+      "lastChecked": "2026-12-19T11:47:55.194Z",
       "contentHash": "7fea59ed475bf770c7b5f79b44a23790",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -4184,5 +4192,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-18T12:24:26.876Z"
+  "lastScan": "2026-12-19T11:48:06.698Z"
 }
