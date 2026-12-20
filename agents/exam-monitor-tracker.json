@@ -82,7 +82,7 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-20T11:53:34.127Z",
+      "lastChecked": "2026-12-20T21:22:00.889Z",
       "noticeIds": [
         "20261220153030",
         "20261220115912",
@@ -964,33 +964,36 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-20T11:53:36.396Z",
+      "lastChecked": "2026-12-20T21:22:03.463Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-20T11:53:38.811Z",
-      "contentHash": "83440c1e8e3313fe6bb84d5c183ee051",
-      "noticeHash": "e866c95b1924a563a8baf7583f1f42ed",
-      "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
+      "lastChecked": "2026-12-20T21:22:05.586Z",
+      "contentHash": "5fb2472313a23bca37413d3a95c9aa8b",
+      "noticeHash": "e1ef17ea907b5c90428915846b3ea646",
+      "pdfHash": "486ccfe8dfacd280098cf42a40c0d24c",
       "noticeUrls": [
         "https://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
         "https://www.ibps.in/index.php/recruitment",
-        "https://www.ibps.in/index.php/recruitment/"
+        "https://www.ibps.in/index.php/recruitment/",
+        "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf"
       ],
-      "pdfs": []
+      "pdfs": [
+        "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf"
+      ]
     },
     "sbi:hash": {
-      "lastChecked": "2026-12-19T21:04:55.606Z",
-      "contentHash": "0d157e6f38a2cda3d27f89e369c71f19",
+      "lastChecked": "2026-12-20T21:22:06.885Z",
+      "contentHash": "9f472adda4e503ea2e752647278f86af",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [],
       "pdfs": []
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-20T11:54:27.579Z",
-      "contentHash": "1ae8fc061e8ed9ae93229b65ddc29e05",
+      "lastChecked": "2026-12-20T21:22:54.665Z",
+      "contentHash": "831115c00bc92d05f5bf66e07e89c1f1",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1001,7 +1004,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-20T11:53:38.107Z",
+      "lastChecked": "2026-12-20T21:22:05.262Z",
       "contentHash": "df6472d8dfd8bd3cdc322fdb84123abe",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1040,8 +1043,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-20T11:53:37.996Z",
-      "contentHash": "6f198df58b9cccc71b529e839e9b64c2",
+      "lastChecked": "2026-12-20T21:22:05.062Z",
+      "contentHash": "a025bf31a3c39bf64d7167e98b69da56",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1098,7 +1101,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-20T11:54:10.353Z",
+      "lastChecked": "2026-12-20T21:22:37.882Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1160,8 +1163,8 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-20T11:54:14.776Z",
-      "contentHash": "ef83c01140854fee63765b12a2e50b46",
+      "lastChecked": "2026-12-20T21:22:41.010Z",
+      "contentHash": "510226289dc9da1671fc87bbaed52599",
       "noticeHash": "e09b94c8345006367b38430d72538705",
       "pdfHash": "801a34364f2c4019cc8d1b3c687a9c97",
       "noticeUrls": [
@@ -1255,8 +1258,8 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-20T11:54:14.054Z",
-      "contentHash": "8c01b49bbb68a06d077d9ed00e22a7f5",
+      "lastChecked": "2026-12-20T21:22:40.320Z",
+      "contentHash": "4e3d5da7690e7f2a47dad559b03fe108",
       "noticeHash": "c3391a4cc59e40164def4aaff942b773",
       "pdfHash": "3a2f356b7ceb4ce16e336893217456fc",
       "noticeUrls": [
@@ -1326,8 +1329,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-20T11:54:14.313Z",
-      "contentHash": "505d9e6295f0d63348366f272d0eda93",
+      "lastChecked": "2026-12-20T21:22:41.098Z",
+      "contentHash": "e0f1b0effb4be7686d40c5cadb3a5712",
       "noticeHash": "5f607589f16431afee6327eb2403084e",
       "pdfHash": "d572981b521bac724e36c75f897427d4",
       "noticeUrls": [
@@ -1614,8 +1617,8 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-20T11:54:27.279Z",
-      "contentHash": "e113b32f41919234fb85034d2875f6a6",
+      "lastChecked": "2026-12-20T21:22:54.341Z",
+      "contentHash": "ded80bbbf0f753827272e87ecdcecc26",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
       "noticeUrls": [
@@ -2276,7 +2279,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-20T11:54:46.207Z",
+      "lastChecked": "2026-12-20T21:23:12.425Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2734,7 +2737,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-20T11:55:01.773Z",
+      "lastChecked": "2026-12-20T21:23:35.289Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2891,8 +2894,8 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-20T11:55:03.504Z",
-      "contentHash": "0b20497f99405bd73c34b4df8b410656",
+      "lastChecked": "2026-12-20T21:23:37.560Z",
+      "contentHash": "fb87e0d3cd7a099fdd138fdf056232fd",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
@@ -2930,8 +2933,8 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-20T11:55:03.443Z",
-      "contentHash": "05325727fc5b1b93f8b2e7d730d66862",
+      "lastChecked": "2026-12-20T21:23:37.648Z",
+      "contentHash": "89eabc10fdb8238e14793764f3236a32",
       "noticeHash": "8c8ed5a5f79244b35403398e4075133b",
       "pdfHash": "45235033c3ad9f6fd426c52c119f7cac",
       "noticeUrls": [
@@ -3001,7 +3004,7 @@
       ]
     },
     "mp-board:hash": {
-      "lastChecked": "2026-12-20T11:55:19.235Z",
+      "lastChecked": "2026-12-20T21:23:53.186Z",
       "contentHash": "7fea59ed475bf770c7b5f79b44a23790",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -4194,5 +4197,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-20T11:55:30.744Z"
+  "lastScan": "2026-12-20T21:24:04.465Z"
 }
