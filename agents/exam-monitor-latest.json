@@ -1,57 +1,102 @@
 {
-  "scanTime": "2026-12-20T04:33:32.139Z",
-  "elapsedSeconds": 133.9,
-  "changesDetected": 6,
+  "scanTime": "2026-12-20T11:55:30.748Z",
+  "elapsedSeconds": 136.4,
+  "changesDetected": 13,
   "noiseDetected": 0,
   "changes": [
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Extension of last date for submission of Online Applications for Common Management Admission Test (CMAT)-2027-reg.&nbsp;",
+      "date": "2026-12-20",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Advance Intimation of Examination City allotted to the applicants of the SHRESHTA (NETS)-2027-Reg.&nbsp;",
+      "date": "2026-12-20",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261220115912.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "IBPS",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-20T11:53:38.811Z"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-20T04:31:41.380Z"
+      "detectedAt": "2026-12-20T11:53:37.996Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-20T04:32:16.940Z"
+      "detectedAt": "2026-12-20T11:54:14.054Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-20T04:32:19.310Z"
+      "detectedAt": "2026-12-20T11:54:14.776Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122017.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-20T04:32:18.104Z"
+      "detectedAt": "2026-12-20T11:54:14.313Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122022.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-20T11:54:14.313Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122040.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-20T11:54:14.313Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-20T11:54:14.313Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-20T04:32:30.881Z"
+      "detectedAt": "2026-12-20T11:54:27.579Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-20T11:55:03.504Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-20T04:33:05.019Z"
+      "detectedAt": "2026-12-20T11:55:03.443Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 30,
+  "errors": 29,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
-    },
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
-      "error": "write EPROTO 008DD122B97F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "SBI Careers",
