@@ -1,59 +1,135 @@
 {
-  "scanTime": "2026-12-21T05:00:17.322Z",
-  "elapsedSeconds": 142.3,
-  "changesDetected": 6,
-  "noiseDetected": 1,
+  "scanTime": "2026-12-21T14:48:06.704Z",
+  "elapsedSeconds": 128.4,
+  "changesDetected": 17,
+  "noiseDetected": 0,
   "changes": [
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "ion City Allotted to the applicants of the Common Entrance Examination for Army Cadet College (ACC) (10+2) / ACC (Graduate) – January 2027 - reg&nbsp;",
+      "date": "2026-12-21",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Advance Intimation for Allotment of Examination City and Facility for PwBD/PwD candidates to submit scribe details for NIFTEE-2027 - reg.&nbsp;",
+      "date": "2026-12-21",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-21T14:46:23.601Z"
+    },
     {
       "site": "RBI Careers",
       "type": "LINK_CHANGE",
+      "noticeUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-21T04:58:19.988Z"
+      "detectedAt": "2026-12-21T14:46:22.570Z"
+    },
+    {
+      "site": "RBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://opportunities.rbi.org.in/Scripts/apply.aspx",
+      "url": "https://opportunities.rbi.org.in/",
+      "detectedAt": "2026-12-21T14:46:22.570Z"
+    },
+    {
+      "site": "RBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://opportunities.rbi.org.in/Scripts/download.aspx",
+      "url": "https://opportunities.rbi.org.in/",
+      "detectedAt": "2026-12-21T14:46:22.570Z"
+    },
+    {
+      "site": "RBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://opportunities.rbi.org.in/apply.html",
+      "url": "https://opportunities.rbi.org.in/",
+      "detectedAt": "2026-12-21T14:46:22.570Z"
+    },
+    {
+      "site": "RBI Careers",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://opportunities.rbi.org.in/download.html",
+      "url": "https://opportunities.rbi.org.in/",
+      "detectedAt": "2026-12-21T14:46:22.570Z"
+    },
+    {
+      "site": "ICAI (CA)",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.icai.org/",
+      "detectedAt": "2026-12-21T14:46:22.995Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-21T04:58:55.154Z"
+      "detectedAt": "2026-12-21T14:46:58.492Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-21T04:58:55.754Z"
+      "detectedAt": "2026-12-21T14:46:59.261Z"
     },
     {
       "site": "KVS",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122148.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-21T04:58:56.151Z"
+      "detectedAt": "2026-12-21T14:46:59.205Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122177.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-21T14:46:59.205Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-21T14:47:12.244Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-21T04:59:10.479Z"
+      "detectedAt": "2026-12-21T14:47:12.344Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-21T14:47:47.254Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/docs_0001_3.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-21T04:59:49.997Z"
+      "detectedAt": "2026-12-21T14:47:46.495Z"
     }
   ],
-  "noiseChanges": [
-    {
-      "site": "SBI Careers",
-      "type": "CONTENT_CHANGE",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-21T04:58:19.578Z"
-    }
-  ],
-  "errors": 28,
+  "noiseChanges": [],
+  "errors": 29,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
+    },
+    {
+      "site": "SBI Careers",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "error": ""
     },
     {
       "site": "NABARD",
