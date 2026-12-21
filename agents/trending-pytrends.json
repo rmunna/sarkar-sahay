@@ -1,9 +1,54 @@
 {
-  "scannedAt": "2026-12-18T16:22:38.913670",
+  "scannedAt": "2026-12-21T15:48:06.345948",
   "results": [
     {
-      "topic": "clat result 2027",
+      "topic": "cm kamal application status check",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": "passport-application-status-stuck-fix",
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "night result",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": "night-result",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "rrb je cbt 1 result 2026",
       "category": "Realtime RSS (IN-BR)",
+      "rising_value": 100,
+      "guide_exists": "rrb-alp-cen-01-cbt-i-result",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "kerala lottery results",
+      "category": "Realtime RSS (IN-KA)",
+      "rising_value": 100,
+      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "ousssc",
+      "category": "Realtime RSS (IN-OR)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "ras result",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -11,37 +56,19 @@
       "source": "realtime-rss"
     },
     {
-      "topic": "om operation mole 2026",
-      "category": "Realtime RSS (IN-KA)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "chiranjeevi",
-      "category": "Realtime RSS (IN-TG)",
-      "rising_value": 100,
-      "guide_exists": "mukhyamantri-chiranjeevi-swasthya-bima-rajasthan",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "cm kamal yojana up",
+      "topic": "ras pre result 2026",
       "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
-      "guide_exists": "atal-pension-yojana-exit",
-      "is_spike": false,
+      "guide_exists": null,
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "ibps rrb po prelims",
+      "topic": "icai",
       "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
-      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
+      "guide_exists": null,
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
@@ -49,8 +76,17 @@
   ],
   "opportunities": [
     {
-      "topic": "clat result 2027",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "ousssc",
+      "category": "Realtime RSS (IN-OR)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": false,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "ras result",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -58,8 +94,17 @@
       "source": "realtime-rss"
     },
     {
-      "topic": "om operation mole 2026",
-      "category": "Realtime RSS (IN-KA)",
+      "topic": "ras pre result 2026",
+      "category": "Realtime RSS (IN-RJ)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "icai",
+      "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": false,
@@ -69,37 +114,55 @@
   ],
   "covered": [
     {
-      "topic": "chiranjeevi",
-      "category": "Realtime RSS (IN-TG)",
+      "topic": "cm kamal application status check",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "mukhyamantri-chiranjeevi-swasthya-bima-rajasthan",
+      "guide_exists": "passport-application-status-stuck-fix",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "cm kamal yojana up",
-      "category": "Realtime RSS (IN-RJ)",
+      "topic": "night result",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "atal-pension-yojana-exit",
-      "is_spike": false,
+      "guide_exists": "night-result",
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "ibps rrb po prelims",
-      "category": "Realtime RSS (IN-MH)",
+      "topic": "rrb je cbt 1 result 2026",
+      "category": "Realtime RSS (IN-BR)",
       "rising_value": 100,
-      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
-      "is_spike": false,
+      "guide_exists": "rrb-alp-cen-01-cbt-i-result",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "kerala lottery results",
+      "category": "Realtime RSS (IN-KA)",
+      "rising_value": 100,
+      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "spike_candidates": [
     {
-      "topic": "clat result 2027",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "ras result",
+      "category": "Realtime RSS (IN-RJ)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "ras pre result 2026",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
