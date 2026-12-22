@@ -1,56 +1,65 @@
 {
-  "scanTime": "2026-12-22T00:19:35.857Z",
-  "elapsedSeconds": 129.8,
-  "changesDetected": 7,
+  "scanTime": "2026-12-22T13:48:42.839Z",
+  "elapsedSeconds": 128.2,
+  "changesDetected": 8,
   "noiseDetected": 0,
   "changes": [
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "stgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg.&nbsp;",
-      "date": "2026-12-21",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+      "headline": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) - 2027 (Session 1)&nbsp;",
+      "date": "2026-12-22",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261222164757.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-22T00:17:49.810Z"
+      "detectedAt": "2026-12-22T13:46:57.690Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/SAKSHAM_SPL_STAFF-995.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-22T00:18:26.159Z"
+      "detectedAt": "2026-12-22T13:47:34.859Z"
+    },
+    {
+      "site": "CRPF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Tender/Tender_SZ_NIT26-158.pdf",
+      "url": "https://crpf.gov.in/",
+      "detectedAt": "2026-12-22T13:47:34.859Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-22T00:18:27.622Z"
-    },
-    {
-      "site": "KVS",
-      "type": "TEXT_NOTICE",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-22T00:18:27.378Z"
+      "detectedAt": "2026-12-22T13:47:35.392Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-22T00:18:39.827Z"
+      "detectedAt": "2026-12-22T13:47:47.331Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-22T13:48:23.642Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/cr.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-22T00:19:16.621Z"
+      "detectedAt": "2026-12-22T13:48:23.177Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 29,
+  "errors": 30,
   "errorDetails": [
     {
       "site": "SSC",
@@ -97,6 +106,11 @@
       "error": "Timeout"
     },
     {
+      "site": "KVS",
+      "url": "https://kvsangathan.nic.in/",
+      "error": "read ECONNRESET"
+    },
+    {
       "site": "NVS (Navodaya)",
       "url": "https://navodaya.gov.in/",
       "error": ""
@@ -139,7 +153,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
