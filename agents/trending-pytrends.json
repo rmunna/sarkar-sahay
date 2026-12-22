@@ -1,39 +1,30 @@
 {
-  "scannedAt": "2026-12-21T15:48:06.345948",
+  "scannedAt": "2026-12-22T06:51:23.241528",
   "results": [
     {
-      "topic": "cm kamal application status check",
+      "topic": "cat result 2026",
       "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "passport-application-status-stuck-fix",
+      "guide_exists": null,
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "tn police",
+      "category": "Realtime RSS (IN-TN)",
+      "rising_value": 100,
+      "guide_exists": "mp-si-police-exam-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "night result",
-      "category": "Realtime RSS (IN)",
+      "topic": "odisha police",
+      "category": "Realtime RSS (IN-OR)",
       "rising_value": 100,
-      "guide_exists": "night-result",
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "rrb je cbt 1 result 2026",
-      "category": "Realtime RSS (IN-BR)",
-      "rising_value": 100,
-      "guide_exists": "rrb-alp-cen-01-cbt-i-result",
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "kerala lottery results",
-      "category": "Realtime RSS (IN-KA)",
-      "rising_value": 100,
-      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
-      "is_spike": true,
+      "guide_exists": "otet-odisha-tet-exam-guide",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
@@ -47,28 +38,10 @@
       "source": "realtime-rss"
     },
     {
-      "topic": "ras result",
+      "topic": "rrb je cbt 1",
       "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ras pre result 2026",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "icai",
-      "category": "Realtime RSS (IN-MH)",
-      "rising_value": 100,
-      "guide_exists": null,
+      "guide_exists": "rrb-alp-cen-01-cbt-i-result",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
@@ -76,35 +49,17 @@
   ],
   "opportunities": [
     {
+      "topic": "cat result 2026",
+      "category": "Realtime RSS (IN)",
+      "rising_value": 100,
+      "guide_exists": null,
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
       "topic": "ousssc",
       "category": "Realtime RSS (IN-OR)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ras result",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ras pre result 2026",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "icai",
-      "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": false,
@@ -114,55 +69,37 @@
   ],
   "covered": [
     {
-      "topic": "cm kamal application status check",
-      "category": "Realtime RSS (IN)",
+      "topic": "tn police",
+      "category": "Realtime RSS (IN-TN)",
       "rising_value": 100,
-      "guide_exists": "passport-application-status-stuck-fix",
+      "guide_exists": "mp-si-police-exam-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "night result",
-      "category": "Realtime RSS (IN)",
+      "topic": "odisha police",
+      "category": "Realtime RSS (IN-OR)",
       "rising_value": 100,
-      "guide_exists": "night-result",
-      "is_spike": true,
+      "guide_exists": "otet-odisha-tet-exam-guide",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "rrb je cbt 1 result 2026",
-      "category": "Realtime RSS (IN-BR)",
+      "topic": "rrb je cbt 1",
+      "category": "Realtime RSS (IN-RJ)",
       "rising_value": 100,
       "guide_exists": "rrb-alp-cen-01-cbt-i-result",
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "kerala lottery results",
-      "category": "Realtime RSS (IN-KA)",
-      "rising_value": 100,
-      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
-      "is_spike": true,
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "spike_candidates": [
     {
-      "topic": "ras result",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ras pre result 2026",
-      "category": "Realtime RSS (IN-RJ)",
+      "topic": "cat result 2026",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
