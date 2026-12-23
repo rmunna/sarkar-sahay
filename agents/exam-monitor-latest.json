@@ -1,112 +1,93 @@
 {
-  "scanTime": "2026-12-23T13:31:05.456Z",
-  "elapsedSeconds": 127.2,
-  "changesDetected": 13,
-  "noiseDetected": 0,
+  "scanTime": "2026-12-23T22:47:02.134Z",
+  "elapsedSeconds": 125.9,
+  "changesDetected": 11,
+  "noiseDetected": 1,
   "changes": [
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Subject-wise attendance in UGC-NET December 2026 Examination-reg.&nbsp;",
+      "date": "2026-12-23",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf",
+      "url": "https://nta.ac.in"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-23T22:45:19.569Z"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2026-12-23T22:45:19.569Z"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-23T13:29:21.321Z"
+      "detectedAt": "2026-12-23T22:45:19.288Z"
+    },
+    {
+      "site": "ICAI (CA)",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.icai.org/",
+      "detectedAt": "2026-12-23T22:45:19.894Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT_038-132.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-23T13:29:54.820Z"
+      "detectedAt": "2026-12-23T22:45:53.920Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-23T13:29:54.449Z"
+      "detectedAt": "2026-12-23T22:45:53.936Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-23T13:29:55.344Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122241.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-23T13:29:55.344Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122253.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-23T13:29:55.344Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-23T13:29:55.344Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122294.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-23T13:29:55.344Z"
-    },
-    {
-      "site": "CUET",
       "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-23T13:30:09.205Z"
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-23T22:45:55.176Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-23T13:30:09.465Z"
+      "detectedAt": "2026-12-23T22:46:08.207Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-23T13:30:47.973Z"
+      "detectedAt": "2026-12-23T22:46:43.697Z"
     },
     {
       "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-23T13:30:46.280Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.digialm.com/EForms/configuredHtml/1258/101323/login.html",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-23T13:30:46.280Z"
+      "detectedAt": "2026-12-23T22:46:43.282Z"
     }
   ],
-  "noiseChanges": [],
-  "errors": 30,
+  "noiseChanges": [
+    {
+      "site": "SBI Careers",
+      "type": "CONTENT_CHANGE",
+      "url": "https://bank.sbi/web/careers/current-openings",
+      "detectedAt": "2026-12-23T22:45:21.245Z"
+    }
+  ],
+  "errors": 28,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
-    },
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
-      "error": "write EPROTO 006D7831D97F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
-    },
-    {
-      "site": "SBI Careers",
-      "url": "https://bank.sbi/web/careers/current-openings",
-      "error": ""
     },
     {
       "site": "NABARD",
@@ -186,7 +167,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
