@@ -1,61 +1,94 @@
 {
-  "scanTime": "2026-12-22T13:48:42.839Z",
-  "elapsedSeconds": 128.2,
-  "changesDetected": 8,
+  "scanTime": "2026-12-23T13:31:05.456Z",
+  "elapsedSeconds": 127.2,
+  "changesDetected": 13,
   "noiseDetected": 0,
   "changes": [
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) - 2027 (Session 1)&nbsp;",
-      "date": "2026-12-22",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261222164757.pdf",
-      "url": "https://nta.ac.in"
-    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-22T13:46:57.690Z"
+      "detectedAt": "2026-12-23T13:29:21.321Z"
     },
     {
       "site": "CRPF",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Document/SAKSHAM_SPL_STAFF-995.pdf",
+      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT_038-132.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-22T13:47:34.859Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/Tender_SZ_NIT26-158.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-22T13:47:34.859Z"
+      "detectedAt": "2026-12-23T13:29:54.820Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-22T13:47:35.392Z"
+      "detectedAt": "2026-12-23T13:29:54.449Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-23T13:29:55.344Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122241.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-23T13:29:55.344Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122253.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-23T13:29:55.344Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-23T13:29:55.344Z"
+    },
+    {
+      "site": "KVS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122294.pdf",
+      "url": "https://kvsangathan.nic.in/",
+      "detectedAt": "2026-12-23T13:29:55.344Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-23T13:30:09.205Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-22T13:47:47.331Z"
+      "detectedAt": "2026-12-23T13:30:09.465Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-22T13:48:23.642Z"
+      "detectedAt": "2026-12-23T13:30:47.973Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/cr.pdf",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-22T13:48:23.177Z"
+      "detectedAt": "2026-12-23T13:30:46.280Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.digialm.com/EForms/configuredHtml/1258/101323/login.html",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-23T13:30:46.280Z"
     }
   ],
   "noiseChanges": [],
@@ -64,6 +97,11 @@
     {
       "site": "SSC",
       "error": "Timeout"
+    },
+    {
+      "site": "IBPS",
+      "url": "https://www.ibps.in/",
+      "error": "write EPROTO 006D7831D97F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "SBI Careers",
@@ -83,7 +121,7 @@
     {
       "site": "Indian Army",
       "url": "https://joinindianarmy.nic.in/",
-      "error": "read ECONNRESET"
+      "error": "Timeout"
     },
     {
       "site": "Indian Navy",
@@ -104,11 +142,6 @@
       "site": "ITBP",
       "url": "https://recruitment.itbpolice.nic.in/",
       "error": "Timeout"
-    },
-    {
-      "site": "KVS",
-      "url": "https://kvsangathan.nic.in/",
-      "error": "read ECONNRESET"
     },
     {
       "site": "NVS (Navodaya)",
@@ -153,7 +186,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
