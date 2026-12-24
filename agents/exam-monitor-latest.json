@@ -1,78 +1,44 @@
 {
-  "scanTime": "2026-12-23T22:47:02.134Z",
-  "elapsedSeconds": 125.9,
-  "changesDetected": 11,
+  "scanTime": "2026-12-24T05:42:37.278Z",
+  "elapsedSeconds": 125.2,
+  "changesDetected": 6,
   "noiseDetected": 1,
   "changes": [
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Subject-wise attendance in UGC-NET December 2026 Examination-reg.&nbsp;",
-      "date": "2026-12-23",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-23T22:45:19.569Z"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-23T22:45:19.569Z"
-    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-23T22:45:19.288Z"
-    },
-    {
-      "site": "ICAI (CA)",
-      "type": "TEXT_NOTICE",
-      "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-23T22:45:19.894Z"
+      "detectedAt": "2026-12-24T05:40:55.924Z"
     },
     {
       "site": "CRPF",
       "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-23T22:45:53.920Z"
+      "detectedAt": "2026-12-24T05:41:33.300Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-23T22:45:53.936Z"
+      "detectedAt": "2026-12-24T05:41:33.934Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-23T22:45:55.176Z"
+      "detectedAt": "2026-12-24T05:41:34.333Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-23T22:46:08.207Z"
-    },
-    {
-      "site": "CTET",
-      "type": "TEXT_NOTICE",
-      "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-23T22:46:43.697Z"
+      "detectedAt": "2026-12-24T05:41:45.887Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-23T22:46:43.282Z"
+      "detectedAt": "2026-12-24T05:42:17.854Z"
     }
   ],
   "noiseChanges": [
@@ -80,7 +46,7 @@
       "site": "SBI Careers",
       "type": "CONTENT_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-23T22:45:21.245Z"
+      "detectedAt": "2026-12-24T05:40:57.423Z"
     }
   ],
   "errors": 28,
@@ -167,7 +133,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
