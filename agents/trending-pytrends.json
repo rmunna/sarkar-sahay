@@ -1,96 +1,78 @@
 {
-  "scannedAt": "2026-12-22T06:51:23.241528",
+  "scannedAt": "2026-12-24T00:30:01.808225",
   "results": [
     {
-      "topic": "cat result 2026",
-      "category": "Realtime RSS (IN)",
+      "topic": "kerala lottery results dl 83",
+      "category": "Realtime RSS (IN-UP)",
       "rising_value": 100,
-      "guide_exists": null,
+      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
       "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "tn police",
-      "category": "Realtime RSS (IN-TN)",
+      "topic": "ibps clerk score",
+      "category": "Realtime RSS (IN-BR)",
       "rising_value": 100,
-      "guide_exists": "mp-si-police-exam-guide",
+      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "odisha police",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "anjali labtech ipo allotment status",
+      "category": "Realtime RSS (IN-WB)",
       "rising_value": 100,
-      "guide_exists": "otet-odisha-tet-exam-guide",
+      "guide_exists": "josaa-counselling-2026-iit-nit-seat-allotment-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "ousssc",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "icai result expected date",
+      "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
       "guide_exists": null,
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "rrb je cbt 1",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": "rrb-alp-cen-01-cbt-i-result",
-      "is_spike": false,
+      "is_spike": true,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "opportunities": [
     {
-      "topic": "cat result 2026",
-      "category": "Realtime RSS (IN)",
+      "topic": "icai result expected date",
+      "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ousssc",
-      "category": "Realtime RSS (IN-OR)",
-      "rising_value": 100,
-      "guide_exists": null,
-      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "covered": [
     {
-      "topic": "tn police",
-      "category": "Realtime RSS (IN-TN)",
+      "topic": "kerala lottery results dl 83",
+      "category": "Realtime RSS (IN-UP)",
       "rising_value": 100,
-      "guide_exists": "mp-si-police-exam-guide",
+      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "ibps clerk score",
+      "category": "Realtime RSS (IN-BR)",
+      "rising_value": 100,
+      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "odisha police",
-      "category": "Realtime RSS (IN-OR)",
+      "topic": "anjali labtech ipo allotment status",
+      "category": "Realtime RSS (IN-WB)",
       "rising_value": 100,
-      "guide_exists": "otet-odisha-tet-exam-guide",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "rrb je cbt 1",
-      "category": "Realtime RSS (IN-RJ)",
-      "rising_value": 100,
-      "guide_exists": "rrb-alp-cen-01-cbt-i-result",
+      "guide_exists": "josaa-counselling-2026-iit-nit-seat-allotment-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
@@ -98,8 +80,8 @@
   ],
   "spike_candidates": [
     {
-      "topic": "cat result 2026",
-      "category": "Realtime RSS (IN)",
+      "topic": "icai result expected date",
+      "category": "Realtime RSS (IN-MH)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
