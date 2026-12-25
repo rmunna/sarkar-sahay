@@ -1,108 +1,62 @@
 {
-  "scanTime": "2026-12-24T13:38:09.694Z",
-  "elapsedSeconds": 136.3,
-  "changesDetected": 14,
+  "scanTime": "2026-12-25T05:31:55.392Z",
+  "elapsedSeconds": 147.7,
+  "changesDetected": 8,
   "noiseDetected": 0,
   "changes": [
     {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Introduction of &quot;My NTA Profile&quot; – One Registration for Every NTA Examination-reg.&nbsp;",
-      "date": "2026-12-24",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.&nbsp;",
-      "date": "2026-12-24",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
       "site": "IBPS",
-      "type": "LINK_CHANGE",
+      "type": "TEXT_NOTICE",
       "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-24T13:36:17.654Z"
+      "detectedAt": "2026-12-25T05:29:51.549Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-24T13:36:17.367Z"
+      "detectedAt": "2026-12-25T05:29:50.790Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT039-632.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-24T13:36:53.149Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT040-979.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-24T13:36:53.149Z"
-    },
-    {
-      "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Tender/NIT041-208.pdf",
-      "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-24T13:36:53.149Z"
+      "detectedAt": "2026-12-25T05:30:26.898Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-24T13:36:52.883Z"
+      "detectedAt": "2026-12-25T05:30:27.917Z"
     },
     {
       "site": "KVS",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122414.pdf",
+      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-24T13:36:53.157Z"
+      "detectedAt": "2026-12-25T05:30:27.596Z"
     },
     {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122468.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-24T13:36:53.157Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-24T13:36:53.157Z"
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-25T05:30:40.501Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-24T13:37:06.399Z"
+      "detectedAt": "2026-12-25T05:30:40.629Z"
     },
     {
       "site": "DSSSB",
       "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-24T13:37:47.992Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.digialm.com/EForms/configuredHtml/1258/102404/login.html",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-24T13:37:47.992Z"
+      "detectedAt": "2026-12-25T05:31:25.323Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 29,
+  "errors": 30,
   "errorDetails": [
     {
       "site": "SSC",
@@ -151,7 +105,7 @@
     {
       "site": "NVS (Navodaya)",
       "url": "https://navodaya.gov.in/",
-      "error": ""
+      "error": "connect ENETUNREACH 2404:4100:0:3000::188:67:443 - Local (:::0)"
     },
     {
       "site": "IGNOU",
@@ -191,7 +145,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo ENOTFOUND psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
@@ -206,7 +160,7 @@
     {
       "site": "GPSC",
       "url": "https://gpsc.gujarat.gov.in/",
-      "error": ""
+      "error": "Timeout"
     },
     {
       "site": "HPSC",
@@ -247,6 +201,11 @@
       "site": "Bihar Board",
       "url": "https://biharboardonline.bihar.gov.in/",
       "error": "read ECONNRESET"
+    },
+    {
+      "site": "MP Board",
+      "url": "https://mpbse.nic.in/",
+      "error": "Timeout"
     }
   ]
 }
