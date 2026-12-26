@@ -82,7 +82,7 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-25T22:40:06.550Z",
+      "lastChecked": "2026-12-26T12:45:21.420Z",
       "noticeIds": [
         "20261225195503",
         "20261224183448",
@@ -969,12 +969,12 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-25T22:40:09.184Z",
+      "lastChecked": "2026-12-26T12:45:24.229Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-25T22:40:11.138Z",
+      "lastChecked": "2026-12-26T12:45:26.599Z",
       "contentHash": "cd6f038a7234551c53dfdc93fe636b2c",
       "noticeHash": "3849e1bc6f5896fcb9c194953b38cf55",
       "pdfHash": "a616ed2ea1f5429cd9e7908a8cfda23b",
@@ -1151,8 +1151,8 @@
       ]
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-25T22:40:59.715Z",
-      "contentHash": "70563b525594331fef35d5ece98f35bf",
+      "lastChecked": "2026-12-26T12:46:16.052Z",
+      "contentHash": "4c946275072a905779919f7fa6ac18ad",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1163,7 +1163,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-25T22:40:11.192Z",
+      "lastChecked": "2026-12-26T12:45:26.051Z",
       "contentHash": "7cbb639000f1dc5da1329a68680c9278",
       "noticeHash": "afa955b7c27ef2cfe68b5b6ca72c10bc",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1202,8 +1202,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-25T22:40:10.784Z",
-      "contentHash": "3700e0b5dd5451bd9fa5c9183a9f7a59",
+      "lastChecked": "2026-12-26T12:45:25.752Z",
+      "contentHash": "766497d22805dd0298d13e3dea2a7846",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1260,7 +1260,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-25T22:40:42.704Z",
+      "lastChecked": "2026-12-26T12:45:58.960Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1322,10 +1322,10 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-25T22:40:45.347Z",
-      "contentHash": "c6f462b874261998e30e40d0f98114e2",
-      "noticeHash": "e09b94c8345006367b38430d72538705",
-      "pdfHash": "801a34364f2c4019cc8d1b3c687a9c97",
+      "lastChecked": "2026-12-26T12:46:03.465Z",
+      "contentHash": "627c46416dc9f11f1ff962b117ecc2ea",
+      "noticeHash": "643ebd57399a3bf03d814c9996b5aa78",
+      "pdfHash": "c4790a161256150d584093bb7ef553c3",
       "noticeUrls": [
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/3376_dg_schlrshp.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/pms_2026_eng_noti.pdf",
@@ -1355,6 +1355,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/ac_ldce_27.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/gem_bid_it_infra.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/nsg_depu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attach_p4.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
@@ -1398,6 +1399,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/ac_ldce_27.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/eoi_kathmandu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/gem_bid_it_infra.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/nsg_depu.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attach_p4.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
@@ -1417,8 +1419,8 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-25T22:40:45.085Z",
-      "contentHash": "6afe5d4445d2a9a1a86fd6204cfad09b",
+      "lastChecked": "2026-12-26T12:46:02.724Z",
+      "contentHash": "49f5c75657c04ce3c61d66dd7dd61510",
       "noticeHash": "eae8ff247576c41cc53fdaf51dcd19a3",
       "pdfHash": "a8d5ce3f14f0d37e50579fd0fc46bc9b",
       "noticeUrls": [
@@ -1490,8 +1492,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-25T22:40:46.308Z",
-      "contentHash": "35c4265c09e9e7f01b3dbf74ce82a21d",
+      "lastChecked": "2026-12-26T12:46:04.181Z",
+      "contentHash": "58a03b9fc1de27f96889aadd3f756ead",
       "noticeHash": "e4243a81233d4b53b7f558c9dd268708",
       "pdfHash": "5f75f05facde10c169d760c24aa505a7",
       "noticeUrls": [
@@ -1778,8 +1780,8 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-25T22:40:59.609Z",
-      "contentHash": "cb03e723a2caeadcbb4ebdb8bc57b635",
+      "lastChecked": "2026-12-26T12:46:15.839Z",
+      "contentHash": "a49c8ebe88f739b152ebc8396c4ec1dc",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
       "noticeUrls": [
@@ -2440,7 +2442,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-25T22:41:18.888Z",
+      "lastChecked": "2026-12-26T12:46:35.101Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2898,7 +2900,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-25T22:41:39.478Z",
+      "lastChecked": "2026-12-26T12:46:54.439Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -3055,7 +3057,7 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-25T22:41:41.834Z",
+      "lastChecked": "2026-12-26T12:46:56.862Z",
       "contentHash": "85d4eb930a0a07d6e7931494ff590587",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
@@ -3094,8 +3096,8 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-25T22:41:41.917Z",
-      "contentHash": "f049171871a3ce4877b7c76ef4683c58",
+      "lastChecked": "2026-12-26T12:46:56.675Z",
+      "contentHash": "884c69789eb925281e8063ea11a919ea",
       "noticeHash": "5e11af96a2a7dc684819d9d5f06ce2c7",
       "pdfHash": "30bee815857c26b5aba5a2d1d19b06f1",
       "noticeUrls": [
@@ -4360,5 +4362,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-25T22:42:11.431Z"
+  "lastScan": "2026-12-26T12:47:26.791Z"
 }
