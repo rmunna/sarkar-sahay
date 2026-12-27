@@ -1,64 +1,66 @@
 {
-  "scanTime": "2026-12-27T05:15:16.315Z",
-  "elapsedSeconds": 135.6,
-  "changesDetected": 7,
+  "scanTime": "2026-12-27T12:58:31.474Z",
+  "elapsedSeconds": 138.1,
+  "changesDetected": 8,
   "noiseDetected": 0,
   "changes": [
+    {
+      "site": "NTA",
+      "type": "NEW_NOTICE",
+      "headline": "Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam&nbsp;",
+      "date": "2026-12-27",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
+      "url": "https://nta.ac.in"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-27T05:13:24.007Z"
+      "detectedAt": "2026-12-27T12:56:36.665Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Document/UNSAAT_-838.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-27T05:13:59.859Z"
+      "detectedAt": "2026-12-27T12:57:12.371Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-27T05:14:00.500Z"
+      "detectedAt": "2026-12-27T12:57:13.364Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-27T05:14:00.656Z"
+      "detectedAt": "2026-12-27T12:57:13.551Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-27T05:14:13.425Z"
+      "detectedAt": "2026-12-27T12:57:26.253Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-27T05:14:46.868Z"
+      "detectedAt": "2026-12-27T12:58:02.160Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-27T05:14:46.723Z"
+      "detectedAt": "2026-12-27T12:58:02.981Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 31,
+  "errors": 30,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
-    },
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
-      "error": "write EPROTO 002DCCBF367F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "SBI Careers",
@@ -143,7 +145,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
