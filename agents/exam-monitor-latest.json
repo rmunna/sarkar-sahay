@@ -1,6 +1,6 @@
 {
-  "scanTime": "2026-12-26T12:47:26.796Z",
-  "elapsedSeconds": 145.2,
+  "scanTime": "2026-12-27T05:15:16.315Z",
+  "elapsedSeconds": 135.6,
   "changesDetected": 7,
   "noiseDetected": 0,
   "changes": [
@@ -8,52 +8,57 @@
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-26T12:45:25.752Z"
+      "detectedAt": "2026-12-27T05:13:24.007Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/UNSAAT_-838.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-26T12:46:02.724Z"
+      "detectedAt": "2026-12-27T05:13:59.859Z"
     },
     {
       "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/nsg_depu.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-26T12:46:03.465Z"
+      "detectedAt": "2026-12-27T05:14:00.500Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-26T12:46:04.181Z"
-    },
-    {
-      "site": "CUET",
-      "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-26T12:46:15.839Z"
+      "detectedAt": "2026-12-27T05:14:00.656Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-26T12:46:16.052Z"
+      "detectedAt": "2026-12-27T05:14:13.425Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-27T05:14:46.868Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-26T12:46:56.675Z"
+      "detectedAt": "2026-12-27T05:14:46.723Z"
     }
   ],
   "noiseChanges": [],
-  "errors": 30,
+  "errors": 31,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
+    },
+    {
+      "site": "IBPS",
+      "url": "https://www.ibps.in/",
+      "error": "write EPROTO 002DCCBF367F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "SBI Careers",
