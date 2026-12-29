@@ -1,122 +1,50 @@
 {
-  "scanTime": "2026-12-29T14:51:17.296Z",
-  "elapsedSeconds": 137,
-  "changesDetected": 17,
+  "scanTime": "2026-12-29T23:22:07.577Z",
+  "elapsedSeconds": 135.4,
+  "changesDetected": 7,
   "noiseDetected": 0,
   "changes": [
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Affidavit Dated 11.12.2026 filed in the Supreme Court in W.P. (C) 651/2026&nbsp;",
-      "date": "2026-12-29",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf",
-      "url": "https://nta.ac.in"
-    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-29T14:49:23.486Z"
-    },
-    {
-      "site": "ICAI (CA)",
-      "type": "TEXT_NOTICE",
-      "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-29T14:49:23.879Z"
+      "detectedAt": "2026-12-29T23:20:15.339Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-29T14:49:57.864Z"
+      "detectedAt": "2026-12-29T23:20:48.977Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-29T14:49:58.827Z"
+      "detectedAt": "2026-12-29T23:20:49.628Z"
     },
     {
       "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122956.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-29T14:49:59.072Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122961.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-29T14:49:59.072Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122968.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-29T14:49:59.072Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122980.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-29T14:49:59.072Z"
-    },
-    {
-      "site": "KVS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122986.pdf",
-      "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-29T14:49:59.072Z"
+      "detectedAt": "2026-12-29T23:20:50.291Z"
     },
     {
       "site": "CUET",
       "type": "TEXT_NOTICE",
       "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-29T14:50:12.256Z"
+      "detectedAt": "2026-12-29T23:21:03.856Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-29T14:50:12.090Z"
+      "detectedAt": "2026-12-29T23:21:03.799Z"
     },
     {
       "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/10-26.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-29T14:50:47.555Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/28-24.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-29T14:50:47.555Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/docs_0002.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-29T14:50:47.555Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_upload_1.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-29T14:50:47.555Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/website_upload_post_code_13_26.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-29T14:50:47.555Z"
+      "detectedAt": "2026-12-29T23:21:38.552Z"
     }
   ],
   "noiseChanges": [],
