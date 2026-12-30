@@ -82,7 +82,7 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-29T23:20:11.209Z",
+      "lastChecked": "2026-12-30T05:48:47.670Z",
       "noticeIds": [
         "20261229184409",
         "20261228203515",
@@ -974,12 +974,12 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-29T23:20:13.793Z",
+      "lastChecked": "2026-12-30T05:48:49.379Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-29T23:20:15.761Z",
+      "lastChecked": "2026-12-30T05:48:52.431Z",
       "contentHash": "cd6f038a7234551c53dfdc93fe636b2c",
       "noticeHash": "3849e1bc6f5896fcb9c194953b38cf55",
       "pdfHash": "a616ed2ea1f5429cd9e7908a8cfda23b",
@@ -1003,8 +1003,8 @@
       "pdfs": []
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-29T23:21:03.799Z",
-      "contentHash": "da87459140d8a1f8fa02622b2dae7a9b",
+      "lastChecked": "2026-12-30T05:49:39.389Z",
+      "contentHash": "e9bacfbc77e1c236d2beb38db63e7408",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1015,7 +1015,7 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-29T23:20:15.835Z",
+      "lastChecked": "2026-12-30T05:48:51.048Z",
       "contentHash": "582d886dd67ccbea713c519d2a8f42da",
       "noticeHash": "4e6428235ff11d3a4d84095a2d6d12c5",
       "pdfHash": "783acab41714e35cea5894326682ebc1",
@@ -1055,8 +1055,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-29T23:20:15.339Z",
-      "contentHash": "1816752eef40076e8fb6944bbd8762bb",
+      "lastChecked": "2026-12-30T05:48:51.380Z",
+      "contentHash": "d188c6971e1ff1b43ed9529b634b3684",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1113,7 +1113,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-29T23:20:46.665Z",
+      "lastChecked": "2026-12-30T05:49:21.797Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1175,8 +1175,8 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-29T23:20:49.628Z",
-      "contentHash": "ce750d804239ffec5c8a928778fb0eb7",
+      "lastChecked": "2026-12-30T05:49:24.481Z",
+      "contentHash": "56d5bcaa83f191931b9dec96f8756d13",
       "noticeHash": "643ebd57399a3bf03d814c9996b5aa78",
       "pdfHash": "c4790a161256150d584093bb7ef553c3",
       "noticeUrls": [
@@ -1272,10 +1272,10 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-29T23:20:48.977Z",
-      "contentHash": "17ddc5ec1f7078eda1f7f9c3d0e22916",
-      "noticeHash": "dab964478ffc7d6a43f16ddfc4b70e90",
-      "pdfHash": "b38e67b63a695062b264996a9af0c1c5",
+      "lastChecked": "2026-12-30T05:49:25.667Z",
+      "contentHash": "5bfd03c872c44a9f22c799db2ff42790",
+      "noticeHash": "bedf493b7b18df5cfc26fa60ff64c1fd",
+      "pdfHash": "485563650b780840da6051a3a3c7c5b7",
       "noticeUrls": [
         "https://crpf.gov.in/Upload/Document/1_809_1_293062022.pdf",
         "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
@@ -1283,8 +1283,6 @@
         "https://crpf.gov.in/Upload/Document/Press_release_hindi-240.pdf",
         "https://crpf.gov.in/Upload/Document/SAKSHAM_SPL_STAFF-995.pdf",
         "https://crpf.gov.in/Upload/Document/UNSAAT_-838.pdf",
-        "https://crpf.gov.in/Upload/Tender/NIT040-979.pdf",
-        "https://crpf.gov.in/Upload/Tender/NIT041-208.pdf",
         "https://crpf.gov.in/Upload/Tender/Publication_Of_Tender_Notice_361122026_Pistol_9mm_with_Accessories-504.pdf",
         "https://crpf.gov.in/crpf_stqc_certificate.pdf",
         "https://crpf.gov.in/hi/Important-Notification"
@@ -1296,8 +1294,6 @@
         "https://crpf.gov.in/Upload/Document/Press_release_hindi-240.pdf",
         "https://crpf.gov.in/Upload/Document/SAKSHAM_SPL_STAFF-995.pdf",
         "https://crpf.gov.in/Upload/Document/UNSAAT_-838.pdf",
-        "https://crpf.gov.in/Upload/Tender/NIT040-979.pdf",
-        "https://crpf.gov.in/Upload/Tender/NIT041-208.pdf",
         "https://crpf.gov.in/Upload/Tender/Publication_Of_Tender_Notice_361122026_Pistol_9mm_with_Accessories-504.pdf",
         "https://crpf.gov.in/crpf_stqc_certificate.pdf"
       ]
@@ -1341,8 +1337,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-29T23:20:50.291Z",
-      "contentHash": "29625731fc19775b0acc556fa4490704",
+      "lastChecked": "2026-12-30T05:49:25.378Z",
+      "contentHash": "d8158f773fd7e2f1e85ee745f899a3bc",
       "noticeHash": "13b689c0589a81c5261e47e0eba0db8b",
       "pdfHash": "51eff012a93227ec0cdca1db62903f2c",
       "noticeUrls": [
@@ -1629,7 +1625,7 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-29T23:21:03.856Z",
+      "lastChecked": "2026-12-30T05:49:39.110Z",
       "contentHash": "e57407ed84c4b5e0e6f18ee4ce951b25",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
@@ -2291,7 +2287,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-29T23:21:22.844Z",
+      "lastChecked": "2026-12-30T05:50:02.602Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2749,7 +2745,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-29T23:21:36.104Z",
+      "lastChecked": "2026-12-30T05:50:12.063Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2906,7 +2902,7 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-29T23:21:38.387Z",
+      "lastChecked": "2026-12-30T05:50:14.342Z",
       "contentHash": "85d4eb930a0a07d6e7931494ff590587",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
@@ -2945,8 +2941,8 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-29T23:21:38.552Z",
-      "contentHash": "3d5de4dcca5a188a5e6b2e52587c8c59",
+      "lastChecked": "2026-12-30T05:50:14.565Z",
+      "contentHash": "71877af5a051c860f8c3efd02d6bf241",
       "noticeHash": "0d8607ec5cb31fabc113fecf92d1d90c",
       "pdfHash": "878255c780dc3bff2fb189a930f13b75",
       "noticeUrls": [
@@ -4211,5 +4207,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-29T23:22:07.573Z"
+  "lastScan": "2026-12-30T05:50:44.118Z"
 }
