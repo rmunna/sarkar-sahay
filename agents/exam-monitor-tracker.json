@@ -82,8 +82,13 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-30T13:57:20.743Z",
+      "lastChecked": "2026-12-30T23:27:36.291Z",
       "noticeIds": [
+        "20261230211502",
+        "20261230211416",
+        "20261230211240",
+        "20261230211053",
+        "20261230203620",
         "20261229184409",
         "20261228203515",
         "20261228183106",
@@ -974,37 +979,35 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-30T13:57:23.163Z",
+      "lastChecked": "2026-12-30T23:27:39.385Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
     "ibps:hash": {
-      "lastChecked": "2026-12-30T13:57:25.606Z",
-      "contentHash": "cd6f038a7234551c53dfdc93fe636b2c",
-      "noticeHash": "3849e1bc6f5896fcb9c194953b38cf55",
-      "pdfHash": "a616ed2ea1f5429cd9e7908a8cfda23b",
+      "lastChecked": "2026-12-30T23:27:41.309Z",
+      "contentHash": "07d9717ffc2007cd39d9de469b67ec13",
+      "noticeHash": "5d3c8ee21ee3de48ebfe65730dd00b1b",
+      "pdfHash": "070cffff4cbe42c97e835a80303946b2",
       "noticeUrls": [
         "https://www.ibps.in/index.php/recruitment",
         "https://www.ibps.in/index.php/recruitment/",
-        "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-        "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+        "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
       ],
       "pdfs": [
-        "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-        "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+        "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
       ]
     },
     "sbi:hash": {
-      "lastChecked": "2026-12-28T16:03:02.209Z",
-      "contentHash": "c043d97c8f7fd3a3f4a42a31fa116800",
+      "lastChecked": "2026-12-30T23:27:42.144Z",
+      "contentHash": "14e6bc3cfa979a06e12c0faae23e1999",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [],
       "pdfs": []
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-30T13:58:13.677Z",
-      "contentHash": "103a02a65da22eae35a35651289edb48",
+      "lastChecked": "2026-12-30T23:28:29.988Z",
+      "contentHash": "540d252538bd09a5c3ff8368ed2180f0",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1015,22 +1018,12 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-30T13:57:25.091Z",
-      "contentHash": "582d886dd67ccbea713c519d2a8f42da",
-      "noticeHash": "4e6428235ff11d3a4d84095a2d6d12c5",
-      "pdfHash": "783acab41714e35cea5894326682ebc1",
-      "noticeUrls": [
-        "https://impact.indiaai.gov.in/registration",
-        "https://nirc.icai.org/GCC-Summit-2025/registration",
-        "https://resolve.icai.org/registration/",
-        "https://resource.cdn.icai.org/86965cmib-62nd-campus-brochure.pdf",
-        "https://startupsphere.org/registration.php",
-        "https://www.icai.org/category/free-download-online-publications",
-        "https://www.wcoa2022mumbai.org/register"
-      ],
-      "pdfs": [
-        "https://resource.cdn.icai.org/86965cmib-62nd-campus-brochure.pdf"
-      ]
+      "lastChecked": "2026-12-30T23:27:41.276Z",
+      "contentHash": "fef902d0847ec3eb7ef843e4f16d184d",
+      "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
+      "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
+      "noticeUrls": [],
+      "pdfs": []
     },
     "nabard:hash": {
       "lastChecked": "2026-06-20T05:41:25.837Z",
@@ -1055,8 +1048,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-30T13:57:24.641Z",
-      "contentHash": "0bb7e9a3f5dcbb5e270607b04bd43ecb",
+      "lastChecked": "2026-12-30T23:27:40.833Z",
+      "contentHash": "07e8749313dcaff56eb90c470ead0160",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1113,7 +1106,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-30T13:57:56.031Z",
+      "lastChecked": "2026-12-30T23:28:12.640Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1175,8 +1168,8 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-30T13:57:59.163Z",
-      "contentHash": "c3d2223adaa9ea4a2763bba30ae344df",
+      "lastChecked": "2026-12-30T23:28:21.883Z",
+      "contentHash": "75b0e9896f2e085cccd6ac4d0c18cd02",
       "noticeHash": "643ebd57399a3bf03d814c9996b5aa78",
       "pdfHash": "c4790a161256150d584093bb7ef553c3",
       "noticeUrls": [
@@ -1272,8 +1265,8 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-30T13:57:59.342Z",
-      "contentHash": "7d39a4fb78802539b9b39cf9e65cd3e9",
+      "lastChecked": "2026-12-30T23:28:16.405Z",
+      "contentHash": "d2efb6e42b4da430b94e508d0f666d11",
       "noticeHash": "bedf493b7b18df5cfc26fa60ff64c1fd",
       "pdfHash": "485563650b780840da6051a3a3c7c5b7",
       "noticeUrls": [
@@ -1337,8 +1330,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-30T13:58:00.686Z",
-      "contentHash": "cceea87b5495b0c78cb497ec12787840",
+      "lastChecked": "2026-12-30T23:28:16.605Z",
+      "contentHash": "5f21954edfd3e8d500fdf0b35bd673e0",
       "noticeHash": "13b689c0589a81c5261e47e0eba0db8b",
       "pdfHash": "51eff012a93227ec0cdca1db62903f2c",
       "noticeUrls": [
@@ -1625,7 +1618,7 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-30T13:58:13.317Z",
+      "lastChecked": "2026-12-30T23:28:30.225Z",
       "contentHash": "e113b32f41919234fb85034d2875f6a6",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
@@ -2287,7 +2280,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-30T13:58:33.121Z",
+      "lastChecked": "2026-12-30T23:28:48.179Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2745,7 +2738,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-30T13:58:45.724Z",
+      "lastChecked": "2026-12-30T23:29:02.680Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2902,8 +2895,8 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-30T13:58:48.136Z",
-      "contentHash": "88d58e1a2a31f9965cd6bfc30937f51b",
+      "lastChecked": "2026-12-30T23:29:05.257Z",
+      "contentHash": "47116f0ccb537c81e12b48bc142f3f74",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
@@ -2941,8 +2934,8 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-30T13:58:48.017Z",
-      "contentHash": "61c21112d2f09d8ef7535e77e497aeda",
+      "lastChecked": "2026-12-30T23:29:05.756Z",
+      "contentHash": "50150e479fc06053615551cd35676c9e",
       "noticeHash": "d09c1dd67d5f995c0dc31cecc0e1238a",
       "pdfHash": "d1ea7b40120c656093073ed7d6ca0d9a",
       "noticeUrls": [
@@ -4207,5 +4200,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-30T13:59:18.055Z"
+  "lastScan": "2026-12-30T23:29:35.035Z"
 }
