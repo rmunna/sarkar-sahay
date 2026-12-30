@@ -1,44 +1,71 @@
 {
-  "scanTime": "2026-12-30T05:50:44.121Z",
-  "elapsedSeconds": 135.8,
-  "changesDetected": 6,
+  "scanTime": "2026-12-30T13:59:18.060Z",
+  "elapsedSeconds": 137.2,
+  "changesDetected": 10,
   "noiseDetected": 0,
   "changes": [
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-30T05:48:51.380Z"
+      "detectedAt": "2026-12-30T13:57:24.641Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-30T05:49:25.667Z"
+      "detectedAt": "2026-12-30T13:57:59.342Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-30T05:49:24.481Z"
+      "detectedAt": "2026-12-30T13:57:59.163Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-30T05:49:25.378Z"
+      "detectedAt": "2026-12-30T13:58:00.686Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-30T13:58:13.317Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-30T05:49:39.389Z"
+      "detectedAt": "2026-12-30T13:58:13.677Z"
+    },
+    {
+      "site": "CTET",
+      "type": "TEXT_NOTICE",
+      "url": "https://ctet.nic.in/",
+      "detectedAt": "2026-12-30T13:58:48.136Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/vacancy-noticeadvertisement-no-072026-0",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-30T05:50:14.565Z"
+      "detectedAt": "2026-12-30T13:58:48.017Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/49-25.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-30T13:58:48.017Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/54-24.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-30T13:58:48.017Z"
     }
   ],
   "noiseChanges": [],
@@ -131,7 +158,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
