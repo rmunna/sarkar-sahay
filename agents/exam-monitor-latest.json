@@ -1,128 +1,62 @@
 {
-  "scanTime": "2026-12-31T14:14:17.793Z",
-  "elapsedSeconds": 139.2,
-  "changesDetected": 17,
+  "scanTime": "2026-12-31T23:22:45.885Z",
+  "elapsedSeconds": 146.4,
+  "changesDetected": 9,
   "noiseDetected": 1,
   "changes": [
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.&nbsp;",
-      "date": "2026-12-31",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "NTA Concludes 2026&nbsp;",
-      "date": "2026-12-31",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Schedule of Joint Entrance Examination (Main) 2027 - (Session 1)-reg.&nbsp;",
-      "date": "2026-12-31",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231171806.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "ibe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) - 2027 (Session 1) examination -reg.&nbsp;",
-      "date": "2026-12-31",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf",
-      "url": "https://nta.ac.in"
-    },
-    {
-      "site": "NTA",
-      "type": "NEW_NOTICE",
-      "headline": "Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of the RMSCET December-2026&nbsp;",
-      "date": "2026-12-31",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
-      "url": "https://nta.ac.in"
-    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-31T14:12:22.874Z"
+      "detectedAt": "2026-12-31T23:20:43.056Z"
     },
     {
       "site": "ICAI (CA)",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://eservices.icai.org//EForms/configuredHtml/1666/100579/login.html",
+      "type": "TEXT_NOTICE",
       "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-31T14:12:23.465Z"
-    },
-    {
-      "site": "ICAI (CA)",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://eservices.icai.org/per/g21/pub/1666/SelfServices/templates/Login%20Folder21052019122446/Login%20Folder/ICAI%20Phase%20II%20Login%20Page521052019122546.html",
-      "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-31T14:12:23.465Z"
-    },
-    {
-      "site": "ICAI (CA)",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://resolve.icai.org/registration/",
-      "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-31T14:12:23.465Z"
+      "detectedAt": "2026-12-31T23:20:43.706Z"
     },
     {
       "site": "CRPF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://crpf.gov.in/Upload/Document/GCSLG_HINDI-289.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-31T14:12:57.632Z"
+      "detectedAt": "2026-12-31T23:21:20.436Z"
     },
     {
       "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/1818_qrtd_dangri.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-31T14:12:58.332Z"
-    },
-    {
-      "site": "CISF",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_hny_hindi.pdf",
-      "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-31T14:12:58.332Z"
+      "detectedAt": "2026-12-31T23:21:21.231Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-31T14:12:58.861Z"
+      "detectedAt": "2026-12-31T23:21:21.384Z"
+    },
+    {
+      "site": "CUET",
+      "type": "TEXT_NOTICE",
+      "url": "https://cuet.nta.nic.in/",
+      "detectedAt": "2026-12-31T23:21:33.173Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-31T14:13:12.087Z"
+      "detectedAt": "2026-12-31T23:21:32.989Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-31T14:13:48.463Z"
+      "detectedAt": "2026-12-31T23:22:16.808Z"
     },
     {
       "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
+      "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-31T14:13:48.142Z"
-    },
-    {
-      "site": "DSSSB",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf",
-      "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-31T14:13:48.142Z"
+      "detectedAt": "2026-12-31T23:22:16.473Z"
     }
   ],
   "noiseChanges": [
@@ -130,10 +64,10 @@
       "site": "SBI Careers",
       "type": "CONTENT_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-31T14:12:25.164Z"
+      "detectedAt": "2026-12-31T23:20:45.065Z"
     }
   ],
-  "errors": 30,
+  "errors": 31,
   "errorDetails": [
     {
       "site": "SSC",
@@ -142,7 +76,7 @@
     {
       "site": "IBPS",
       "url": "https://www.ibps.in/",
-      "error": "write EPROTO 009DD0871C7F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
+      "error": "write EPROTO 006D8F97347F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "NABARD",
@@ -243,6 +177,11 @@
       "site": "HPSC",
       "url": "https://www.hpsc.gov.in/",
       "error": "Timeout"
+    },
+    {
+      "site": "JPSC",
+      "url": "https://www.jpsc.gov.in/",
+      "error": "getaddrinfo EAI_AGAIN www.jpsc.gov.in"
     },
     {
       "site": "CGPSC",
