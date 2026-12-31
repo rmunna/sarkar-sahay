@@ -1,27 +1,9 @@
 {
-  "scannedAt": "2026-12-24T00:30:01.808225",
+  "scannedAt": "2026-12-31T17:58:17.896701",
   "results": [
     {
-      "topic": "kerala lottery results dl 83",
-      "category": "Realtime RSS (IN-UP)",
-      "rising_value": 100,
-      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ibps clerk score",
-      "category": "Realtime RSS (IN-BR)",
-      "rising_value": 100,
-      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
-      "is_spike": false,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "anjali labtech ipo allotment status",
-      "category": "Realtime RSS (IN-WB)",
+      "topic": "conceptia technologies ipo allotment status",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
       "guide_exists": "josaa-counselling-2026-iit-nit-seat-allotment-guide",
       "is_spike": false,
@@ -29,19 +11,37 @@
       "source": "realtime-rss"
     },
     {
-      "topic": "icai result expected date",
-      "category": "Realtime RSS (IN-MH)",
+      "topic": "kerala lottery results karunya plus",
+      "category": "Realtime RSS (IN-UP)",
+      "rising_value": 100,
+      "guide_exists": "kerala-psc-exam-guide",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "upsssc pet result",
+      "category": "Realtime RSS (IN-TN)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "sbi net banking",
+      "category": "Realtime RSS (IN-RJ)",
+      "rising_value": 100,
+      "guide_exists": "up-bc-sakhi-yojana-banking-correspondent",
+      "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     }
   ],
   "opportunities": [
     {
-      "topic": "icai result expected date",
-      "category": "Realtime RSS (IN-MH)",
+      "topic": "upsssc pet result",
+      "category": "Realtime RSS (IN-TN)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
@@ -51,28 +51,28 @@
   ],
   "covered": [
     {
-      "topic": "kerala lottery results dl 83",
-      "category": "Realtime RSS (IN-UP)",
+      "topic": "conceptia technologies ipo allotment status",
+      "category": "Realtime RSS (IN)",
       "rising_value": 100,
-      "guide_exists": "snehapoorvam-scholarship-kerala-orphans",
-      "is_spike": true,
-      "is_scheme": false,
-      "source": "realtime-rss"
-    },
-    {
-      "topic": "ibps clerk score",
-      "category": "Realtime RSS (IN-BR)",
-      "rising_value": 100,
-      "guide_exists": "ibps-rrb-po-clerk-2026-exam-guide",
+      "guide_exists": "josaa-counselling-2026-iit-nit-seat-allotment-guide",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
     },
     {
-      "topic": "anjali labtech ipo allotment status",
-      "category": "Realtime RSS (IN-WB)",
+      "topic": "kerala lottery results karunya plus",
+      "category": "Realtime RSS (IN-UP)",
       "rising_value": 100,
-      "guide_exists": "josaa-counselling-2026-iit-nit-seat-allotment-guide",
+      "guide_exists": "kerala-psc-exam-guide",
+      "is_spike": true,
+      "is_scheme": false,
+      "source": "realtime-rss"
+    },
+    {
+      "topic": "sbi net banking",
+      "category": "Realtime RSS (IN-RJ)",
+      "rising_value": 100,
+      "guide_exists": "up-bc-sakhi-yojana-banking-correspondent",
       "is_spike": false,
       "is_scheme": false,
       "source": "realtime-rss"
@@ -80,8 +80,8 @@
   ],
   "spike_candidates": [
     {
-      "topic": "icai result expected date",
-      "category": "Realtime RSS (IN-MH)",
+      "topic": "upsssc pet result",
+      "category": "Realtime RSS (IN-TN)",
       "rising_value": 100,
       "guide_exists": null,
       "is_spike": true,
