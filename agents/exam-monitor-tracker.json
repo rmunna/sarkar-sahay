@@ -82,8 +82,13 @@
       "lastChanged": "2026-03-01T02:46:16.492Z"
     },
     "nta:notices": {
-      "lastChecked": "2026-12-30T23:27:36.291Z",
+      "lastChecked": "2026-12-31T14:12:17.965Z",
       "noticeIds": [
+        "20261231174821",
+        "20261231174801",
+        "20261231171806",
+        "20261231162503",
+        "20261231151433",
         "20261230211502",
         "20261230211416",
         "20261230211240",
@@ -979,7 +984,7 @@
       ]
     },
     "upsc:whatsnew": {
-      "lastChecked": "2026-12-30T23:27:39.385Z",
+      "lastChecked": "2026-12-31T14:12:21.242Z",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfs": []
     },
@@ -998,16 +1003,16 @@
       ]
     },
     "sbi:hash": {
-      "lastChecked": "2026-12-30T23:27:42.144Z",
-      "contentHash": "14e6bc3cfa979a06e12c0faae23e1999",
+      "lastChecked": "2026-12-31T14:12:25.164Z",
+      "contentHash": "cfde0823a2e0b9ccb51eb7ba0b4e6a40",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [],
       "pdfs": []
     },
     "uppsc:hash": {
-      "lastChecked": "2026-12-30T23:28:29.988Z",
-      "contentHash": "540d252538bd09a5c3ff8368ed2180f0",
+      "lastChecked": "2026-12-31T14:13:12.087Z",
+      "contentHash": "04c4682d07d7789e9a6c2490c0dbd2b7",
       "noticeHash": "2705524bc5eeeed716a92ca9dd868e9b",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
       "noticeUrls": [
@@ -1018,11 +1023,15 @@
       "pdfs": []
     },
     "icai:hash": {
-      "lastChecked": "2026-12-30T23:27:41.276Z",
-      "contentHash": "fef902d0847ec3eb7ef843e4f16d184d",
-      "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
+      "lastChecked": "2026-12-31T14:12:23.465Z",
+      "contentHash": "d595a5bc481209dba3d8d305343313ef",
+      "noticeHash": "80cf9a2c5b3cdb328b94d0d16a8055bc",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
-      "noticeUrls": [],
+      "noticeUrls": [
+        "https://eservices.icai.org//EForms/configuredHtml/1666/100579/login.html",
+        "https://eservices.icai.org/per/g21/pub/1666/SelfServices/templates/Login%20Folder21052019122446/Login%20Folder/ICAI%20Phase%20II%20Login%20Page521052019122546.html",
+        "https://resolve.icai.org/registration/"
+      ],
       "pdfs": []
     },
     "nabard:hash": {
@@ -1048,8 +1057,8 @@
       ]
     },
     "rbi:hash": {
-      "lastChecked": "2026-12-30T23:27:40.833Z",
-      "contentHash": "07e8749313dcaff56eb90c470ead0160",
+      "lastChecked": "2026-12-31T14:12:22.874Z",
+      "contentHash": "9da7709a36a15bbf0b3759fe2ef42ab2",
       "noticeHash": "714c9a7391808cbb8ce82d6077e87550",
       "pdfHash": "bc713a11425ce3072faaa6fac37e7523",
       "noticeUrls": [
@@ -1106,7 +1115,7 @@
       "pdfs": []
     },
     "cbse:hash": {
-      "lastChecked": "2026-12-30T23:28:12.640Z",
+      "lastChecked": "2026-12-31T14:12:54.683Z",
       "contentHash": "f916de9d24fccb6c579c220db9669d8e",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -1168,10 +1177,10 @@
       ]
     },
     "cisf:hash": {
-      "lastChecked": "2026-12-30T23:28:21.883Z",
-      "contentHash": "75b0e9896f2e085cccd6ac4d0c18cd02",
-      "noticeHash": "643ebd57399a3bf03d814c9996b5aa78",
-      "pdfHash": "c4790a161256150d584093bb7ef553c3",
+      "lastChecked": "2026-12-31T14:12:58.332Z",
+      "contentHash": "8ae6352a2601a7747025060feb3e55da",
+      "noticeHash": "0d8f1f4914c6d47a15e08d37aeb4ec6b",
+      "pdfHash": "69c9ce6a10e55013affa464e2e8f5e0f",
       "noticeUrls": [
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/3376_dg_schlrshp.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/06/pms_2026_eng_noti.pdf",
@@ -1195,6 +1204,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/diwali_hindi_2026.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/hindi_pvt_%20sec_final.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/rtc_t_corrigendum_new.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/1818_qrtd_dangri.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2559_depu_npa.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2609_unsaat.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/3953_declaration_base_points.pdf",
@@ -1206,9 +1216,9 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_rules.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_hny_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_id_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_msg_hin.pdf",
-        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_nym_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/new_org_chart.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/recruitment.php",
         "https://cisf.gov.in/recruitment#dbim-about-extra",
@@ -1239,6 +1249,7 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/diwali_hindi_2026.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/hindi_pvt_%20sec_final.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/rtc_t_corrigendum_new.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/1818_qrtd_dangri.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2559_depu_npa.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/2609_unsaat.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/3953_declaration_base_points.pdf",
@@ -1250,9 +1261,9 @@
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/un_attch_p5.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_act.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/cisf_rules.pdf",
+        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_hny_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_id_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_msg_hin.pdf",
-        "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_nym_hindi.pdf",
         "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/new_org_chart.pdf"
       ]
     },
@@ -1265,13 +1276,13 @@
       "pdfs": []
     },
     "crpf:hash": {
-      "lastChecked": "2026-12-30T23:28:16.405Z",
-      "contentHash": "d2efb6e42b4da430b94e508d0f666d11",
-      "noticeHash": "bedf493b7b18df5cfc26fa60ff64c1fd",
-      "pdfHash": "485563650b780840da6051a3a3c7c5b7",
+      "lastChecked": "2026-12-31T14:12:57.632Z",
+      "contentHash": "ae4822ac26ed7452640d97483a953099",
+      "noticeHash": "013d5f7daa4ab27e7f88cd788676f512",
+      "pdfHash": "dd06665df83748b046c5cf7354afbd33",
       "noticeUrls": [
         "https://crpf.gov.in/Upload/Document/1_809_1_293062022.pdf",
-        "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
+        "https://crpf.gov.in/Upload/Document/GCSLG_HINDI-289.pdf",
         "https://crpf.gov.in/Upload/Document/Pension_Adalat_NOTICE-195.pdf",
         "https://crpf.gov.in/Upload/Document/Press_release_hindi-240.pdf",
         "https://crpf.gov.in/Upload/Document/SAKSHAM_SPL_STAFF-995.pdf",
@@ -1282,7 +1293,7 @@
       ],
       "pdfs": [
         "https://crpf.gov.in/Upload/Document/1_809_1_293062022.pdf",
-        "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
+        "https://crpf.gov.in/Upload/Document/GCSLG_HINDI-289.pdf",
         "https://crpf.gov.in/Upload/Document/Pension_Adalat_NOTICE-195.pdf",
         "https://crpf.gov.in/Upload/Document/Press_release_hindi-240.pdf",
         "https://crpf.gov.in/Upload/Document/SAKSHAM_SPL_STAFF-995.pdf",
@@ -1330,8 +1341,8 @@
       ]
     },
     "kvs:hash": {
-      "lastChecked": "2026-12-30T23:28:16.605Z",
-      "contentHash": "5f21954edfd3e8d500fdf0b35bd673e0",
+      "lastChecked": "2026-12-31T14:12:58.861Z",
+      "contentHash": "225fd5af5b2bde1ea5fbea8e1e4a48b4",
       "noticeHash": "13b689c0589a81c5261e47e0eba0db8b",
       "pdfHash": "51eff012a93227ec0cdca1db62903f2c",
       "noticeUrls": [
@@ -1618,7 +1629,7 @@
       ]
     },
     "cuet:hash": {
-      "lastChecked": "2026-12-30T23:28:30.225Z",
+      "lastChecked": "2026-12-31T14:13:11.961Z",
       "contentHash": "e113b32f41919234fb85034d2875f6a6",
       "noticeHash": "187da73618da9613ef8f225c48369c42",
       "pdfHash": "1bcc2f0179bbbb697d4723c4dfef2869",
@@ -2280,7 +2291,7 @@
       "pdfs": []
     },
     "jpsc:hash": {
-      "lastChecked": "2026-12-30T23:28:48.179Z",
+      "lastChecked": "2026-12-31T14:13:31.533Z",
       "contentHash": "719317d4a9a44352a6b07af2e03def25",
       "noticeHash": "9de3feebb24eb138517f0a6353c88332",
       "pdfHash": "d13eb45964bed915f256280698f43569",
@@ -2738,7 +2749,7 @@
       ]
     },
     "ukpsc:hash": {
-      "lastChecked": "2026-12-30T23:29:02.680Z",
+      "lastChecked": "2026-12-31T14:13:45.907Z",
       "contentHash": "29183ec5cee976219d1fa1ec8bb74947",
       "noticeHash": "d41d8cd98f00b204e9800998ecf8427e",
       "pdfHash": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2895,8 +2906,8 @@
       "pdfs": []
     },
     "ctet:hash": {
-      "lastChecked": "2026-12-30T23:29:05.257Z",
-      "contentHash": "47116f0ccb537c81e12b48bc142f3f74",
+      "lastChecked": "2026-12-31T14:13:48.463Z",
+      "contentHash": "85d4eb930a0a07d6e7931494ff590587",
       "noticeHash": "e0aff60a4a48f1600b63213bf4c2dbd9",
       "pdfHash": "70c13ab2ab3f48579ebf088458493247",
       "noticeUrls": [
@@ -2934,10 +2945,10 @@
       ]
     },
     "dsssb:hash": {
-      "lastChecked": "2026-12-30T23:29:05.756Z",
-      "contentHash": "50150e479fc06053615551cd35676c9e",
-      "noticeHash": "d09c1dd67d5f995c0dc31cecc0e1238a",
-      "pdfHash": "d1ea7b40120c656093073ed7d6ca0d9a",
+      "lastChecked": "2026-12-31T14:13:48.142Z",
+      "contentHash": "d5aded67cf7815f0eaa22a560b1c32ef",
+      "noticeHash": "dddb9f978603778a17b6a02629953642",
+      "pdfHash": "5931697e679286aeeec6546eb32dd3aa",
       "noticeUrls": [
         "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
         "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
@@ -2969,10 +2980,10 @@
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/02-26.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/10-26.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/28-24.pdf",
+        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/49-25.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/54-24.pdf",
-        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf",
-        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf",
+        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_upload.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_upload_1.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/website_upload_post_code_13_26.pdf",
@@ -2997,10 +3008,10 @@
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/02-26.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/10-26.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/28-24.pdf",
+        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/49-25.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/54-24.pdf",
-        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf",
-        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf",
+        "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_upload.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_upload_1.pdf",
         "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/website_upload_post_code_13_26.pdf"
@@ -4200,5 +4211,5 @@
       ]
     }
   },
-  "lastScan": "2026-12-30T23:29:35.035Z"
+  "lastScan": "2026-12-31T14:14:17.786Z"
 }

@@ -1,103 +1,128 @@
 {
-  "scanTime": "2026-12-30T23:29:35.040Z",
-  "elapsedSeconds": 137.5,
-  "changesDetected": 14,
+  "scanTime": "2026-12-31T14:14:17.793Z",
+  "elapsedSeconds": 139.2,
+  "changesDetected": 17,
   "noiseDetected": 1,
   "changes": [
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Affidavit Dated 28.05.2026  of Dr. K. Radhakrishnan in WPC No.651 of 2026 before Supreme Court&nbsp;",
-      "date": "2026-12-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf",
+      "headline": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.&nbsp;",
+      "date": "2026-12-31",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Affidavit Dated 28.05.2026  of NTA in WPC No.651 of 2026 before Supreme Court&nbsp;",
-      "date": "2026-12-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf",
+      "headline": "NTA Concludes 2026&nbsp;",
+      "date": "2026-12-31",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Compliance Affidavit Dated 03.08.2026 of UOI in WPC No.651 of 2026 before Supreme Court.&nbsp;",
-      "date": "2026-12-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf",
+      "headline": "Schedule of Joint Entrance Examination (Main) 2027 - (Session 1)-reg.&nbsp;",
+      "date": "2026-12-31",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231171806.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "DOPT Affidavit Dated 05.10.2026 in WPC No. 651 of 2026 before Supreme Court.&nbsp;",
-      "date": "2026-12-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261230211053.pdf",
+      "headline": "ibe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) - 2027 (Session 1) examination -reg.&nbsp;",
+      "date": "2026-12-31",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf",
       "url": "https://nta.ac.in"
     },
     {
       "site": "NTA",
       "type": "NEW_NOTICE",
-      "headline": "Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1) examination - reg.&nbsp;",
-      "date": "2026-12-30",
-      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+      "headline": "Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of the RMSCET December-2026&nbsp;",
+      "date": "2026-12-31",
+      "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
       "url": "https://nta.ac.in"
-    },
-    {
-      "site": "IBPS",
-      "type": "LINK_CHANGE",
-      "noticeUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-      "url": "https://www.ibps.in/",
-      "detectedAt": "2026-12-30T23:27:41.309Z"
     },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-30T23:27:40.833Z"
+      "detectedAt": "2026-12-31T14:12:22.874Z"
     },
     {
       "site": "ICAI (CA)",
       "type": "LINK_CHANGE",
+      "noticeUrl": "https://eservices.icai.org//EForms/configuredHtml/1666/100579/login.html",
       "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-30T23:27:41.276Z"
+      "detectedAt": "2026-12-31T14:12:23.465Z"
+    },
+    {
+      "site": "ICAI (CA)",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://eservices.icai.org/per/g21/pub/1666/SelfServices/templates/Login%20Folder21052019122446/Login%20Folder/ICAI%20Phase%20II%20Login%20Page521052019122546.html",
+      "url": "https://www.icai.org/",
+      "detectedAt": "2026-12-31T14:12:23.465Z"
+    },
+    {
+      "site": "ICAI (CA)",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://resolve.icai.org/registration/",
+      "url": "https://www.icai.org/",
+      "detectedAt": "2026-12-31T14:12:23.465Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/GCSLG_HINDI-289.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-30T23:28:16.405Z"
+      "detectedAt": "2026-12-31T14:12:57.632Z"
     },
     {
       "site": "CISF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/1818_qrtd_dangri.pdf",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-30T23:28:21.883Z"
+      "detectedAt": "2026-12-31T14:12:58.332Z"
+    },
+    {
+      "site": "CISF",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/dg_hny_hindi.pdf",
+      "url": "https://cisf.gov.in/recruitment",
+      "detectedAt": "2026-12-31T14:12:58.332Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-30T23:28:16.605Z"
+      "detectedAt": "2026-12-31T14:12:58.861Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-30T23:28:29.988Z"
+      "detectedAt": "2026-12-31T14:13:12.087Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-30T23:29:05.257Z"
+      "detectedAt": "2026-12-31T14:13:48.463Z"
     },
     {
       "site": "DSSSB",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-30T23:29:05.756Z"
+      "detectedAt": "2026-12-31T14:13:48.142Z"
+    },
+    {
+      "site": "DSSSB",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf",
+      "url": "https://dsssb.delhi.gov.in/",
+      "detectedAt": "2026-12-31T14:13:48.142Z"
     }
   ],
   "noiseChanges": [
@@ -105,14 +130,19 @@
       "site": "SBI Careers",
       "type": "CONTENT_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-30T23:27:42.144Z"
+      "detectedAt": "2026-12-31T14:12:25.164Z"
     }
   ],
-  "errors": 29,
+  "errors": 30,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
+    },
+    {
+      "site": "IBPS",
+      "url": "https://www.ibps.in/",
+      "error": "write EPROTO 009DD0871C7F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "NABARD",
@@ -192,7 +222,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "Timeout"
+      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
     },
     {
       "site": "TSPSC",
