@@ -1,62 +1,77 @@
 {
-  "scanTime": "2026-12-31T23:22:45.885Z",
-  "elapsedSeconds": 146.4,
-  "changesDetected": 9,
+  "scanTime": "2027-01-01T06:14:42.435Z",
+  "elapsedSeconds": 135.4,
+  "changesDetected": 11,
   "noiseDetected": 1,
   "changes": [
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2027-01-01T06:12:51.070Z"
+    },
+    {
+      "site": "IBPS",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+      "url": "https://www.ibps.in/",
+      "detectedAt": "2027-01-01T06:12:51.070Z"
+    },
     {
       "site": "RBI Careers",
       "type": "TEXT_NOTICE",
       "url": "https://opportunities.rbi.org.in/",
-      "detectedAt": "2026-12-31T23:20:43.056Z"
+      "detectedAt": "2027-01-01T06:12:50.690Z"
     },
     {
       "site": "ICAI (CA)",
       "type": "TEXT_NOTICE",
       "url": "https://www.icai.org/",
-      "detectedAt": "2026-12-31T23:20:43.706Z"
+      "detectedAt": "2027-01-01T06:12:51.021Z"
     },
     {
       "site": "CRPF",
-      "type": "TEXT_NOTICE",
+      "type": "LINK_CHANGE",
+      "noticeUrl": "https://crpf.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_GD_for_seeking_comments_of_stakeholder-644.pdf",
       "url": "https://crpf.gov.in/",
-      "detectedAt": "2026-12-31T23:21:20.436Z"
+      "detectedAt": "2027-01-01T06:13:26.030Z"
     },
     {
       "site": "CISF",
       "type": "TEXT_NOTICE",
       "url": "https://cisf.gov.in/recruitment",
-      "detectedAt": "2026-12-31T23:21:21.231Z"
+      "detectedAt": "2027-01-01T06:13:26.534Z"
     },
     {
       "site": "KVS",
       "type": "TEXT_NOTICE",
       "url": "https://kvsangathan.nic.in/",
-      "detectedAt": "2026-12-31T23:21:21.384Z"
-    },
-    {
-      "site": "CUET",
-      "type": "TEXT_NOTICE",
-      "url": "https://cuet.nta.nic.in/",
-      "detectedAt": "2026-12-31T23:21:33.173Z"
+      "detectedAt": "2027-01-01T06:13:26.582Z"
     },
     {
       "site": "UPPSC",
       "type": "TEXT_NOTICE",
       "url": "https://uppsc.up.nic.in/",
-      "detectedAt": "2026-12-31T23:21:32.989Z"
+      "detectedAt": "2027-01-01T06:13:40.003Z"
+    },
+    {
+      "site": "JPSC",
+      "type": "TEXT_NOTICE",
+      "url": "https://www.jpsc.gov.in/",
+      "detectedAt": "2027-01-01T06:13:57.307Z"
     },
     {
       "site": "CTET",
       "type": "TEXT_NOTICE",
       "url": "https://ctet.nic.in/",
-      "detectedAt": "2026-12-31T23:22:16.808Z"
+      "detectedAt": "2027-01-01T06:14:13.369Z"
     },
     {
       "site": "DSSSB",
       "type": "TEXT_NOTICE",
       "url": "https://dsssb.delhi.gov.in/",
-      "detectedAt": "2026-12-31T23:22:16.473Z"
+      "detectedAt": "2027-01-01T06:14:13.096Z"
     }
   ],
   "noiseChanges": [
@@ -64,19 +79,14 @@
       "site": "SBI Careers",
       "type": "CONTENT_CHANGE",
       "url": "https://bank.sbi/web/careers/current-openings",
-      "detectedAt": "2026-12-31T23:20:45.065Z"
+      "detectedAt": "2027-01-01T06:12:52.326Z"
     }
   ],
-  "errors": 31,
+  "errors": 29,
   "errorDetails": [
     {
       "site": "SSC",
       "error": "Timeout"
-    },
-    {
-      "site": "IBPS",
-      "url": "https://www.ibps.in/",
-      "error": "write EPROTO 006D8F97347F0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:855:\n"
     },
     {
       "site": "NABARD",
@@ -156,7 +166,7 @@
     {
       "site": "APPSC",
       "url": "https://psc.ap.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "error": "Timeout"
     },
     {
       "site": "TSPSC",
@@ -177,11 +187,6 @@
       "site": "HPSC",
       "url": "https://www.hpsc.gov.in/",
       "error": "Timeout"
-    },
-    {
-      "site": "JPSC",
-      "url": "https://www.jpsc.gov.in/",
-      "error": "getaddrinfo EAI_AGAIN www.jpsc.gov.in"
     },
     {
       "site": "CGPSC",
